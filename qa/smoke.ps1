@@ -1,4 +1,4 @@
-﻿$ErrorActionPreference='Stop'
+$ErrorActionPreference='Stop'
 $root=Split-Path -Parent $PSScriptRoot
 $test=Join-Path $root '.private\installQA\game'
 if((Get-Content -LiteralPath (Join-Path $test "lily's world XD_Data\app.info"))[0] -ne 'LilyCN_Test_02'){throw 'No test profile'}

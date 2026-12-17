@@ -1,11 +1,12 @@
-"""Build the two offline, private-use delivery bundles from named inputs only."""
+"""Ship the offline Windows executable and a separate maintenance bundle."""
 from pathlib import Path
 import sys, hashlib, zipfile, json, shutil, os
+from setup import build as build_setup
 base=Path(__file__).resolve().parents[1]
 os.chdir(base)
 dest=base/'release'
 dest.mkdir(exist_ok=True)
-run=dest/'LilyCN-1.1.0'
+run=dest/'LilyCN-1.2.0'
 payload=run/'payload'
 payload.mkdir(parents=True,exist_ok=True)
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -33,21 +34,37 @@ for name in ['LilyCN.dll','zh-CN.json','LilyCN-Pixel.ttf','LilyCN-Ink.ttf','Lily
     hashes[name]=digest(p);copy(p,payload)
 (payload/'hashes.json').write_text(json.dumps(hashes,indent=2),encoding='ascii')
 bom('tools/LilyCN.ps1',run/'LilyCN.ps1')
-for action in ['Install','Verify','Uninstall']:
-    cmd='@echo off\nsetlocal\n"%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -NoLogo -NoProfile -File "%~dp0LilyCN.ps1" '+action+' %*\nset "status=%ERRORLEVEL%"\npause\nexit /b %status%\n'
-    (run/(action+'.cmd')).write_text(cmd,encoding='ascii',newline='\r\n')
 for file in ['docs/BepInEx-LICENSE.txt','docs/NotoSansSC-OFL.txt']:copy(file,run/'licenses')
 if '--stage' in sys.argv:sys.exit(0)
 for file in ['README.md','docs/TESTS.md','docs/DEPENDENCIES.md']:copy(file,run)
 copy('out/coverage.json',run)
 tested=json.loads(Path('evidence/results.json').read_text(encoding='utf-8'))
 if hashes!=tested['sha256']:raise RuntimeError('Tested files do not match the payload')
-rel=[p for p in run.rglob('*') if p.is_file()]
-assert len(rel)==18 and not any('Probe' in p.name for p in rel)
+exe=build_setup()
+verified=json.loads(Path('evidence/setup-tests.json').read_text(encoding='utf-8-sig'))
+if digest(exe)!=verified['sha256'] or set(verified['checks'])!={'ui','find','ops','launch','full','upgrade','failure'}:
+    raise RuntimeError('Build failed to match the tested GUI. Run qa/installer/test.ps1 before packaging.')
+copy(exe,run)
+copy(exe,dest)
+(dest/(exe.name+'.sha256')).write_text(digest(exe)+'  '+exe.name+'\n',encoding='ascii')
+bom('installer/使用说明.txt',run/'使用说明.txt')
+rel=[run/exe.name,run/'使用说明.txt']
+for action in ['Install','Update','UndoUpdate','Verify','Uninstall']:
+    # Legacy shortcuts are optional. A path dropped on a .cmd is passed on to
+    # the native UI; no file operation executes without the user's button click.
+    for where,up in [(run,''),(run/'其他入口','..\\')]:
+        where.mkdir(exist_ok=True)
+        cmd='@echo off\nsetlocal DisableDelayedExpansion\nstart "" "%~dp0'+up+exe.name+'" --action '+action+' %*\n'
+        launcher=where/(action+'.cmd')
+        launcher.write_text(cmd,encoding='ascii',newline='\r\n')
+        if up:rel.append(launcher)
+assert len(rel)==7
 one=pack(run,rel)
-sources=dest/'LilyCN-1.1.0-source'
+sources=dest/'LilyCN-1.2.0-source'
 inputs=['README.md','out/coverage.json','out/coverage.csv']
-for pattern in ['src/*.cs','qa/*.cs','qa/*.py','qa/*.ps1','tools/*.ps1','tools/*.py','tools/*.html','data/*.csv','docs/*.md','docs/*.txt','faces/*.ttf','faces/*.txt','faces/*.json','evidence/*.log','evidence/*.json','evidence/*.png','evidence/*.html']:
+for pattern in ['installer/*.cs','installer/*.xaml','installer/*.manifest','installer/*.txt','qa/installer/*.cs','qa/installer/*.ps1']:
+    inputs.extend(str(p) for p in Path('.').glob(pattern))
+for pattern in ['src/*.cs','qa/*.cs','qa/*.py','qa/*.ps1','qa/pages*.txt','tools/*.mjs','data/layout.json','tools/*.ps1','tools/*.py','tools/*.html','data/*.csv','docs/*.md','docs/*.txt','faces/*.ttf','faces/*.txt','faces/*.json','evidence/*.log','evidence/*.json','evidence/*.png','evidence/*.html']:
     inputs.extend(str(p) for p in Path('.').glob(pattern))
 included=[]
 for f in inputs:
@@ -56,6 +73,8 @@ for f in inputs:
     if p.suffix=='.ps1':bom(f,p)
     else:shutil.copyfile(f,p)
     included.append(p)
+copy(archive,sources/'deps')
+included.append(sources/'deps'/archive.name)
 two=pack(sources,included)
-(dest/'SHA256SUMS.txt').write_text(''.join(digest(p)+'  '+p.name+'\n' for p in sorted(dest.glob('LilyCN-*.zip'))),encoding='ascii')
+(dest/'SHA256SUMS.txt').write_text(''.join(digest(p)+'  '+p.name+'\n' for p in sorted([*dest.glob('LilyCN-*.zip'),dest/exe.name])),encoding='ascii')
 

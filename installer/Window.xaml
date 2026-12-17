@@ -1,0 +1,159 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="lily's world XD  ·  简体中文补丁" Width="776" Height="714" MinWidth="550" MinHeight="390"
+        WindowStartupLocation="CenterScreen" FontFamily="Microsoft YaHei UI" FontSize="14"
+        Foreground="#302B53" Background="#F8F8FE" UseLayoutRounding="True" SnapsToDevicePixels="True"
+        TextOptions.TextFormattingMode="Display">
+  <Window.Resources>
+    <Style TargetType="Button">
+      <Setter Property="Background" Value="#F2EFFE"/><Setter Property="Foreground" Value="#55419A"/>
+      <Setter Property="BorderBrush" Value="#D5CDED"/><Setter Property="BorderThickness" Value="1"/>
+      <Setter Property="Padding" Value="16,8"/><Setter Property="MinHeight" Value="36"/>
+      <Setter Property="Cursor" Value="Hand"/><Setter Property="FontWeight" Value="SemiBold"/>
+      <Setter Property="Template">
+        <Setter.Value><ControlTemplate TargetType="Button">
+          <Border x:Name="frame" CornerRadius="7" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" Background="{TemplateBinding Background}">
+            <Grid><Border x:Name="tint" CornerRadius="6"/>
+              <ContentPresenter RecognizesAccessKey="True" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="{TemplateBinding Padding}"/>
+            </Grid>
+          </Border>
+          <ControlTemplate.Triggers>
+            <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="frame" Property="BorderBrush" Value="#201A66"/></Trigger>
+            <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="tint" Property="Background" Value="#126048AC"/></Trigger>
+            <Trigger Property="IsPressed" Value="True"><Setter TargetName="tint" Property="Background" Value="#280A0037"/></Trigger>
+            <Trigger Property="IsEnabled" Value="False"><Setter TargetName="frame" Property="Opacity" Value=".50"/><Setter Property="Cursor" Value="Arrow"/></Trigger>
+          </ControlTemplate.Triggers>
+        </ControlTemplate></Setter.Value>
+      </Setter>
+    </Style>
+    <Style x:Key="Link" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+      <Setter Property="Background" Value="Transparent"/><Setter Property="BorderBrush" Value="Transparent"/>
+      <Setter Property="FontWeight" Value="Normal"/><Setter Property="Padding" Value="6,2"/><Setter Property="MinHeight" Value="28"/>
+      <Setter Property="FontSize" Value="13"/>
+    </Style>
+    <Style x:Key="Caption" TargetType="TextBlock">
+      <Setter Property="Foreground" Value="#6F6B87"/><Setter Property="FontSize" Value="12"/>
+      <Setter Property="TextWrapping" Value="Wrap"/><Setter Property="Margin" Value="0,5,0,0"/>
+    </Style>
+    <Style x:Key="FieldTitle" TargetType="TextBlock">
+      <Setter Property="FontWeight" Value="SemiBold"/><Setter Property="FontSize" Value="14"/>
+      <Setter Property="VerticalAlignment" Value="Center"/>
+    </Style>
+    <Style TargetType="TextBox">
+      <Setter Property="TextWrapping" Value="Wrap"/><Setter Property="MaxLines" Value="3"/>
+      <Setter Property="VerticalContentAlignment" Value="Center"/><Setter Property="MinHeight" Value="38"/>
+      <Setter Property="CaretBrush" Value="#6645A6"/><Setter Property="Padding" Value="9,5"/>
+      <Setter Property="Foreground" Value="#302C49"/><Setter Property="Background" Value="#FDFDFF"/>
+      <Setter Property="BorderBrush" Value="#CFCFE2"/><Setter Property="FontSize" Value="13"/>
+      <Setter Property="SelectionBrush" Value="#AD8DF5"/><Setter Property="AllowDrop" Value="True"/>
+      <Setter Property="Template">
+        <Setter.Value><ControlTemplate TargetType="TextBox">
+          <Border x:Name="shape" CornerRadius="6" BorderThickness="1" BorderBrush="{TemplateBinding BorderBrush}" Background="{TemplateBinding Background}">
+            <ScrollViewer x:Name="PART_ContentHost" VerticalAlignment="Center" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto"/>
+          </Border>
+          <ControlTemplate.Triggers>
+            <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="shape" Property="BorderBrush" Value="#8055CD"/></Trigger>
+            <Trigger Property="IsEnabled" Value="False"><Setter TargetName="shape" Property="Background" Value="#F2F2F8"/></Trigger>
+          </ControlTemplate.Triggers>
+        </ControlTemplate></Setter.Value>
+      </Setter>
+    </Style>
+  </Window.Resources>
+  <Grid Background="#F8F8FE">
+    <Grid.RowDefinitions><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <ScrollViewer x:Name="Scroll" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" CanContentScroll="False">
+      <Grid>
+        <Grid.RowDefinitions><RowDefinition Height="124"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+        <Grid ClipToBounds="True">
+          <Grid.Background>
+            <LinearGradientBrush StartPoint="0,0" EndPoint="1,0.65">
+              <GradientStop Color="#DBF0FF" Offset="0"/><GradientStop Color="#EAE5FF" Offset=".55"/><GradientStop Color="#FFE1F2" Offset="1"/>
+            </LinearGradientBrush>
+          </Grid.Background>
+          <Canvas Width="244" Height="124" HorizontalAlignment="Right" VerticalAlignment="Center" IsHitTestVisible="False">
+            <Ellipse Width="202" Height="202" Fill="#5AFFFFFF" Canvas.Left="103" Canvas.Top="-79"/>
+            <Ellipse Width="136" Height="136" Fill="#48FFFFFF" Canvas.Left="34" Canvas.Top="75"/>
+            <Path Fill="#A786DE" Data="M35,48 h4 v6 h6 v4 h-6 v6 h-4 v-6 h-6 v-4 h6 z M199,74 h4 v5 h5 v4 h-5 v5 h-4 v-5 h-5 v-4 h5 z"/>
+            <Path Fill="#FFFFFF" Data="M59,84 h3 v5 h5 v3 h-5 v5 h-3 v-5 h-5 v-3 h5 z M188,21 h5 v9 h9 v5 h-9 v9 h-5 v-9 h-9 v-5 h9 z M46,14 h3 v4 h4 v3 h-4 v4 h-3 v-4 h-4 v-3 h4 z"/>
+            <Path Fill="#F393CA" Data="M33,85 h5 v5 h-5 z M165,18 h4 v4 h-4 z M217,57 h4 v4 h-4 z M72,31 h5 v5 h-5 z"/>
+            <Canvas Canvas.Left="74" Canvas.Top="14">
+              <Path Fill="#598767BB" Data="M11,95 h113 v6 h-113 z"/>
+              <Path Fill="#AE93DE" Stroke="#56457D" StrokeThickness="2" Data="M13,13 H109 L115,19 V77 L109,83 H13 L7,77 V19Z"/>
+              <Path Fill="#FFF8FE" Stroke="#56457D" StrokeThickness="2" Data="M12,7 H103 L109,13 V73 L103,79 H12 L6,73 V13Z"/>
+              <Path Stroke="#615083" StrokeThickness="2" Data="M19,16 H96 L100,20 V60 L96,64 H19 L15,60 V20Z">
+                <Path.Fill><LinearGradientBrush StartPoint="0,0" EndPoint="1,1"><GradientStop Color="#A6DEFF" Offset="0"/><GradientStop Color="#D7C6FF" Offset="1"/></LinearGradientBrush></Path.Fill>
+              </Path>
+              <Path Fill="#5EFFFFFF" Data="M18,20 L21,17 H45 L17,45 V22Z M29,63 L75,17 H84 L38,63Z"/>
+              <Path Fill="#FC7CB7" Stroke="#9A396F" StrokeThickness="2" Data="M42,28 h12 v4 h6 v-4 h12 v4 h4 v12 h-4 v4 h-4 v4 h-5 v4 h-4 v3 h-4 v-3 h-4 v-4 h-5 v-4 h-4 v-4 h-4 v-12 h4 Z"/>
+              <Path Fill="#FFF3F8" Data="M44,32 h7 v4 h-4 v4 h-4 v-7 h1 z"/>
+              <Path Fill="#BCB0D9" Data="M16,69 h22 v3 h-22 z M41,69 h5 v3 h-5 z"/>
+              <Rectangle Fill="#6BD5C0" Stroke="#4B7D89" Width="8" Height="5" Canvas.Top="68" Canvas.Left="89"/>
+              <Path Fill="#F9DCF2" Stroke="#56457D" StrokeThickness="2" Data="M44,79 H76 L80,87 H40Z M14,86 H105 L114,94 V97 H4 V94Z"/>
+              <Path Stroke="#9B79C8" StrokeThickness="2" Data="M17,90 h84 M23,94 h72"/>
+            </Canvas>
+          </Canvas>
+          <StackPanel Margin="30,0,0,0" VerticalAlignment="Center" HorizontalAlignment="Left">
+            <TextBlock Text="lily's world XD" FontSize="17" FontFamily="Consolas" FontWeight="Bold" Foreground="#6B4DA7"/>
+            <StackPanel Orientation="Horizontal" Margin="0,1,0,0">
+              <TextBlock Text="简体中文补丁" FontSize="28" FontWeight="Bold" Foreground="#29224E"/>
+              <Border Background="#CCFFFFFF" CornerRadius="6" Margin="11,6,0,5" Padding="9,3">
+                <TextBlock x:Name="VersionText" Text="v1.2.0" FontSize="14" FontFamily="Consolas" VerticalAlignment="Center" Foreground="#67499F"/>
+              </Border>
+            </StackPanel>
+            <TextBlock Text="Steam 版 2.0　/　Windows 64 位" Foreground="#635B80" Margin="0,4,0,0" FontSize="13"/>
+          </StackPanel>
+        </Grid>
+        <StackPanel Grid.Row="1" Margin="24,14,24,12">
+          <DockPanel LastChildFill="True" Margin="1,0,0,9">
+            <Button DockPanel.Dock="Right" x:Name="Detect" Style="{StaticResource Link}" Content="重新识别" ToolTip="重新读取 Steam 游戏库和当前用户的存档位置"/>
+            <TextBlock x:Name="Status" VerticalAlignment="Center" FontWeight="SemiBold" FontSize="15" TextWrapping="Wrap" Text="正在查找游戏和存档…"/>
+          </DockPanel>
+          <Border Background="White" BorderBrush="#E1E0EF" BorderThickness="1" CornerRadius="11" Padding="18,15">
+            <StackPanel x:Name="Inputs">
+              <TextBlock Style="{StaticResource FieldTitle}" Text="游戏目录"/>
+              <DockPanel Margin="0,7,0,0">
+                <Button x:Name="GamePick" DockPanel.Dock="Right" Margin="9,0,0,0" Content="浏览…" AutomationProperties.Name="浏览游戏目录"/>
+                <TextBox x:Name="GameBox" AutomationProperties.Name="游戏目录" ToolTip="可拖入游戏文件夹或游戏 EXE"/>
+              </DockPanel>
+              <ComboBox x:Name="Games" Visibility="Collapsed" Margin="0,6,0,0" MinHeight="30" AutomationProperties.Name="多个游戏目录"/>
+              <TextBlock x:Name="GameNote" Style="{StaticResource Caption}" Text="可选择游戏文件夹，或将游戏 EXE 拖进上方输入框。"/>
+              <Border Background="#EAE9F4" Height="1" Margin="0,13,0,12"/>
+              <DockPanel>
+                <CheckBox x:Name="Skip" DockPanel.Dock="Right" VerticalAlignment="Center" FontSize="13" Foreground="#685A8C" Visibility="Collapsed" Content="首次游玩，尚无存档"/>
+                <TextBlock Style="{StaticResource FieldTitle}" Text="存档目录"/>
+              </DockPanel>
+              <DockPanel Margin="0,7,0,0">
+                <Button x:Name="SavePick" DockPanel.Dock="Right" Margin="9,0,0,0" Content="浏览…" AutomationProperties.Name="浏览存档目录"/>
+                <TextBox x:Name="SaveBox" AutomationProperties.Name="存档目录" ToolTip="可拖入 Saves 文件夹或 .es3 存档文件"/>
+              </DockPanel>
+              <ComboBox x:Name="Saves" Visibility="Collapsed" Margin="0,6,0,0" MinHeight="30" AutomationProperties.Name="多个存档目录"/>
+              <TextBlock x:Name="SaveNote" Style="{StaticResource Caption}" Text="仅用于备份，不会移动或覆盖原存档。"/>
+              <Border Background="#EAE9F4" Height="1" Margin="0,13,0,12"/>
+              <TextBlock Style="{StaticResource FieldTitle}" Text="备份位置"/>
+              <DockPanel Margin="0,7,0,0">
+                <Button x:Name="BackupPick" DockPanel.Dock="Right" Margin="9,0,0,0" Content="更改…" AutomationProperties.Name="更改备份位置"/>
+                <TextBox x:Name="BackupBox" AutomationProperties.Name="备份位置"/>
+              </DockPanel>
+              <TextBlock x:Name="BackupNote" Style="{StaticResource Caption}" Text="安装前自动备份游戏、存档和偏好设置。请预留至少 4 GB 空间。"/>
+            </StackPanel>
+          </Border>
+          <TextBlock x:Name="Message" TextWrapping="Wrap" FontSize="13" Foreground="#4F4771" Margin="3,12,2,2" Text="安装前请退出游戏。"/>
+          <ProgressBar x:Name="Progress" Height="7" Margin="3,7,3,1" Visibility="Collapsed" Minimum="0" Maximum="100" Foreground="#855BDC" Background="#E3E0F4" BorderThickness="0"/>
+        </StackPanel>
+      </Grid>
+    </ScrollViewer>
+    <Border Grid.Row="1" Background="White" BorderBrush="#E0DFEE" BorderThickness="0,1,0,0" Padding="18,12,24,12">
+      <DockPanel LastChildFill="True">
+        <Button DockPanel.Dock="Right" x:Name="Primary" IsDefault="True" Content="安装补丁" IsEnabled="False" MinWidth="126" FontSize="15" Padding="23,10" Background="#6444B3" BorderBrush="#5939A8" Foreground="White"/>
+        <WrapPanel VerticalAlignment="Center">
+          <Button x:Name="About" Content="说明与许可" Style="{StaticResource Link}"/>
+          <Button x:Name="OpenBackup" Content="打开备份" Style="{StaticResource Link}" Visibility="Collapsed"/>
+          <Button x:Name="Verify" Content="校验安装" Style="{StaticResource Link}" Visibility="Collapsed"/>
+          <Button x:Name="Undo" Content="撤销升级" Style="{StaticResource Link}" Visibility="Collapsed"/>
+          <Button x:Name="Remove" Content="卸载补丁" Foreground="#A13A5C" Style="{StaticResource Link}" Visibility="Collapsed"/>
+          <Button x:Name="Cancel" Content="取消操作" Style="{StaticResource Link}" Visibility="Collapsed"/>
+        </WrapPanel>
+      </DockPanel>
+    </Border>
+  </Grid>
+</Window>

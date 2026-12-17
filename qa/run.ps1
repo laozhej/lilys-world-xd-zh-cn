@@ -1,4 +1,4 @@
-﻿param([string]$Mode='poc')
+param([string]$Mode='poc')
 $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $PSScriptRoot
 $test=Join-Path $root '.private\test\game'
@@ -27,6 +27,9 @@ if($Mode.StartsWith('stock')){
 }
 Copy-Item -LiteralPath "$root\out\LilyProbe.dll" -Destination "$test\BepInEx\plugins" -Force
 Copy-Item -LiteralPath "$root\out\audit.json" -Destination $checks -Force
+if($Mode.StartsWith('layoutpages')){
+    Copy-Item -LiteralPath "$root\qa\pages2.txt","$root\qa\pages4.txt" -Destination $checks -Force
+}
 Set-Content -LiteralPath "$checks\mode.txt" -Value $Mode -Encoding ascii
 $p=Start-Process -FilePath "$test\lily's world XD.exe" -WorkingDirectory $test -WindowStyle Hidden -ArgumentList "-batchmode -screen-fullscreen 0 -screen-width 1280 -screen-height 720 -silent-crashes -logFile checks\$Mode-player.log" -PassThru
 "Test PID $($p.Id) $Mode"

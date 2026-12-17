@@ -37,7 +37,8 @@ namespace LilyCN
         readonly PeriodFonts.Choice typography;
         readonly ITextPreprocessor previous;
         readonly string path,scene;
-        readonly bool clockDate,fitBox,originalAuto,ad,plainPost;
+        readonly bool clockDate,fitBox,originalAuto,plainPost;
+        readonly LabelLayout labelLayout;
         readonly float originalSize,originalMin,originalMax,originalSpace;
         readonly float sizeFactor;
         bool adjusted;
@@ -107,11 +108,10 @@ namespace LilyCN
             path=Hierarchy(t.transform);
             typography=new PeriodFonts.Choice(t,path);
             clockDate=t.GetComponentInParent<DisplayDateMessenger>(true)!=null;
-            ad=path.Contains("/WebWatchAd/") && t.name.StartsWith("ParentalControlstext",StringComparison.Ordinal);
+            labelLayout=LabelLayout.For(t,path);
             sizeFactor=1f;
-            if(ad)sizeFactor=.75f;
-            if(path.Contains("/CallNow/PhoneCallHome/Gradient/Plans/") && t.name!="PlansTitle")
-                sizeFactor=t.name.StartsWith("Title",StringComparison.Ordinal)?.70f:.84f;
+            if(path.Contains("/CallNow/PhoneCallHome/Gradient/Plans/") && t.name!="PlansTitle" && labelLayout==null)
+                sizeFactor=16.8f/Math.Max(16.8f,t.fontSize);
             if(scene=="level3")
             {
                 if(path=="Canvas/BG/Container/Text (TMP)")sizeFactor=.82f;
@@ -149,6 +149,7 @@ namespace LilyCN
             if(adjusted==Runtime.IsCN)return;
             adjusted=Runtime.IsCN;
             if(originalSpace<0)t.lineSpacing=adjusted?0:originalSpace;
+            if(labelLayout!=null){labelLayout.Apply(t,adjusted);return;}
             if(sizeFactor!=1f)t.fontSize=adjusted?originalSize*sizeFactor:originalSize;
             // The Noto line height crowds the next paragraph on the January 24 entry.
             if(plainPost)

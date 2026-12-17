@@ -1,4 +1,4 @@
-﻿LilyCN 1.1.0 — font notices / 字体说明
+﻿LilyCN 1.2.0 — font notices / 字体说明
 
 The three renamed typeface subsets are modified versions for this patch. The text below retains each upstream license and copyright notice. Subsets are distributed under the SIL Open Font License, Version 1.1. No game font is included.
 

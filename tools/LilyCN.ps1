@@ -1,6 +1,6 @@
-﻿[CmdletBinding()]
+[CmdletBinding()]
 param(
- [Parameter(Position=0)][ValidateSet('Install','Uninstall','Verify')][string]$Action='Verify',
+ [Parameter(Position=0)][ValidateSet('Install','Uninstall','Verify','Update','UndoUpdate')][string]$Action='Verify',
  [Parameter(Position=1)][string]$GameDir,
  [string]$BackupRoot=(Join-Path ([Environment]::GetFolderPath('LocalApplicationData')) 'LilyCN\Backups')
 )
@@ -66,6 +66,29 @@ if($subkey){
     }
     $subkey.Close()
 }
+function Write-LilySnapshot([string]$backup){
+    $baseline=foreach($f in Get-LilyFiles $root){
+        $rel=$f.FullName.Substring($root.Length+1)
+        $to=Join-Path "$backup\game" $rel
+        Write-LilyCopy $f.FullName $to
+        $hash=Get-LilyHash $f.FullName
+        if($hash -ne (Get-LilyHash $to)){throw "备份校验失败 $rel"}
+        [pscustomobject]@{name=$rel;sha=$hash}
+    }
+    $baseline | Export-Csv -Encoding UTF8 -NoTypeInformation -LiteralPath "$backup\baseline.csv"
+    $saves=Join-Path ([Environment]::GetFolderPath('UserProfile')) "AppData\LocalLow\$company\$gameName"
+    if(Test-Path -LiteralPath $saves){
+        foreach($f in Get-LilyFiles $saves){
+            $to=Join-Path "$backup\save" $f.FullName.Substring($saves.Length+1)
+            Write-LilyCopy $f.FullName $to
+            if((Get-LilyHash $f.FullName) -ne (Get-LilyHash $to)){throw '存档备份校验失败'}
+        }
+    }
+    if(Test-Path -LiteralPath "HKCU:\$reg"){
+        & reg.exe export "HKCU\$reg" "$backup\preferences.reg" | Out-Null
+        if($LASTEXITCODE){throw '注册表备份失败'}
+    }
+}
 if($Action -eq 'Install'){
     if(Test-Path -LiteralPath $marker){throw '已有本补丁的安装记录，请先卸载旧版'}
     if(Test-Path -LiteralPath (Join-Path $root $dest)){
@@ -106,27 +129,7 @@ if($Action -eq 'Install'){
         }
     }
     foreach($file in $files){if(Test-Path -LiteralPath (Resolve-LilyFile $root $file.rel)){throw "目标已存在 $($file.rel)"}}
-    $baseline=foreach($f in Get-LilyFiles $root){
-        $rel=$f.FullName.Substring($root.Length+1)
-        $to=Join-Path "$backup\game" $rel
-        Write-LilyCopy $f.FullName $to
-        $hash=Get-LilyHash $f.FullName
-        if($hash -ne (Get-LilyHash $to)){throw "备份校验失败 $rel"}
-        [pscustomobject]@{name=$rel;sha=$hash}
-    }
-    $baseline | Export-Csv -Encoding UTF8 -NoTypeInformation -LiteralPath "$backup\baseline.csv"
-    $saves=Join-Path ([Environment]::GetFolderPath('UserProfile')) "AppData\LocalLow\$company\$gameName"
-    if(Test-Path -LiteralPath $saves){
-        foreach($f in Get-LilyFiles $saves){
-            $to=Join-Path "$backup\save" $f.FullName.Substring($saves.Length+1)
-            Write-LilyCopy $f.FullName $to
-            if((Get-LilyHash $f.FullName) -ne (Get-LilyHash $to)){throw '存档备份校验失败'}
-        }
-    }
-    if(Test-Path -LiteralPath "HKCU:\$reg"){
-        & reg.exe export "HKCU\$reg" "$backup\preferences.reg" | Out-Null
-        if($LASTEXITCODE){throw '注册表备份失败'}
-    }
+    Write-LilySnapshot $backup
     $info=[pscustomobject]@{schema=1;root=$root;backup=$backup;newLoader=$newLoader;language=$oldPref;files=@($files|Select-Object rel,sha)}
     $info | ConvertTo-Json -Depth 6 | Set-Content -LiteralPath "$backup\install.json" -Encoding UTF8
     $added=@()
@@ -159,9 +162,97 @@ foreach($file in $info.files){
     $path=Resolve-LilyFile $root $file.rel
     if(Test-Path -LiteralPath $path){
         if((Get-LilyHash $path) -ne $file.sha){throw "发现手动更改的补丁文件，先移走该文件或恢复对应版本 $path"}
-    }elseif($Action -eq 'Verify'){throw "缺少 $path"}
+    }elseif($Action -ne 'Uninstall'){throw "缺少 $path"}
 }
 if($Action -eq 'Verify'){Write-Host "已核验安装文件。备份 $backup";return}
+
+# Update changes only the six managed plugin files and the local receipt.
+# Keep the initial backup and its receipt immutable. Persist both snapshots.
+$initial=$backup
+if($info.PSObject.Properties.Name -contains 'previousBackup'){
+    $initial=[IO.Path]::GetFullPath($info.previousBackup)
+    if(!$initial.StartsWith(($BackupRoot+'\'),[StringComparison]::OrdinalIgnoreCase)){throw '原安装记录路径不正确'}
+}
+if($Action -in @('Update','UndoUpdate')){
+    $undo=$Action -eq 'UndoUpdate'
+    $names=@('LilyCN.dll','zh-CN.json','LilyCN-Pixel.ttf','LilyCN-Ink.ttf','LilyCN-Pop.ttf','Font-Licenses.txt')
+    $current=@($info.files | Where-Object {$_.rel -like "$dest\*"})
+    if($current.Count -ne $names.Count){throw '旧版文件清单不兼容。请按说明卸载旧版后安装。'}
+    if($undo){
+        if($initial -eq $backup){throw '没有可撤销的就地升级'}
+        $receipt=Resolve-LilyFile "$backup\game" "$dest\install.json"
+        if((Get-LilyHash $receipt) -ne (Get-LilyHash "$initial\install.json")){throw '原版安装记录不匹配'}
+        $old=Get-Content -LiteralPath $receipt -Encoding UTF8 -Raw | ConvertFrom-Json
+        if($old.root -ne $root -or $old.backup -ne $initial){throw '原安装路径不匹配'}
+    }else{
+        if($initial -ne $backup -or (Get-LilyHash "$root\$dest\LilyCN.dll") -ne '50828311EA1FC5322AC8FA55EDBDBD9F7E50AC106411AC2B560B85A01062607D'){
+            throw '仅支持从未改动的 1.1.0 直接更新到 1.2.0。请检查安装版本。'
+        }
+        $bundle=Get-Content -LiteralPath "$pkg\hashes.json" -Encoding UTF8 -Raw | ConvertFrom-Json
+    }
+    $changes=@()
+    foreach($name in $names){
+        $relative="$dest\$name"
+        $record=@($current | Where-Object {$_.rel -eq $relative})
+        if($record.Count -ne 1){throw "安装记录异常 $name"}
+        if($undo){
+            $source=Resolve-LilyFile "$backup\game" $relative
+            $hash=($old.files | Where-Object {$_.rel -eq $relative}).sha
+        }else{
+            $source=Join-Path $pkg $name
+            $hash=$bundle.$name
+        }
+        if((Get-LilyHash $source) -ne $hash){throw "升级文件校验失败 $name"}
+        $changes+=[pscustomobject]@{path=(Resolve-LilyFile $root $relative);src=$source;sha=$hash;before=$record[0].sha}
+        $record[0].sha=$hash
+    }
+    if(!$undo){
+        $snap=Join-Path $BackupRoot ((Get-Date -Format 'yyyyMMdd-HHmmss-')+[Guid]::NewGuid().ToString('N').Substring(0,8)+'-before-1.2.0')
+        Write-Host "正在备份并核验当前游戏、补丁、存档及偏好到 $snap"
+        [void][IO.Directory]::CreateDirectory($snap)
+        Write-LilySnapshot $snap
+        if((Get-LilyHash "$snap\game\$dest\install.json") -ne (Get-LilyHash $marker)){throw '旧版安装记录备份校验失败'}
+        $info | Add-Member -NotePropertyName previousBackup -NotePropertyValue $backup
+        $info.backup=$snap
+        $receipt=Join-Path $snap 'install.json'
+        $info | ConvertTo-Json -Depth 6 | Set-Content -LiteralPath $receipt -Encoding UTF8
+    }
+    $changes+=[pscustomobject]@{path=$marker;src=$receipt;sha=(Get-LilyHash $receipt);before=(Get-LilyHash "$backup\install.json")}
+    $tag=[guid]::NewGuid().ToString('N')
+    $done=@()
+    $staged=@()
+    try{
+        foreach($c in $changes){
+            $tmp=$c.path+".$tag.new"
+            Write-LilyCopy $c.src $tmp
+            $staged+=$tmp
+            if((Get-LilyHash $tmp) -ne $c.sha){throw '暂存文件校验失败'}
+        }
+        if(Get-Process -Name $gameName -ErrorAction SilentlyContinue){throw '游戏已启动，取消更新'}
+        foreach($c in $changes){
+            if((Get-LilyHash $c.path) -ne $c.before){throw '发现并发修改，停止更新'}
+            [IO.File]::Replace($c.path+".$tag.new",$c.path,$c.path+".$tag.old")
+            $done+=$c
+            if((Get-LilyHash $c.path) -ne $c.sha){throw "写入校验失败 $($c.path)"}
+        }
+    }catch{
+        $problem=$_
+        foreach($c in $done){
+            $undoPath=$c.path+".$tag.old"
+            if((Get-LilyHash $undoPath) -eq $c.before){[IO.File]::Copy($undoPath,$c.path,$true)}
+        }
+        throw $problem
+    }finally{
+        foreach($tmp in $staged){if(Test-Path -LiteralPath $tmp){Remove-Item -LiteralPath $tmp}}
+    }
+    foreach($c in $done){
+        $f=$c.path+".$tag.old"
+        if((Get-LilyHash $f) -eq $c.before){Remove-Item -LiteralPath $f}
+    }
+    if($undo){Write-Host "已撤销升级，恢复旧版补丁。备份仍保留在 $backup"}
+    else{Write-Host "已更新至 1.2.0。原安装备份保留，升级前快照为 $snap"}
+    return
+}
 $keepLoader=$false
 if($info.newLoader){
     foreach($d in 'plugins','patchers'){
@@ -177,7 +268,7 @@ $removed="$backup\removed"
 if($info.newLoader -and !$keepLoader){
     foreach($runtimeFile in 'BepInEx\LogOutput.log','BepInEx\config\BepInEx.cfg','BepInEx\cache\chainloader_typeloader.dat','BepInEx\cache\harmony_interop_cache.dat'){
         $runtimePath=Resolve-LilyFile $root $runtimeFile
-        $original=Resolve-LilyFile "$backup\game" $runtimeFile
+        $original=Resolve-LilyFile "$initial\game" $runtimeFile
         if((Test-Path -LiteralPath $runtimePath -PathType Leaf) -and !(Test-Path -LiteralPath $original)){
             Move-LilyFile $runtimePath (Resolve-LilyFile $removed $runtimeFile)
         }

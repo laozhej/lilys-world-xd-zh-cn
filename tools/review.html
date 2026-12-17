@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>lily's world XD　英中对照与校对</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#292444;--sub:#635f7c;--edge:#d9d6e6;--purple:#56428f;--pink:#92295e;--shadow:#30204b14;font:15px/1.63 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;color:var(--ink)}
+body{margin:0;background:linear-gradient(115deg,#edf6ff,#faf4ff 43%,#fff0f5) no-repeat fixed;min-height:100vh}
+main{width:min(1450px,96%);margin:24px auto 60px}
+header,.actions,.box,.bar,.pager,.top,.shotModes{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;padding:0 3px 14px}
+h1{font-size:26px;margin:0;letter-spacing:.04em}
+h1 small{font:600 14px/1.4 Consolas,monospace;color:var(--pink);letter-spacing:0;display:block}
+h1 svg{height:14px;vertical-align:-1px;margin-right:6px}
+p{margin:0}button,select,input,textarea{font:inherit;color:inherit;border:1px solid #c4bfd8;border-radius:7px;background:white;padding:.46em .8em;line-height:1.45}
+select,button,label{cursor:pointer} button:hover,select:hover{background:#f6f4ff;border-color:var(--purple)}
+button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #956bbf;outline-offset:2px}
+button.primary,button[aria-pressed="true"]{background:var(--purple);color:#fff;border-color:var(--purple)}
+button.plain{border:0;background:none;color:var(--purple);padding-inline:6px}
+.notice,.sub,.meta,.note,.location,footer{font-size:13px;color:var(--sub)}
+.notice{max-width:760px;margin:6px 0 0}
+section{border:1px solid var(--edge);border-radius:12px;background:white;box-shadow:0 5px 16px var(--shadow)}
+#screens{margin-bottom:15px;padding:12px 18px}
+#screens summary{cursor:pointer;color:var(--purple);font-weight:600}
+.shotModes{padding:12px 0}
+#shot{display:block;width:100%;max-width:1280px;margin:auto;aspect-ratio:16/9;height:auto;object-fit:contain}
+.controls{position:sticky;top:0;z-index:2;background:#fff;border-radius:12px 12px 0 0;border-bottom:1px solid var(--edge);box-shadow:0 3px 8px #30204b08}
+.bar{padding:15px 18px 8px}
+#q{flex:1 1 250px;min-width:0;background:#f9f9fe}
+.top{justify-content:space-between;padding:2px 18px 10px;font-size:13px}
+label{display:inline-flex;align-items:center;gap:4px}
+input[type=checkbox]{accent-color:var(--purple);width:16px;height:16px}
+.listHead,.row{display:grid;grid-template-columns:minmax(145px,17%) 1fr 1fr minmax(88px,9%);column-gap:20px;padding:14px 20px}
+.listHead{background:#efedf7;color:#43376b;font-size:13px;font-weight:700;padding-block:9px}
+.row{border-bottom:1px solid #e4e3f0;align-items:start;line-break:strict;overflow-wrap:anywhere;scroll-margin-top:170px}
+.row:hover{background:#fbfbff}.row.star{background:#fff9e9}
+.row>div{min-width:0}
+.meta strong{display:block;color:var(--purple);font-size:14px;letter-spacing:.01em}
+.id{display:block;font:13px/1.6 Consolas,monospace;color:#666080;user-select:all}
+.location{display:block;line-height:1.5}
+.tag{display:inline-block;color:#765220;background:#fff0d7;border-radius:4px;padding:1px 6px;margin:3px 2px 0 0;font-size:12px}
+.change{color:#842753;background:#fbe6f1}
+.text,.raw{white-space:pre-wrap;tab-size:4;margin:0;overflow-wrap:anywhere}
+.en{color:#484460;font-family:system-ui,sans-serif;font-size:15px}
+.zh{font-size:16px;color:#201e36}
+.raw{font:13px/1.7 Consolas,"Microsoft YaHei",monospace;color:#4a4269}
+details{max-width:100%}summary{cursor:pointer;color:var(--purple);font-size:13px}
+.row .more{grid-column:2/-1;margin-top:5px}
+.more[open]{padding:8px 12px 12px;background:#f6f5fb;border-radius:5px}
+.more p{margin:5px 0}
+.rawPair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.detailsLabel{color:var(--purple);font-size:13px;font-weight:bold;margin-top:6px}
+.row .feedback{grid-column:2/-1;display:flex;gap:8px;margin-top:10px}
+textarea{flex:1;min-height:66px;resize:vertical;background:#fffefb}
+.row .btns{display:flex;justify-content:end;flex-wrap:wrap;gap:6px}
+.btns button{font-size:13px;padding:.35em .48em}
+.btns button[aria-pressed="true"]{background:#f9e3a5;color:#4c3211;border-color:#dcb85c}
+.pager{justify-content:center;margin:12px 0}
+#pag{width:5em;text-align:center}
+#empty{padding:64px 10px;text-align:center}
+[hidden]{display:none!important}
+mark{background:#ffe1aa;border-radius:2px;color:#512440}
+footer{padding:14px 2px}
+@media(max-width:950px){
+ .bar{gap:6px}.bar select{max-width:45%} .row,.listHead{grid-template-columns:minmax(97px,16%) 1fr 1fr 72px;column-gap:12px;padding-inline:13px}
+ .top{gap:6px}.actions{gap:6px}.bar,.top{padding-inline:10px}
+}
+@media(max-width:720px){
+ main{margin-top:12px}.controls{position:static}.listHead{display:none}.row{display:grid;grid-template-columns:1fr auto;gap:9px}
+ .row .more,.row .feedback,.row .text{grid-column:1/-1}.btns{grid-area:1/2}.row .en:before,.row .zh:before{display:block;font-size:12px;color:var(--sub);font-weight:600}
+ .en:before{content:"英文原文"}.zh:before{content:"简体中文"}#q{flex-basis:100%}
+ .rawPair{grid-template-columns:1fr}.top .pager{margin:0}#place{max-width:100%}
+ .meta strong,.id{display:inline-block;margin-right:8px}
+}
+@media print{
+ body{background:white}.controls{position:static}.bar,.top,button,.actions,.pager,#screens,footer,textarea{display:none!important}
+ .row,.listHead{grid-template-columns:17% 1fr 1fr;break-inside:avoid;gap:8px;padding:7px}
+ .row .text{font-size:10pt}section{box-shadow:none}.row .more{display:none}
+}
+</style>
+<main>
+<header>
+<div><h1><small><svg viewBox="0 0 13 11" aria-hidden="true"><path fill="currentColor" d="M1 1h1V0h3v1h1v1h1V1h1V0h3v1h1v1h1v3h-1v1h-1v1h-1v1H9v1H8v1H7v1H6v-1H5V9H4V8H3V7H2V6H1V5H0V2h1Z"/></svg>lily's world XD　/　Lily CN 1.2.0</small>英中对照与校对</h1>
+<p class="notice">含完整剧情与谜题剧透。按来源逐条对照，同一句可能用于多个场景。英文栏为空时，左列显示词条键。</p></div>
+<div class="actions"><button id="marked">已标记 0</button><button class="primary" id="export">导出反馈</button></div>
+</header>
+<section id="screens"><details id="showcase"><summary>查看桌面实机对照</summary>
+<div class="shotModes"><select aria-label="桌面场景" id="scene"><option value="2">主桌面</option><option value="4">第二个桌面</option></select>
+<button aria-pressed="true">新版中文</button><button aria-pressed="false">旧版中文</button><button aria-pressed="false">英文原版排版</button><span class="sub">同一隔离副本实测，1280 × 720</span></div>
+<img id="shot" width="1280" height="720" alt="游戏桌面"></details></section>
+<section id="compare">
+<div class="controls">
+<div class="bar"><input type="search" id="q" placeholder="搜索英文、译文、编号或位置" aria-label="全文搜索">
+<select id="group" aria-label="来源"><option value="">全部来源</option></select>
+<select id="kind" aria-label="筛选"><option value="">所有条目</option><option value="edited">本版改动</option><option value="joined">已删换行</option><option value="multi">中文仍含换行</option><option value="tags">含标签或变量</option><option>英文栏为空</option><option>保留原文</option><option>动态占位</option><option>内置译文</option><option>显示规则</option><option value="star">已标记或有备注</option></select>
+<button class="plain" id="reset">重置筛选</button></div>
+<div class="top"><div class="box"><strong id="count" aria-live="polite"></strong><label><input type="checkbox" id="raw">显示标签</label><label><input type="checkbox" id="whitespace">标出换行</label></div>
+<div class="box"><button id="back">上一页</button><label>第 <input id="pag" type="number" min="1" value="1" aria-label="页码"> / <span id="max">1</span> 页</label><button id="next">下一页</button></div></div>
+<div class="listHead"><span>来源与编号</span><span>英文原文</span><span>简体中文</span><span style="text-align:right">校对</span></div>
+</div>
+<div id="list"></div><div id="empty" hidden>没有匹配项。换个关键词，或重置筛选。</div>
+<div class="pager"><button id="prevBottom">上一页</button><span id="bottom"></span><button id="nextBottom">下一页</button></div>
+</section>
+<footer><p id="saved">标记和备注保存在当前浏览器。换电脑、移动文件或清除浏览器数据前请导出反馈。反馈不会改写游戏。</p>
+<p>默认隐藏排版标签。勾选“标出换行”可区分硬换行和随窗口宽度自动折行。详情保留原始标签、上一版译文和可定位的来源。</p></footer>
+</main>
+<script id="data" type="application/json">__LILY_ROWS__</script>
+<script id="pics" type="application/json">__LILY_PICS__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),data=JSON.parse($('data').textContent);
+let pics=null,shot=0;
+function showScreen(){
+ if(!$('showcase').open)return;
+ pics??=JSON.parse($('pics').textContent);
+ $('shot').src='data:image/png;base64,'+pics[$('scene').value][shot];
+ $('shot').alt=$('scene').selectedOptions[0].textContent+' '+document.querySelectorAll('.shotModes button')[shot].textContent;
+}
+$('showcase').ontoggle=showScreen;$('scene').onchange=showScreen;
+document.querySelectorAll('.shotModes button').forEach((b,i,bs)=>b.onclick=()=>{shot=i;bs.forEach((v,j)=>v.setAttribute('aria-pressed',i===j));showScreen()});
+const el=(tag,cls,text)=>{const e=document.createElement(tag);e.className=cls||'';if(text!=null)e.textContent=text;return e};
+const strip=v=>v.replace(/<\/?(?:b|i|s|u|align|size|color|font|link|mark|line-height|cspace|voffset|alpha|indent|nobr)(?:=[^<>]*)?>|\[\/?color(?:=[^\]]*)?\]|\*\*/gi,'');
+const view=s=>{s=$('raw').checked?s:strip(s);s=s.replace(/\u200b/g,'〔零宽空格〕');return $('whitespace').checked?s.replace(/\r\n|\n|\r/g,m=>m==='\r'?'␍\n':'↵\n').replace(/\t/g,'⇥ '):s};
+const storage='LilyCN:review:1.2.0';let notes=Object.create(null),page=1,filtered=[],term='',size=35;
+function warn(){$('saved').textContent='浏览器未允许保存，请在关闭此页之前导出反馈。'}
+try{const m=JSON.parse(localStorage.getItem(storage)||'{}');for(const r of data)if(m[r.id] && typeof m[r.id].note==='string')notes[r.id]=m[r.id]}catch{warn()}
+function counts(){
+ const n=Object.keys(notes).length;
+ $('marked').textContent='已标记 '+n;$('marked').setAttribute('aria-pressed',$('kind').value==='star');$('export').disabled=!n;
+}
+function save(id,s){
+ if(!s.star && !s.note.trim())delete notes[id];else notes[id]=s;
+ try{localStorage.setItem(storage,JSON.stringify(notes))}catch{warn()}counts()
+}
+const groups=new Map();
+for(const r of data){
+ groups.set(r.group,(groups.get(r.group)||0)+1);
+ r.search=[r.id,r.group,r.file,r.location,r.term,r.en,r.zh,strip(r.en),strip(r.zh),r.note,r.old,...r.refs].join('\n').toLowerCase();
+}
+for(const [k,n] of groups)$('group').add(new Option(k+' ('+n+')',k));
+function matches(r){
+ if($('group').value && $('group').value!==r.group)return false;
+ if(term && !r.search.includes(term) && !notes[r.id]?.note.toLowerCase().includes(term))return false;
+ const f=$('kind').value;
+ switch(f){
+  case '':return true;case 'star':return !!notes[r.id];case 'edited':return !!r.old;
+  case 'joined':return !!r.removed;case 'multi':return /[\r\n]/.test(r.zh);
+  case 'tags':return /<\/?[a-z]+[ =>]|\[.+?\]|\{.+?\}/i.test(r.zh);
+  default:return r.mode===f;
+ }
+}
+function highlight(dest,s){
+ if(!term){dest.textContent=s;return}
+ const low=s.toLowerCase();let k=0,j;while((j=low.indexOf(term,k))!==-1 && k<s.length){dest.append(s.slice(k,j),el('mark','',s.slice(j,j+term.length)));k=j+term.length}
+ dest.append(s.slice(k));
+}
+function appendRow(r){
+ const entry=el('article','row'),meta=el('div','meta'),details=el('details','more'),btn=el('div','btns');
+ meta.append(el('strong','',r.group),el('span','id',r.id));
+ if(r.group!==r.location)meta.append(el('span','location',r.location));
+ if(r.mode!=='译文')meta.append(el('span','tag',r.mode));
+ if(r.old)meta.append(el('span','tag change',r.removed?'删去 '+r.removed+' 处换行':'本版改动'));
+ entry.append(meta);
+ for(const k of ['en','zh']){
+  const a=el('div','text '+k);a.lang=k==='en'?'en':'zh-CN';highlight(a,view(r[k]));entry.append(a)
+ }
+ const star=el('button'),comment=el('button','','备注'),feedback=el('div','feedback'),note=el('textarea');
+ const state=notes[r.id]||{star:false,note:''};
+ const refresh=()=>{entry.classList.toggle('star',!!state.star || !!state.note.trim());star.setAttribute('aria-pressed',!!state.star);star.textContent=state.star?'取消标记':'标记';comment.textContent=state.note.trim()?'有备注':'备注'};
+ refresh();star.onclick=()=>{state.star=!state.star;save(r.id,state);refresh();if($('kind').value==='star' && !notes[r.id])render()};
+ note.value=state.note;note.setAttribute('aria-label',r.id+' 的校对备注');note.placeholder='记录问题、语境或建议译法…';
+ note.oninput=()=>{state.note=note.value;save(r.id,state);refresh()};
+ feedback.hidden=!state.note.trim();feedback.append(note);comment.onclick=()=>{feedback.hidden=!feedback.hidden;if(!feedback.hidden)note.focus()};
+ btn.append(star,comment);entry.append(btn);
+ details.append(el('summary','',r.old?'改动与出处':'原始格式与出处'));
+ details.addEventListener('toggle',()=>{
+  if(!details.open || details.children.length>1)return;
+  if(r.note)details.append(el('p','note',r.note));
+  if(r.old)details.append(el('div','detailsLabel','1.1.0 中文'),el('p','raw',r.old));
+  const pair=el('div','rawPair');
+  for(const k of ['en','zh']){
+   const sub=el('div');sub.append(el('div','detailsLabel',k==='zh'?'1.2.0 中文':r.mode==='英文栏为空'?'备用词条键':'英文原文'),el('p','raw',r[k]));pair.append(sub)
+  }
+  details.append(pair,el('div','detailsLabel','来源文件'),el('p','raw',r.file+'  '+r.id));
+  if(r.term && r.en!==r.term)details.append(el('p','raw','I2 词条　'+r.term));
+  if(r.refs.length){
+   const refs=el('details');refs.append(el('summary','',r.refs.length+' 处相关对象'),el('p','raw',r.refs.join('\n')));details.append(refs)
+  }
+ });
+ entry.append(details,feedback);$('list').append(entry);
+}
+function render(goTop=false){
+ term=$('q').value.trim().toLowerCase();filtered=data.filter(matches);
+ const last=Math.max(1,Math.ceil(filtered.length/size));page=Math.max(1,Math.min(last,Math.floor(page)||1));
+ $('list').replaceChildren();filtered.slice((page-1)*size,page*size).forEach(appendRow);$('empty').hidden=filtered.length>0;
+ $('pag').value=page;$('max').textContent=last;$('pag').max=last;
+ $('count').textContent=filtered.length.toLocaleString('zh-CN')+' / '+data.length.toLocaleString('zh-CN')+' 条';
+ $('back').disabled=$('prevBottom').disabled=page===1;$('next').disabled=$('nextBottom').disabled=page===last;
+ $('bottom').textContent=page+' / '+last;counts();
+ if(goTop || $('compare').getBoundingClientRect().top<0)$('compare').scrollIntoView()
+}
+function filter(){page=1;render()}
+$('group').onchange=$('kind').onchange=$('q').oninput=filter;
+$('reset').onclick=()=>{$('q').value=$('group').value=$('kind').value='';filter()};
+$('marked').onclick=()=>{const old=$('kind').value;$('q').value=$('group').value='';$('kind').value=old==='star'?'':'star';filter()};
+$('raw').onchange=$('whitespace').onchange=()=>render();
+$('next').onclick=$('nextBottom').onclick=()=>{page++;render(true)};
+$('back').onclick=$('prevBottom').onclick=()=>{page--;render(true)};
+$('pag').onchange=()=>{page=Number($('pag').value);render(true)};
+$('export').onclick=()=>{
+ const csv=[['编号','来源','位置','英文原文或词条键','中文译文','校对备注','手动标记']];
+ for(const r of data){const n=notes[r.id];if(n)csv.push([r.id,r.group,r.location,r.en,r.zh,n.note,n.star?'是':'否'])}
+ const esc=s=>'"'+(/^\s*[=+@-]/.test(s)?"'":"")+s.replace(/"/g,'""')+'"';
+ const url=URL.createObjectURL(new Blob(['\uFEFF',csv.map(row=>row.map(esc).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8;'}));
+ const a=el('a');a.href=url;a.download='LilyCN-1.2.0-校对反馈.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000)
+};
+render();
+</script></html>

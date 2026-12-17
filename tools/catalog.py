@@ -2,6 +2,7 @@
 import csv,hashlib,json,os,re,sys
 from collections import Counter,defaultdict
 from pathlib import Path
+from format_checks import key as row_key,TOKEN,expected_tokens
 root=Path(__file__).resolve().parents[1]
 os.chdir(root)
 Path("out").mkdir(exist_ok=True)
@@ -15,13 +16,16 @@ def save(path,rows):
 def sha(s):return hashlib.sha256(s.encode('utf-8')).hexdigest()
 def require(b,msg):
     if not b:raise ValueError(msg)
-def guard(s):
-    return re.findall(r'</?[A-Za-z][a-zA-Z0-9-]*(?:[ =][^<>\r\n]*)?>|\[(?:[^\[\]\r\n]+)\]|\{[^{}\r\n]*\}|\r\n|\n|\r|\t',s)
+edits=json.loads(Path('data/layout.json').read_text(encoding='utf-8'))
+unverified=set(edits)
 checks=Counter()
 def validate(key,en,zh):
     require(zh.strip() and '\ufffd' not in zh,('blank/encoding',key))
-    a,b=guard(en),guard(zh)
+    deleted=edits.get(key,{}).get('remove',[])
+    a,b=expected_tokens(en,deleted),TOKEN.findall(zh)
     require(a==b,('markup',key,a[:48],b[:48]))
+    unverified.discard(key)
+    checks['reviewed_breaks_removed']+=len(deleted)
     checks['rich_tags']+=sum(t.startswith('<') for t in a)
     checks['linebreaks']+=sum(t[0] in '\n\r' for t in a)
     checks['protected']+=sum(t[0] in '[{' for t in a)
@@ -41,7 +45,7 @@ for r in i2:
     require(key not in c['i2'],('term',key))
     if r['term_type']!='0':
         require(not r['zh'],('translated resource',r['idx']));continue
-    validate('I2 '+r['idx'],r['en'] or key,r['zh'])
+    validate(row_key('i2',r),r['en'] or key,r['zh'])
     c['i2'][key]=r['zh']
     if r['en']:eng[r['en']]=r['zh']
 stats['i2']={'text':len(c['i2']),'english':sum(bool(r['en']) and r['term_type']=='0' for r in i2),'unchanged':sum((r['en'] or r['term'])==r['zh'] for r in i2 if r['term_type']=='0')}
@@ -49,7 +53,7 @@ for r in original('yarn','yarn_lines',739):
     d=c['yarn'].setdefault(r['project'],{})
     k=r['line_id']
     require(k not in d and k.startswith('line:'),('line',k))
-    validate(k,r['en'],r['zh'])
+    validate(row_key('yarn',r),r['en'],r['zh'])
     for p in ['Me:', 'Them:', 'Friend:']:
         require(r['en'].startswith(p)==r['zh'].startswith(p),('speaker',k))
     d[k]=r['zh']
@@ -60,7 +64,7 @@ for name,book,n in [('video','video_subtitles',232),('phone','phone_voicemail',1
             k=r['class'];idx=int(r['idx']);a,b,en=r['startTime'],r['endTime'],r['text']
         else:
             k='/'.join([name,r['scene'],r['object_path_id']]);idx=int(r['index']);a,b,en=r['start'],r['end'],r['en']
-        validate(k+':'+str(idx),en,r['zh'])
+        validate(row_key(name,r),en,r['zh'])
         d=c['subs'].setdefault(k,[])
         if name!='code':require(idx==len(d),('order',k,idx))
         d.append(dict(id=idx,start=float(a.rstrip('f')),end=float(b.rstrip('f')),source=sha(en),zh=r['zh']))
@@ -85,7 +89,7 @@ for r in work+more:
         require(en==original_row['en'],r['id'])
         r['zh']=original_row['zh']
     if k in ('text','i2'):
-        validate('TMP '+r['id'],en,r['zh'])
+        validate(row_key('extra' if 'ref' in r else 'tmp',r),en,r['zh'])
         eng[en]=r['zh']
     else:
         require(k in ('keep','dynamic') and not r['zh'],('kind',r['id']))
@@ -129,18 +133,19 @@ save('out/coverage.csv',all_rows)
 Path('out/audit.json').write_text(json.dumps([r for r in all_rows if r['source']=='handoff'],ensure_ascii=False),encoding='utf-8')
 if not partial or Path('data/ui.csv').exists():
     for r in read('data/ui.csv'):
-        validate(r['id'],r['en'],r['zh'])
+        validate(row_key('ui',r),r['en'],r['zh'])
         require(r['id'] not in c['ui'],r['id'])
         c['ui'][r['id']]={'en':r['en'],'zh':r['zh'],'scope':r['scope']}
 stats['ui']=len(c['ui'])
 for r in read("data/hints.csv"):
-    validate(r['id'],r['en'],r['zh'])
+    validate(row_key('hints',r),r['en'],r['zh'])
     c['ui'][r['id']]={'en':r['en'],'zh':r['zh'],'scope':r['scope']}
 stats['hints']=len(c['ui'])-stats['ui']
 for r in read('data/dynamic.csv'):
-    validate(r['id'],r['en'],r['zh'])
+    validate(row_key('dynamic',r),r['en'],r['zh'])
     c['ui'][r['id']]={'en':r['en'],'zh':r['zh'],'scope':r['scope']}
 stats['dynamic']=len(c['ui'])-stats['ui']-stats['hints']
+require(not unverified,('unknown layout edits',unverified))
 def strings(o):
     if isinstance(o,str):yield o
     elif isinstance(o,list):

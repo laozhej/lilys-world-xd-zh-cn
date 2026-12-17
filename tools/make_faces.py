@@ -14,7 +14,7 @@ upstreams=[
 ]
 def sha(file):return hashlib.sha256(file.read_bytes()).hexdigest()
 assert sha(src/'pixel.zip')=='aa6b4da3f80d95af45f41d74b37db0fa3a832d7f428adeb7234b4758d50bbae9'
-notices=['LilyCN 1.1.0 — font notices / 字体说明\n\nThe three renamed typeface subsets are modified versions for this patch. The text below retains each upstream license and copyright notice. Subsets are distributed under the SIL Open Font License, Version 1.1. No game font is included.\n']
+notices=['LilyCN 1.2.0 — font notices / 字体说明\n\nThe three renamed typeface subsets are modified versions for this patch. The text below retains each upstream license and copyright notice. Subsets are distributed under the SIL Open Font License, Version 1.1. No game font is included.\n']
 with zipfile.ZipFile(src/'pixel.zip') as z:
     (src/upstreams[0][1]).write_bytes(z.read(upstreams[0][1]))
     for name in ['OFL.txt','LICENSES/ark-pixel/OFL.txt','LICENSES/cubic-11/OFL.txt','LICENSES/galmuri/LICENSE.txt']:
@@ -42,7 +42,7 @@ for kind,name,checksum,credit in upstreams:
     subsetter.subset(tt)
     family='LilyCN '+kind
     # Replace family/style/unique/PS records, including localized family aliases.
-    replacements={1:family,2:'Regular',3:family+' 1.100',4:family+' Regular',5:'Version 1.100',6:'LilyCN'+kind+'-Regular',16:family,17:'Regular'}
+    replacements={1:family,2:'Regular',3:family+' 1.200',4:family+' Regular',5:'Version 1.200',6:'LilyCN'+kind+'-Regular',16:family,17:'Regular'}
     names=tt['name']
     names.names=[x for x in names.names if x.nameID not in replacements and x.nameID not in [7,10,18,20,21,22,25]]
     replacements[10]='Modified subset for LilyCN, based on '+credit+'. Original design by upstream contributors.'

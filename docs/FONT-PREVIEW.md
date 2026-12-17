@@ -1,4 +1,17 @@
-# Lily CN 1.1.0 字体实机对照
+# Lily CN 1.2.0 字体实机对照
+
+## 图标排版
+
+| 场景 | 英文排版 | 1.1.0 中文 | 1.2.0 中文 |
+|---|---|---|---|
+| 主桌面 | [英文](../evidence/layoutpagesShip2-english.png) | [升级前](../evidence/layoutBefore2-desktop.png) | [升级后](../evidence/layoutpagesShip2-desktop.png) |
+| 第二个桌面 | [英文](../evidence/layoutpagesShip4-english.png) | [升级前](../evidence/layoutBefore4-desktop.png) | [升级后](../evidence/layoutpagesShip4-desktop.png) |
+
+可对照“即时通讯”“复习指南”“回收站”“照片”“设置”和“已恢复的文件”。插件仅改变文字排版，图标和点击范围保持不变。
+
+其他实测页面包括[回收站](../evidence/layoutMore2-bin.png)、[相册](../evidence/layoutpagesShip2-alex.png)、[执照详情](../evidence/layoutpagesShip2-license.png)、[寻人网站](../evidence/layoutpagesShip4-help.png)和[上网记录](../evidence/layoutMore2-archive.png)。
+
+## 字体
 
 解压后用浏览器打开 [离线字体对照页](../evidence/preview.html)，可在同一位置切换五个画面和三种模式。三种模式使用同一游戏副本和同一份译文。图片均由游戏相机读回，可以在解压后的 `evidence` 目录查看原尺寸。网页、聊天及片尾截图可能涉及剧透。
 

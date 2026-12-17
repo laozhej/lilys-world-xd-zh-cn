@@ -147,6 +147,7 @@ public sealed partial class Probe : BaseUnityPlugin
                 }
             }
             if(test.StartsWith("faces"))yield return Guard("fonts",FontRoute());
+            if(test.StartsWith("layout"))yield return Guard("layout",LayoutRoute(test[test.Length-1]-'0'));
             if(test.StartsWith("focus"))yield return Guard("focus",Focus(test[test.Length-1]-'0'));
             if(test=="stockFaces"){
                 yield return Guard("stock",Explore(2));

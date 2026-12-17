@@ -9,6 +9,7 @@ ck=base/'.private/test/game/checks'
 out=base/'evidence'
 out.mkdir(exist_ok=True)
 modes=['qaShip3','focusShip2','qaShip2','qaShip4','qaShip5','qaShip-en2','qaShip-en4','pocShipRestart','pocShip','facesY2K','facesenglish','facesplain']
+modes+=['layoutShipplain2','layoutShipplain4','layoutpagesShip2','layoutpagesShip4','storeEnglish','layoutMore2']
 def lines(p):return p.read_text(encoding='utf-8-sig',errors='replace').splitlines()
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 checks=[]
@@ -17,7 +18,7 @@ for mode in modes:
     bep=lines(ck/(mode+'-bep.log'))
     plain=lines(ck/(mode+'-player.log'))
     assertions=lines(ck/(mode+'-assert.log'))
-    assert any('Loading [Lily CN 1.1.0]' in line for line in bep),mode
+    assert any('Loading [Lily CN 1.2.0]' in line for line in bep),mode
     assert assertions and all(a.strip().startswith("PASS ") for a in assertions),mode
     assert any('PROBE END' in line for line in bep)
     fail=[x for x in bep+plain if re.search(r'^\[Error\s+:|^\[Fatal\s+:|^\w+Exception:|Failed to register command|was not found in the .*font asset|unable to add the character|Can not play a disabled audio|unhandled exception',x,re.I)]
@@ -51,7 +52,7 @@ for p in ['installer-report.log','baseline-check.json']:
     shutil.copyfile('out/'+p,out/p)
 release=lines(Path('.private/installQA/release-test.log'))
 assert any('1 plugin to load' in s for s in release)
-assert any('Lily CN 1.1.0' in s for s in release)
+assert any('Lily CN 1.2.0' in s for s in release)
 assert sum('Typography ' in s and 'family=' in s for s in release)==3
 assert any('scene=1 language=' in s for s in release)
 (out/'standalone.log').write_text('\n'.join(release)+'\n',encoding='utf-8')
@@ -64,6 +65,30 @@ snapshots=['pocShip-boot','pocShip-disclaimer','qaShip2-scene2','qaShip2-dialogu
 for name in ['facesplain','facesY2K','facesenglish']:
     for sample in ['blog','posts','maze','desktop','stars']:
         if name+'-'+sample not in snapshots:snapshots.append(name+'-'+sample)
+layout={}
+for scene in (2,4):
+    info={}
+    for mode in ('layoutBefore','layoutpagesShip','layoutShipplain'):
+        prefix=mode+str(scene)
+        if mode=='layoutBefore':
+            assert any('Loading [Lily CN 1.1.0]' in x for x in lines(ck/(prefix+'-bep.log')))
+        snapshots.append(prefix+'-desktop')
+        if mode=='layoutpagesShip':snapshots.append(prefix+'-english')
+        rows=json.loads((ck/(prefix+'-all-layout.json')).read_text(encoding='utf-8-sig'))
+        icons=[r for r in rows if r['icon']]
+        assert len(icons)==(16 if scene==2 else 8)
+        if mode!='layoutBefore':
+            assert not any(r['trunc'] for r in rows)
+            assert all(len(r['lines'])==1 and abs(r['dx'])<2 and r['align']=='Center' for r in icons)
+        info[mode]=dict(samples=len(rows),truncated=sum(r['trunc'] for r in rows),
+            active_icons=sum(r['active'] for r in icons),
+            icons={r['path']:dict(label=r['raw'],active=r['active'],lines=len(r['lines']),offset=round(r['dx'],3),size=r['sz']) for r in icons})
+    layout[scene]=info
+for page in ['call','iris','irisw','alex','medabout','license','therapy','vent','patient']:
+    snapshots.append('layoutpagesShip2-'+page)
+for page in ['missing','help','simon','record']:snapshots.append('layoutpagesShip4-'+page)
+for page in ['bin','archive','result','music','career']:snapshots.append('layoutMore2-'+page)
+(out/'layout-audit.json').write_text(json.dumps(layout,ensure_ascii=False,indent=1),encoding='utf-8')
 shutil.copyfile('tools/preview.html',out/'preview.html')
 for s in snapshots:
     p=ck/(s+'.png')

@@ -1,4 +1,4 @@
-﻿param([int]$TestPid)
+param([int]$TestPid)
 $proc=Get-Process -Id $TestPid -ErrorAction SilentlyContinue
 if(!$proc){return}
 $qaRoot=Split-Path -Parent $PSScriptRoot

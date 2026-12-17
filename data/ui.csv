@@ -1,6 +1,6 @@
 ﻿id,scope,en,zh
-quiz_happiness,QuizManager.questions,"Do you want to be happy?","你想过得幸福吗？"
-quiz_change,QuizManager.questions,"Is there something about yourself you wish you could change?","你想改变自己身上的某些地方吗？"
+quiz_happiness,QuizManager.questions,"Do you want to be happy?",你想过得幸福吗？
+quiz_change,QuizManager.questions,"Is there something about yourself you wish you could change?",你想改变自己身上的某些地方吗？
 quiz_appearance,QuizManager.questions,Do looks matter?,外表重要吗？
 quiz_loneliness,QuizManager.questions,Have you ever felt lonely?,你感到过孤独吗？
 quiz_envy,QuizManager.questions,Have you ever felt jealous of a friend?,你嫉妒过自己的朋友吗？
@@ -117,7 +117,7 @@ page_seraphine_blog,AddressSystemHookup.offsitePagesNew.pageTitle,Seraphine Blog
 page_iris_blog,AddressSystemHookup.offsitePagesNew.pageTitle,Iris Blog,Iris 的博客
 page_information,AddressSystemHookup.offsitePagesNew.pageTitle,Information,信息
 page_radiant_path,AddressSystemHookup.offsitePagesNew.pageTitle,Radiant Path,光明之路
-page_chronicle_search,AddressSystemHookup.offsitePagesNew.pageTitle,Calasbas Search,Calasbas 搜索
+page_chronicle_search,AddressSystemHookup.offsitePagesNew.pageTitle,Calasbas Search,卡拉巴萨斯搜索
 page_chronicle,AddressSystemHookup.offsitePagesNew.pageTitle,Calabasas Chronicle,卡拉巴萨斯纪事报
 app_browser,TaskBar.entries.appName,Browser,浏览器
 app_study_guide,TaskBar.entries.appName,Study Guide,学习指南

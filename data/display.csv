@@ -1,0 +1,30 @@
+﻿id,scope,en,zh,note
+prompt,ConsoleHackAnimationLocalized,C:\Users\Lily>,C:\用户\Lily>,游戏内置中英文本，补丁负责选择语言。
+host,ConsoleHackAnimationLocalized,radiantpath-server.net,radiantpath-server.cn,游戏内置中英文本，补丁负责选择语言。
+statusLines1,ConsoleHackAnimationLocalized,[+] Device found: LILY-PC,[+] 已检测到设备: LILY-PC,游戏内置中英文本，补丁负责选择语言。
+statusLines2,ConsoleHackAnimationLocalized,[+] Connecting to Radiant Path server...,[+] 正在连接 Radiant Path 服务器...,游戏内置中英文本，补丁负责选择语言。
+statusLines3,ConsoleHackAnimationLocalized,[+] Connection established.,[+] 连接成功。,游戏内置中英文本，补丁负责选择语言。
+statusLines4,ConsoleHackAnimationLocalized,[+] Radiant Path access granted.,[+] Radiant Path 已获得访问权限。,游戏内置中英文本，补丁负责选择语言。
+statusLines5,ConsoleHackAnimationLocalized,[+] Preparing to copy local files...,[+] 准备复制本地文件...,游戏内置中英文本，补丁负责选择语言。
+transferLines1,ConsoleHackAnimationLocalized,[>] Reading Lily’s files...,[>] 正在读取 Lily 的文件...,游戏内置中英文本，补丁负责选择语言。
+transferLines2,ConsoleHackAnimationLocalized,[>] Photos...,[>] 照片...,游戏内置中英文本，补丁负责选择语言。
+transferLines3,ConsoleHackAnimationLocalized,[>] Documents...,[>] 文档...,游戏内置中英文本，补丁负责选择语言。
+transferLines4,ConsoleHackAnimationLocalized,[>] Messages...,[>] 聊天记录...,游戏内置中英文本，补丁负责选择语言。
+transferLines5,ConsoleHackAnimationLocalized,[>] Sending to Radiant Path...,[>] 正在发送到 Radiant Path...,游戏内置中英文本，补丁负责选择语言。
+console1,ConsoleTransferInterrupted,C:\Users\Lily>initiate_transfer.exe --target=mainframe.net --authkey=9X2-7TR-HQ1,C:\用户\Lily>initiate_transfer.exe --target=mainframe.cn --authkey=9X2-7TR-HQ1,游戏内置中英文本，补丁负责选择语言。
+console2,ConsoleTransferInterrupted,[+] Initializing secure handshake...,[+] 正在初始化安全握手...,游戏内置中英文本，补丁负责选择语言。
+console3,ConsoleTransferInterrupted,[+] Verifying encryption keys...,[+] 正在验证加密密钥...,游戏内置中英文本，补丁负责选择语言。
+console4,ConsoleTransferInterrupted,[+] Authentication successful.,[+] 身份验证成功。,游戏内置中英文本，补丁负责选择语言。
+console5,ConsoleTransferInterrupted,[+] Preparing data stream...,[+] 正在准备数据流...,游戏内置中英文本，补丁负责选择语言。
+console6,ConsoleTransferInterrupted,[+] Transferring emails... (complete),[+] 正在传输电子邮件...(完成),游戏内置中英文本，补丁负责选择语言。
+console8,ConsoleTransferInterrupted,"C:\Users\Lily>transfer_data --source=""C:\Users\You\Documents"" --recursive --stealth","C:\用户\Lily>transfer_data --source=""C:\用户\You\Documents"" --recursive --stealth",游戏内置中英文本，补丁负责选择语言。
+array1,ConsoleTransferInterrupted,[Transfer] Copying: photo_gallery_01.jpg,[Transfer] 正在复制: photo_gallery_01.jpg,游戏内置中英文本，补丁负责选择语言。
+array2,ConsoleTransferInterrupted,[Transfer] Copying: photo_gallery_02.jpg,[Transfer] 正在复制: photo_gallery_02.jpg,游戏内置中英文本，补丁负责选择语言。
+array3,ConsoleTransferInterrupted,[Transfer] Copying: photo_gallery_03.jpg,[Transfer] 正在复制: photo_gallery_03.jpg,游戏内置中英文本，补丁负责选择语言。
+array5,ConsoleTransferInterrupted,[Error] Connection lost. Transfer aborted.,[错误] 连接已丢失。传输已中止。,游戏内置中英文本，补丁负责选择语言。
+clue,Calculator,Ohio,俄亥俄州（Ohio）,保留谜题所需的英文拼写。
+date,DisplayDateMessenger,"MMMM d, yyyy",yyyy年M月d日,日期格式，数值由游戏提供。
+native,AspectRatioEnforcer,{height}p (Native),{height}p（原生）,分辨率模板，保留实际数字。
+email,Mail,"<b>On {date}, {name} {email} wrote:</b>",<b>{date}，{name} {email} 写道：</b>,邮件回复头，保留原日期、发件人和邮箱格式。
+score,ShooterScoreManager,Score: {value},得分：{value},计分模板，数值由游戏提供。
+task,Task,<s>{task}</s>,<s>{任务译文}</s>,已完成的任务沿用删除线。具体任务见动态界面。

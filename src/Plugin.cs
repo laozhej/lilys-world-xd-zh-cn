@@ -30,7 +30,7 @@ namespace LilyCN
         public Dictionary<string,UiRow> ui {get;set;}
     }
 
-    [BepInPlugin(Id, "Lily CN", "1.1.0")]
+    [BepInPlugin(Id, "Lily CN", "1.2.0")]
     [BepInProcess("lily's world XD.exe")]
     public sealed class Plugin : BaseUnityPlugin
     {

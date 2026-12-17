@@ -41,11 +41,12 @@
   "ui": 168,
   "hints": 9,
   "dynamic": 7,
-  "warm_chars": 1975,
+  "warm_chars": 1976,
   "checks": {
+    "reviewed_breaks_removed": 106,
     "rich_tags": 4980,
-    "linebreaks": 1832,
+    "linebreaks": 1726,
     "protected": 87
   },
-  "json_sha256": "718f81ea5d1781cab3169c557bb05e3dc8643a8f03f89ea9061611a80a774fcf"
+  "json_sha256": "a355707e81615d236b0bff8d59c9d5b25e549f77fa578d8017f118dbdff8a90e"
 }

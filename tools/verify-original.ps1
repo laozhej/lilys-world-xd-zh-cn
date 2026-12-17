@@ -1,4 +1,4 @@
-﻿param(
+param(
     [string]$Game="F:\Steam\steamapps\common\lily's world XD"
 )
 $ErrorActionPreference='Stop'

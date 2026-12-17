@@ -1,0 +1,5 @@
+# Keep byte-exact input files, especially quoted CSV text with embedded CR/LF.
+* -text
+*.png binary
+*.ttf binary
+*.zip binary
