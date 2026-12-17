@@ -1,0 +1,8 @@
+﻿id,scope,en,zh
+dyn.score,ShooterScoreManager,Score:,得分：
+dyn.os,RadiantPathSystemAwareness,<b>OPERATING SYSTEM:</b>,<b>操作系统：</b>
+dyn.session,RadiantPathSystemAwareness,<b>SESSION LENGTH:</b>,<b>本次时长：</b>
+dyn.time,RadiantPathSystemAwareness,<b>LOCAL TIME:</b>,<b>本地时间：</b>
+dyn.state,RadiantPathSystemAwareness,<b>Status:</b> Active,<b>状态：</b> 在线
+dyn.observer,RadiantPathSystemAwareness,<b>YOU ARE BEING OBSERVED</b>,<b>有人在监视你</b>
+dyn.voice,PhoneObjectiveController,"Hey, is everything okay? I haven't heard from you in a while.",嘿，你还好吗？好久没你的消息了。

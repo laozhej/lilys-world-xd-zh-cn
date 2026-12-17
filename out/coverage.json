@@ -1,0 +1,51 @@
+{
+  "i2": {
+    "text": 352,
+    "english": 303,
+    "unchanged": 77
+  },
+  "yarn": {
+    "SeclinkChat": 199,
+    "SteamChatProject": 8,
+    "PhoneChatProgram": 460,
+    "AlexSeclink": 72
+  },
+  "video": 232,
+  "phone": 18,
+  "code": 152,
+  "tmp_distinct": {
+    "text": 1003,
+    "i2": 24,
+    "keep": 164,
+    "dynamic": 4
+  },
+  "extra_distinct": {
+    "text": 99,
+    "keep": 27
+  },
+  "tmp_instances": {
+    "text": 2756,
+    "i2": 165,
+    "keep": 1687,
+    "dynamic": 44
+  },
+  "surfaces": {
+    "localize": 1541,
+    "handoff": 4652,
+    "empty": 34,
+    "disabled": 298,
+    "missing": 3,
+    "final": 15
+  },
+  "tmp_bound": 4426,
+  "ui": 168,
+  "hints": 9,
+  "dynamic": 7,
+  "warm_chars": 1975,
+  "checks": {
+    "rich_tags": 4980,
+    "linebreaks": 1832,
+    "protected": 87
+  },
+  "json_sha256": "718f81ea5d1781cab3169c557bb05e3dc8643a8f03f89ea9061611a80a774fcf"
+}

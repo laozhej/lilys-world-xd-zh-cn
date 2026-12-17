@@ -1,0 +1,159 @@
+"""Create the runtime JSON from the reviewed workbooks. All text comparisons are ordinal."""
+import csv,hashlib,json,os,re,sys
+from collections import Counter,defaultdict
+from pathlib import Path
+root=Path(__file__).resolve().parents[1]
+os.chdir(root)
+Path("out").mkdir(exist_ok=True)
+src=Path(os.environ.get("LILY_REA","D:/Documents/Some game REAs/lily-world-XD-rea"))
+partial="--partial" in sys.argv
+def read(path):
+    with open(path,encoding="utf-8-sig",newline="") as f:return list(csv.DictReader(f))
+def save(path,rows):
+    with open(path,"w",encoding="utf-8-sig",newline="") as f:
+        w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+def sha(s):return hashlib.sha256(s.encode('utf-8')).hexdigest()
+def require(b,msg):
+    if not b:raise ValueError(msg)
+def guard(s):
+    return re.findall(r'</?[A-Za-z][a-zA-Z0-9-]*(?:[ =][^<>\r\n]*)?>|\[(?:[^\[\]\r\n]+)\]|\{[^{}\r\n]*\}|\r\n|\n|\r|\t',s)
+checks=Counter()
+def validate(key,en,zh):
+    require(zh.strip() and '\ufffd' not in zh,('blank/encoding',key))
+    a,b=guard(en),guard(zh)
+    require(a==b,('markup',key,a[:48],b[:48]))
+    checks['rich_tags']+=sum(t.startswith('<') for t in a)
+    checks['linebreaks']+=sum(t[0] in '\n\r' for t in a)
+    checks['protected']+=sum(t[0] in '[{' for t in a)
+def original(name,book,n):
+    rs=read(f'data/{name}.csv')
+    base=read(src/f'handoff_{book}.csv')
+    require(len(base)==len(rs)==n,('length',name,len(rs)))
+    for i,(x,y) in enumerate(zip(rs,base)):
+        require(all(x[k]==v for k,v in y.items() if k!='zh'),('different source',name,i))
+    return rs
+c={'schema':1,'repairMissingBindings':True,'i2':{},'yarn':{},'subs':{},'texts':{},'keys':{},'ui':{}}
+stats={}
+i2=original('i2','i2_terms',367)
+eng={}
+for r in i2:
+    key=r['term']
+    require(key not in c['i2'],('term',key))
+    if r['term_type']!='0':
+        require(not r['zh'],('translated resource',r['idx']));continue
+    validate('I2 '+r['idx'],r['en'] or key,r['zh'])
+    c['i2'][key]=r['zh']
+    if r['en']:eng[r['en']]=r['zh']
+stats['i2']={'text':len(c['i2']),'english':sum(bool(r['en']) and r['term_type']=='0' for r in i2),'unchanged':sum((r['en'] or r['term'])==r['zh'] for r in i2 if r['term_type']=='0')}
+for r in original('yarn','yarn_lines',739):
+    d=c['yarn'].setdefault(r['project'],{})
+    k=r['line_id']
+    require(k not in d and k.startswith('line:'),('line',k))
+    validate(k,r['en'],r['zh'])
+    for p in ['Me:', 'Them:', 'Friend:']:
+        require(r['en'].startswith(p)==r['zh'].startswith(p),('speaker',k))
+    d[k]=r['zh']
+stats['yarn']={k:len(v) for k,v in c['yarn'].items()}
+for name,book,n in [('video','video_subtitles',232),('phone','phone_voicemail',18),('code','code_subtitles',152)]:
+    for r in original(name,book,n):
+        if name=='code':
+            k=r['class'];idx=int(r['idx']);a,b,en=r['startTime'],r['endTime'],r['text']
+        else:
+            k='/'.join([name,r['scene'],r['object_path_id']]);idx=int(r['index']);a,b,en=r['start'],r['end'],r['en']
+        validate(k+':'+str(idx),en,r['zh'])
+        d=c['subs'].setdefault(k,[])
+        if name!='code':require(idx==len(d),('order',k,idx))
+        d.append(dict(id=idx,start=float(a.rstrip('f')),end=float(b.rstrip('f')),source=sha(en),zh=r['zh']))
+    stats[name]=n
+tmp=read('data/tmp_source.csv')
+work=sum((read(f'data/tmp_{x}.csv') for x in [0,450,820]),[])
+require(len(tmp)==len(work)==1195,'TMP count')
+for n,(s,r) in enumerate(zip(tmp,work)):
+    require(all(r[k]==v for k,v in s.items()) and int(r['id'])==n,('TMP source',n))
+more=[]
+if not partial or Path('data/extra.csv').exists():
+    more=read('data/extra.csv')
+    original_more=read('data/extra_source.csv')
+    require(len(more)==len(original_more)==126,'extra count')
+    for n,(s,r) in enumerate(zip(original_more,more)):
+        require(all(r[k]==v for k,v in s.items()),('extra source',n))
+decisions={}
+for r in work+more:
+    en=r['en']; k=r['kind']
+    if k=='i2':
+        original_row=i2[int(r['exact_i2_idx'])]
+        require(en==original_row['en'],r['id'])
+        r['zh']=original_row['zh']
+    if k in ('text','i2'):
+        validate('TMP '+r['id'],en,r['zh'])
+        eng[en]=r['zh']
+    else:
+        require(k in ('keep','dynamic') and not r['zh'],('kind',r['id']))
+        eng.pop(en,None)
+    decisions[en]=(r['id'],k)
+stats['tmp_distinct']=dict(Counter(r['kind'] for r in work))
+stats['extra_distinct']=dict(Counter(r['kind'] for r in more))
+original_map=json.loads((src/'nonlocalized_tmp_texts.json').read_text(encoding='utf-8-sig'))
+units={(scene,str(pid)):en for scene,items in original_map.items() for pid,en in items}
+scan=read('.private/scan.csv')
+all_rows=[];audit=Counter();seen=set()
+for r in scan:
+    scene,pid,en=r['scene'],r['pid'],r['en']
+    if not en.strip():continue
+    obj=scene+':'+pid
+    origin='localize'
+    if (scene,pid) in units:
+        require(units[(scene,pid)]==en and not r['loc'],('TMP scan',obj))
+        seen.add(obj)
+        origin='handoff'
+    elif scene=='level3':origin='final'
+    elif r['enabled']=='0':origin='disabled'
+    elif not r['term']:origin='empty'
+    elif r['term'] not in c['i2']:origin='missing'
+    kind=decisions.get(en,('', 'i2' if en in eng else 'keep'))[1]
+    zh=eng.get(en,'')
+    if origin=='handoff':audit[kind]+=1
+    if zh and zh!=en:
+        sig=sha(en)
+        text=c['texts'].setdefault(sig,dict(zh=zh,refs=[]))
+        require(text['zh']==zh,'conflict')
+        text['refs'].append(obj)
+        c['keys'][obj]=r['path']
+        if any(x in en for x in ('[date]','[adminname]','[admin name]')):text['template']=en
+    all_rows.append({'key':obj,'path':r['path'],'source':origin,'decision':kind,'id':decisions.get(en,('',''))[0],'term':r['term'],'en':en,'zh':zh})
+require(len(units)==len(seen)==4652,'incomplete TMP path set')
+stats['tmp_instances']=dict(audit)
+stats['surfaces']=dict(Counter(r['source'] for r in all_rows))
+stats['tmp_bound']=len(c['keys'])
+save('out/coverage.csv',all_rows)
+Path('out/audit.json').write_text(json.dumps([r for r in all_rows if r['source']=='handoff'],ensure_ascii=False),encoding='utf-8')
+if not partial or Path('data/ui.csv').exists():
+    for r in read('data/ui.csv'):
+        validate(r['id'],r['en'],r['zh'])
+        require(r['id'] not in c['ui'],r['id'])
+        c['ui'][r['id']]={'en':r['en'],'zh':r['zh'],'scope':r['scope']}
+stats['ui']=len(c['ui'])
+for r in read("data/hints.csv"):
+    validate(r['id'],r['en'],r['zh'])
+    c['ui'][r['id']]={'en':r['en'],'zh':r['zh'],'scope':r['scope']}
+stats['hints']=len(c['ui'])-stats['ui']
+for r in read('data/dynamic.csv'):
+    validate(r['id'],r['en'],r['zh'])
+    c['ui'][r['id']]={'en':r['en'],'zh':r['zh'],'scope':r['scope']}
+stats['dynamic']=len(c['ui'])-stats['ui']-stats['hints']
+def strings(o):
+    if isinstance(o,str):yield o
+    elif isinstance(o,list):
+        for x in o:yield from strings(x)
+    elif isinstance(o,dict):
+        for x in o.values():yield from strings(x)
+letters=Counter(t for v in strings({k:c[k] for k in c if k!='keys'}) for t in v if 0x3000<=ord(t)<=0x9fff or 0xff01<=ord(t)<=0xffef or t in '—–…·“”‘’《》「」')
+c['glyphs']=''.join(t for t,_ in letters.most_common())
+stats['warm_chars']=len(c['glyphs'])
+stats['checks']=dict(checks)
+path=Path("out/zh-CN.json")
+path.write_text(json.dumps(c,ensure_ascii=False,indent=1),encoding='utf-8',newline='\n')
+stats['json_sha256']=hashlib.sha256(path.read_bytes()).hexdigest()
+Path('out/coverage.json').write_text(json.dumps(stats,indent=2,ensure_ascii=False),encoding='utf-8')
+print(json.dumps(stats,ensure_ascii=False))
+

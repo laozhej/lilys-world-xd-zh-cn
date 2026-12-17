@@ -1,0 +1,181 @@
+﻿id,scope,en,zh
+quiz_happiness,QuizManager.questions,"Do you want to be happy?","你想过得幸福吗？"
+quiz_change,QuizManager.questions,"Is there something about yourself you wish you could change?","你想改变自己身上的某些地方吗？"
+quiz_appearance,QuizManager.questions,Do looks matter?,外表重要吗？
+quiz_loneliness,QuizManager.questions,Have you ever felt lonely?,你感到过孤独吗？
+quiz_envy,QuizManager.questions,Have you ever felt jealous of a friend?,你嫉妒过自己的朋友吗？
+quiz_mirror,QuizManager.questions,Have you ever looked in the mirror and been disappointed with your appearance?,你照镜子时，有没有对自己的长相感到失望过？
+quiz_extremes,QuizManager.questions,Do you believe extreme actions can be justified?,你认为有时候采取极端手段也是情有可原的吗？
+quiz_absence,QuizManager.questions,Have you ever felt that the lives of those around you would be better if you weren’t in them?,你有没有想过，如果没有你，身边的人反而会过得更好？
+quiz_death,QuizManager.questions,Have you ever wanted to die?,你有过想死的念头吗？
+quiz_sacrifice,QuizManager.questions,Would you give up everything to be truly happy?,为了得到真正的幸福，你愿意放弃一切吗？
+friendship_gossip_question,SimpleQuizManager.questions.questionText,You just got MAJOR gossip. Who do you tell first?,你刚听到一个超劲爆的八卦。第一个告诉谁？
+friendship_gossip_yes,SimpleQuizManager.questions.yesLabel,Her. We tell each other everything!,当然是她！我俩无话不说！
+friendship_gossip_maybe,SimpleQuizManager.questions.maybeLabel,"My group chat of besties, which of course she’s in!",发到闺蜜群里，她当然也在群里啦！
+friendship_gossip_no,SimpleQuizManager.questions.noLabel,Someone else. She’ll hear from me eventually.,先告诉别人。反正我早晚会跟她说的。
+friendship_cheating_question,SimpleQuizManager.questions.questionText,You catch her boyfriend cheating. What do you do?,你撞见她男朋友劈腿了。你会怎么做？
+friendship_cheating_yes,SimpleQuizManager.questions.yesLabel,Go to her house with ice cream and face masks. Telling her this news won’t be easy and she needs comfort.,带上冰淇淋和面膜去她家。这事儿可不好开口，她肯定需要人安慰。
+friendship_cheating_maybe,SimpleQuizManager.questions.maybeLabel,Encourage her to break up with him but do not tell her what you saw.,劝她跟他分手，但不告诉她我撞见了什么。
+friendship_cheating_no,SimpleQuizManager.questions.noLabel,Nothing. This isn’t your business.,什么也不做。这事跟我没关系。
+friendship_fight_question,SimpleQuizManager.questions.questionText,Have you had a serious fight? What happened?,你们大吵过一架吗？后来怎么样了？
+friendship_fight_yes,SimpleQuizManager.questions.yesLabel,"We both apologized, and now we’re stronger than ever!",我俩都道了歉，现在比以前还要好！
+friendship_fight_maybe,SimpleQuizManager.questions.maybeLabel,"We’re okay now, but getting through that wasn’t easy.",现在没事了，可那阵子真挺难熬的。
+friendship_fight_no,SimpleQuizManager.questions.noLabel,"We’re not close enough to fight / We fought, and we’re not as close anymore.",我俩还没熟到会吵架的地步 / 吵过，后来就没那么亲了。
+friendship_frequency_question,SimpleQuizManager.questions.questionText,How often do you talk?,你们平时多久聊一次？
+friendship_frequency_yes,SimpleQuizManager.questions.yesLabel,Every day,天天聊
+friendship_frequency_maybe,SimpleQuizManager.questions.maybeLabel,Every week,每周都聊
+friendship_frequency_no,SimpleQuizManager.questions.noLabel,Here and there,偶尔聊聊
+friendship_crush_question,SimpleQuizManager.questions.questionText,You have a crush. Do you tell her?,你有喜欢的人了。会告诉她吗？
+friendship_crush_yes,SimpleQuizManager.questions.yesLabel,"Yes, and we have a secret nickname for him too!",会啊，我俩还给他取了个只有我们知道的外号呢！
+friendship_crush_maybe,SimpleQuizManager.questions.maybeLabel,Yes. Someone has to call dibs!,会啊！得先说好，他可是我先看上的！
+friendship_crush_no,SimpleQuizManager.questions.noLabel,No. What if she steals him?,不说。万一她把他抢走了呢？
+friendship_best_friend_question,SimpleQuizManager.questions.questionText,"If she called someone else her best friend, how would you feel?",要是她说别人是她最好的朋友，你会怎么想？
+friendship_best_friend_yes,SimpleQuizManager.questions.yesLabel,She would never do that!,她才不会这么说呢！
+friendship_best_friend_maybe,SimpleQuizManager.questions.maybeLabel,Disappointed. I thought we were close enough to be besties.,挺失落的。我还以为我俩已经算得上闺蜜了。
+friendship_best_friend_no,SimpleQuizManager.questions.noLabel,Nothing. That’s what I expected.,没什么感觉，早就猜到了。
+friendship_trust_question,SimpleQuizManager.questions.questionText,Do you actually trust her or just have fun with her?,你是真的信任她，还是只觉得跟她玩得来？
+friendship_trust_yes,SimpleQuizManager.questions.yesLabel,She knows all of my secrets AND we have the best time together.,我的秘密她全知道，而且我俩一起玩的时候最开心！
+friendship_trust_maybe,SimpleQuizManager.questions.maybeLabel,"I trust her, but not with all of my secrets.",我信任她，但有些秘密我还是会留给自己。
+friendship_trust_no,SimpleQuizManager.questions.noLabel,"She’s a vibe, and that’s it!",跟她玩挺嗨的，就这样！
+friendship_call_question,SimpleQuizManager.questions.questionText,How would she react if you called her out of the blue?,要是你冷不丁给她打个电话，她会有什么反应？
+friendship_call_yes,SimpleQuizManager.questions.yesLabel,“Hey girl! Tell me EVERYTHING.”,“姐妹！快快快，从头到尾都跟我说说！”
+friendship_call_maybe,SimpleQuizManager.questions.maybeLabel,“What’s up? Why are you calling?”,“怎么了？怎么突然打电话来？”
+friendship_call_no,SimpleQuizManager.questions.noLabel,She wouldn’t answer.,她不会接。
+journal_mirror,JournalController.messages.message,do i look pretty?,我漂亮吗？
+journal_january_fifth,JournalController.messages.message,"1/5
+i found this cool dress up game!! i already know iris would love this. note to self: send it to her and don't say anything xD
+
+in other news, i really can’t stand mom. she’s on a “health cleanse” and it’s made her even more annoying. i came home from school and i was hungry so i asked if there was food but she just yelled at me. ever since dad left us, she’s been obsessed with her diet. seraphine says i should try to understand what my mom is going through but i feel like that doesn’t justify her for insulting me all the time.
+
+another big update: i got pills for my “depression.” so far i’ve just been getting terrible headaches from it but dr. whitmore told me i have to stick it through. honestly, i’m shaking even typing this. will i still be “me” on these meds? am i going to need medication to feel normal for the rest of my life? i havent told anyone but iris about this cuz i dont want everyone to think im some friendless freak who needs drugs to be “normal.” im sure someone at school will find out and ill be psycho girl soon enough.
+","1/5
+我发现了一个超好玩的换装游戏！！Iris 肯定也会喜欢。记一下，回头直接发给她，啥都别说 xD
+
+还有，我真的受不了我妈了。她最近在搞什么“健康排毒”，比以前还烦人。我放学回家肚子饿，就问了句有没有吃的，她就劈头盖脸地冲我吼。自从爸爸离开我们以后，她成天就惦记着怎么控制饮食。Seraphine 说我应该试着体谅妈妈现在有多难，可就算这样，她也不能一天到晚骂我吧。
+
+还有件大事，我拿到治“抑郁症”的药了。吃到现在，除了头疼得要命，别的感觉一点都没有，可 Whitmore 医生说我得坚持吃下去。说真的，我现在打这些字，手都在抖。吃了这些药，我还会是“我”吗？难道我这辈子都得靠吃药才能感觉自己是个正常人吗？这事我只告诉了 Iris。我不想让大家觉得我是个连朋友都没有、得靠吃药才能“正常”的怪胎。学校里肯定会有人发现的。用不了多久，我就成了大家嘴里那个“神经病”了。
+"
+journal_plea,JournalController.messages.message,please make me beautiful,求求你，让我变漂亮吧。
+quiz_next,QuizManager.nextButtonText,Next,下一步
+quiz_finish,QuizManager.nextButtonText,Finish,完成
+quiz_empty,SimpleQuizManager.questionText,No questions assigned.,暂无题目。
+friendship_pass,FriendshipTest.congratsMessage,Congrats! You passed the test 💖,恭喜！你通过了测试 💖
+video_play,SimpleVideoPlayerUI.playPauseLabel,Play,播放
+video_pause,SimpleVideoPlayerUI.playPauseLabel,Pause,暂停
+phone_unknown_number,PhoneDialer.errorText,We do not recognize this number. Try again.,无法识别该号码，请重试。
+email_access_denied,EmailKeywordError.errorMessage,ACCESS DENIED: This address has been flagged.,拒绝访问。该邮箱地址已被标记。
+objective_next_victim,ObjectiveManager.overlayCaption,You're next.,下一个就是你。
+chat_two_members,SecretChatMemberUpdater,2 members,2 名成员
+chat_three_members,SecretChatMemberUpdater,3 members,3 名成员
+network_connected,WifiTray,Connected,已连接
+display_error,Calculator.displayText,Error,错误
+tab_unknown,TabManager,Unknown,未知
+tab_radiant_path,TabManager.listofTabs.pageName,The Radiant Path,光明之路
+tab_new,TabManager.listofTabs.pageName,New Tab,新标签页
+tab_secret_chat,TabManager.listofTabs.pageName,Secret Chat,秘密聊天
+tab_dress_up,TabManager.listofTabs.pageName,Dressup Game,换装游戏
+tab_medical_board,TabManager.listofTabs.pageName,Medical Board,医学委员会
+tab_news,TabManager.listofTabs.pageName,News,新闻
+tab_surgeon,TabManager.listofTabs.pageName,Dr. Oberon,Oberon 医生
+tab_people_search,TabManager.listofTabs.pageName,Find Real People,人物查询
+tab_newsletter,TabManager.listofTabs.pageName,Newsletter,邮件简报
+tab_portfolio,TabManager.listofTabs.pageName,Portfolio,作品集
+tab_business_search,TabManager.listofTabs.pageName,Business Search,企业查询
+tab_love_again,TabManager.listofTabs.pageName,Love Again,重新去爱
+tab_history,TabManager.listofTabs.pageName,History,历史
+tab_alex_blog,TabManager.listofTabs.pageName,Alex Never Sleeps,不睡觉的 Alex
+tab_iris_blog,TabManager.listofTabs.pageName,Iris Inks,Iris 的笔墨
+tab_bella_witch,TabManager.listofTabs.pageName,Bella Witch,Bella 女巫
+tab_after_cults,TabManager.listofTabs.pageName,Life After Cults,离开邪教后的生活
+tab_outdated,TabManager.listofTabs.pageName,Outdated,页面已过期
+tab_quiz,TabManager.listofTabs.pageName,Quiz,小测验
+tab_missing_people,TabManager.listofTabs.pageName,Missing People,失踪人口
+tab_friendship_test,TabManager.listofTabs.pageName,BFF Test,闺蜜测试
+page_home,Website.pages.pageTitle,Home,首页
+page_about,Website.pages.pageTitle,About,关于
+page_faq,Website.pages.pageTitle,FAQ,常见问题
+page_guestbook,Website.pages.pageTitle,Guestbook,留言板
+page_blog_posts,Website.pages.pageTitle,Blog Posts,博文
+page_posts,Website.pages.pageTitle,Posts,帖子
+page_login,Website.pages.pageTitle,Login,登录
+page_evelyn_profile,Website.pages.pageTitle,Evelyn Profile,Evelyn 的个人主页
+page_simon_profile,Website.pages.pageTitle,Simon Profile,Simon 的个人主页
+page_retreat,Website.pages.pageTitle,Retreat,静修营
+page_members,Website.pages.pageTitle,Members,成员
+page_members_area,Website.pages.pageTitle,Members Area,会员专区
+page_about_me,Website.pages.pageTitle,About Me,关于我
+page_playing,Website.pages.pageTitle,Playing,游戏中
+page_dress_up_result,Website.pages.pageTitle,That's Hot!,真火辣！
+page_practice,Website.pages.pageTitle,Practice,诊所介绍
+page_patients,Website.pages.pageTitle,Patients,患者专区
+page_our_team,Website.pages.pageTitle,Meet Our Team,认识我们的团队
+page_business_lookup,Website.pages.pageTitle,Bus Search,企业查询
+page_chat_unlocked,Website.pages.pageTitle,Chat Unlocked,已解锁聊天
+page_music,Website.pages.pageTitle,Music,音乐
+page_iris_comment,AddressSystemHookup.offsitePagesNew.pageTitle,Iris Comment,Iris 的留言
+page_seraphine_blog,AddressSystemHookup.offsitePagesNew.pageTitle,Seraphine Blog,Seraphine 的博客
+page_iris_blog,AddressSystemHookup.offsitePagesNew.pageTitle,Iris Blog,Iris 的博客
+page_information,AddressSystemHookup.offsitePagesNew.pageTitle,Information,信息
+page_radiant_path,AddressSystemHookup.offsitePagesNew.pageTitle,Radiant Path,光明之路
+page_chronicle_search,AddressSystemHookup.offsitePagesNew.pageTitle,Calasbas Search,Calasbas 搜索
+page_chronicle,AddressSystemHookup.offsitePagesNew.pageTitle,Calabasas Chronicle,卡拉巴萨斯纪事报
+app_browser,TaskBar.entries.appName,Browser,浏览器
+app_study_guide,TaskBar.entries.appName,Study Guide,学习指南
+app_secret_diary,TaskBar.entries.appName,Secret Diary,秘密日记
+app_email,TaskBar.entries.appName,Email,邮件
+app_buddy_list,TaskBar.entries.appName,Buddy List,好友列表
+app_photo_gallery,TaskBar.entries.appName,Photo Gallery,相册
+app_music_player,TaskBar.entries.appName,Music Player,音乐播放器
+app_settings,TaskBar.entries.appName,Settings,设置
+app_notes,TaskBar.entries.appName,Notes,便笺
+app_explorer,TaskBar.entries.appName,File Explorer,文件资源管理器
+app_audio,TaskBar.entries.appName,Audio,音频
+app_calculator,TaskBar.entries.appName,Calculator,计算器
+app_holes,TaskBar.entries.appName,Holes,孔洞图
+app_messenger,TaskBar.entries.appName,Messenger,即时通讯
+app_secret,TaskBar.entries.appName,Secret,秘密
+app_diet_log,TaskBar.entries.appName,Diet Log,饮食记录
+app_meditation,TaskBar.entries.appName,Meditation,冥想
+app_iris_apology,TaskBar.entries.appName,Iris Apology,Iris 的道歉视频
+app_cat_video,TaskBar.entries.appName,Cat video,猫咪视频
+app_recycle_bin,TaskBar.entries.appName,Recycle Bin,回收站
+app_before_edit,TaskBar.entries.appName,Before,以前
+app_save,TaskBar.entries.appName,Save,保存
+app_hidden_photos,TaskBar.entries.appName,Hidden Photos,隐藏照片
+app_tan_postop,TaskBar.entries.appName,E. Tan Post-Op,E. Tan 术后须知
+app_observed,TaskBar.entries.appName,Observed,正被监视
+app_recovered_files,TaskBar.entries.appName,Recovered Files,已恢复的文件
+group_files,TaskBar.groups.displayName,Files,文件
+group_notepad,TaskBar.groups.displayName,Notepad,记事本
+group_photos,TaskBar.groups.displayName,Photos,照片
+group_videos,TaskBar.groups.displayName,Videos,视频
+audio_iris_threat,VoicePlayIris.songTitles,Iris Threat,Iris 的威胁
+email_password_age,EmailKeywordError.errorMessage,Password changed 21 years ago,上次更改密码是在 21 年前
+inspect_painting,FlavorTextTrigger_UI.fallbackEnglish,This is a painting,这是一幅画。
+inspect_turntable,FlavorTextTrigger_UI.fallbackEnglish,This is a record player,这是一台唱片机。
+network_fallback,WifiTray.fallbackNetworkName,Local Area Connection,本地连接
+save_complete,SaveCompleteUI.completeText,Save Complete!,存档成功！
+goal_bed,ObjectiveManager.steps.localizedTemplate,Make the bed,整理床铺
+goal_paints,ObjectiveManager.steps.localizedTemplate,Grab paints.,拿上颜料。
+goal_painting,ObjectiveManager.steps.localizedTemplate,Finish painting.,完成这幅画。
+goal_phone,ObjectiveManager.steps.localizedTemplate,Answer the phone.,接电话。
+goal_desk,ObjectiveManager.steps.localizedTemplate,Clean the desk.,收拾书桌。
+goal_trash,ObjectiveManager.steps.localizedTemplate,Throw the trash away.,把垃圾扔掉。
+goal_computer,ObjectiveManager.steps.localizedTemplate,Check the computer.,查看电脑。
+goal_printer,ObjectiveManager.steps.localizedTemplate,Use the printer.,使用打印机。
+goal_gun,ObjectiveManager.steps.localizedTemplate,Find the gun.,找到枪。
+goal_gun_short,ObjectiveManager.steps.localizedTemplate,Find the gun,找到枪
+inspect_yarn,FlavorTextTrigger_UI.localizedTemplate,Dust coats the yarn; this hasn't been touched in years.,毛线上积了厚厚一层灰，已经好几年没人碰过了。
+inspect_night_sky,FlavorTextTrigger_UI.localizedTemplate,Paintings of the night sky. She truly is a skilled painter.,几幅描绘夜空的画。她的画功果然了得。
+inspect_peaches,FlavorTextTrigger_UI.localizedTemplate,Peaches are her favorite fruit.,桃子是她最爱吃的水果。
+inspect_album,FlavorTextTrigger_UI.localizedTemplate,<i>Veckatimest</i> by Grizzly Bear is on the turntable.,唱盘上放着 Grizzly Bear 的专辑《<i>Veckatimest</i>》。
+inspect_brushes,FlavorTextTrigger_UI.localizedTemplate,Some of the brushes are still wet from being recently used.,有几支画笔还没干，刚用过不久。
+inspect_tapestry,FlavorTextTrigger_UI.localizedTemplate,She wonders where the woman in the tapestry is going.,她在想，挂毯上的女人要去哪儿呢？
+inspect_flower,FlavorTextTrigger_UI.localizedTemplate,"A flower, a blue sky; these are life's simple pleasures.",一朵花，一片蓝天。生活的乐趣就是这么简单。
+inspect_light,FlavorTextTrigger_UI.localizedTemplate,The lightbulb needs to be replaced.,灯泡该换了。
+display_native_720,AspectRatioEnforcer.resolutionDropdown,720p (Native),720p（原生）
+display_native_900,AspectRatioEnforcer.resolutionDropdown,900p (Native),900p（原生）
+display_native_1080,AspectRatioEnforcer.resolutionDropdown,1080p (Native),1080p（原生）
+display_native_1440,AspectRatioEnforcer.resolutionDropdown,1440p (Native),1440p（原生）
+display_native_1800,AspectRatioEnforcer.resolutionDropdown,1800p (Native),1800p（原生）
+display_native_2160,AspectRatioEnforcer.resolutionDropdown,2160p (4K) (Native),2160p (4K)（原生）

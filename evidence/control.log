@@ -1,0 +1,13 @@
+Control without LilyCN. Selected warnings and stack frames.
+Failed to register command wait: a command by this name has already been registered.
+NullReferenceException: Object reference not set to an instance of an object
+at VolumeControl.LoadVolumeSettings () [0x00071] in <7666fb0ac9834a509b9d181ed6109597>:0
+at VolumeControl.Start () [0x00000] in <7666fb0ac9834a509b9d181ed6109597>:0
+NullReferenceException: Object reference not set to an instance of an object
+at ButtonManager.Start () [0x0001c] in <7666fb0ac9834a509b9d181ed6109597>:0
+NullReferenceException: Object reference not set to an instance of an object
+at ButtonManager.Start () [0x0001c] in <7666fb0ac9834a509b9d181ed6109597>:0
+IndexOutOfRangeException: Index was outside the bounds of the array.
+at VoicePlayIris.Start () [0x00401] in <7666fb0ac9834a509b9d181ed6109597>:0
+NullReferenceException: Object reference not set to an instance of an object
+at VolumeControl.OnApplicationQuit () [0x00029] in <7666fb0ac9834a509b9d181ed6109597>:0

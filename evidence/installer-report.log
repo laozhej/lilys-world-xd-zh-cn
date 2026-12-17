@@ -1,0 +1,21 @@
+Fresh copy of v2.0 with isolated company identifier. Windows PowerShell 5.1
+PASS Install exit=0 expectedFailure=False
+PASS Verify exit=0 expectedFailure=False
+PASS Install exit=1 expectedFailure=True
+PASS Uninstall exit=0 expectedFailure=False
+PASS rollback baseline=246 changed=0 added=0
+PASS restored isolated PlayerPrefs I2 Language byte for byte
+Existing BepInEx 5.4.23.6, including original Doorstop files
+PASS Install exit=0 expectedFailure=False
+PASS Verify exit=0 expectedFailure=False
+PASS Verify exit=1 expectedFailure=True
+PASS Uninstall exit=1 expectedFailure=True
+PASS Uninstall exit=0 expectedFailure=False
+PASS rollback baseline=267 changed=0 added=0
+Final payload 2FABC11CF9A4637F70050659ACD9B711425AA76665DBD06BCACB99A0D1E54BE1
+PASS Install exit=0 expectedFailure=False
+PASS Verify exit=0 expectedFailure=False
+PASS verified installed hash 2FABC11CF9A4637F70050659ACD9B711425AA76665DBD06BCACB99A0D1E54BE1
+PASS Uninstall exit=0 expectedFailure=False
+PASS rollback baseline=246 changed=0 added=0
+PASS restored isolated PlayerPrefs I2 Language byte for byte
