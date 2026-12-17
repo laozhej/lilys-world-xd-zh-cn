@@ -8,7 +8,7 @@ os.chdir(base)
 ck=base/'.private/test/game/checks'
 out=base/'evidence'
 out.mkdir(exist_ok=True)
-modes=['qaShip3','focusShip2','qaShip2','qaShip4','qaShip5','qaShip-en2','qaShip-en4','pocShipRestart','pocShip']
+modes=['qaShip3','focusShip2','qaShip2','qaShip4','qaShip5','qaShip-en2','qaShip-en4','pocShipRestart','pocShip','facesY2K','facesenglish','facesplain']
 def lines(p):return p.read_text(encoding='utf-8-sig',errors='replace').splitlines()
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 checks=[]
@@ -17,12 +17,13 @@ for mode in modes:
     bep=lines(ck/(mode+'-bep.log'))
     plain=lines(ck/(mode+'-player.log'))
     assertions=lines(ck/(mode+'-assert.log'))
+    assert any('Loading [Lily CN 1.1.0]' in line for line in bep),mode
     assert assertions and all(a.strip().startswith("PASS ") for a in assertions),mode
     assert any('PROBE END' in line for line in bep)
     fail=[x for x in bep+plain if re.search(r'^\[Error\s+:|^\[Fatal\s+:|^\w+Exception:|Failed to register command|was not found in the .*font asset|unable to add the character|Can not play a disabled audio|unhandled exception',x,re.I)]
     assert not fail,(mode,fail[:3])
     assert not any(x.startswith('[Info   :Private QA] Truncated ') for x in bep)
-    findings=[line for line in bep if line.startswith('[Info   :   Lily CN]') or re.match(r'^\[Info   :Private QA\] (mode=|Audit |boot lang=|Phone actual |PROBE END|Visible Palster page:|PASS )',line)]
+    findings=[line for line in bep if line.startswith('[Info   :   Lily CN]') or re.match(r'^\[Info   :Private QA\] (mode=|Audit |boot lang=|Phone actual |PROBE END|TypeAudit |Visible Palster page:|PASS )',line)]
     assert not any(re.search(r'\\AppData\\|[CDEF]:\\Users\\|\\Steam\\|SteamID',x,re.I) for x in findings)
     name=os.environ.get('USERNAME','')
     assert not name or not any(name.casefold() in x.casefold() for x in findings)
@@ -50,18 +51,27 @@ for p in ['installer-report.log','baseline-check.json']:
     shutil.copyfile('out/'+p,out/p)
 release=lines(Path('.private/installQA/release-test.log'))
 assert any('1 plugin to load' in s for s in release)
+assert any('Lily CN 1.1.0' in s for s in release)
+assert sum('Typography ' in s and 'family=' in s for s in release)==3
 assert any('scene=1 language=' in s for s in release)
 (out/'standalone.log').write_text('\n'.join(release)+'\n',encoding='utf-8')
 stock=lines(ck/'stockEn-player.log')
 compare=[x.strip() for x in stock if re.search(r'at (ButtonManager|VoicePlayIris|VolumeControl)\.|^Failed to register command wait|^IndexOutOfRangeException:|^NullReferenceException:',x)]
 assert any('VoicePlayIris.Start' in x for x in compare)
+compare+=['Stars control without LilyCN']+[x.strip() for x in lines(ck/'stockFaces-player.log') if 'at QuizManager.Awake' in x]
 (out/'control.log').write_text('Control without LilyCN. Selected warnings and stack frames.\n'+'\n'.join(compare)+'\n',encoding='utf-8')
-snapshots=['pocShip-boot','pocShip-disclaimer','qaShip2-scene2','qaShip2-dialogue','qaShip2-seclink','qaShip2-palster','qaShip2-calculator','qaShip2-video','qaShip4-video','qaShip2-AudioPlayer','qaShip2-VoicePlayIris','focusShip2-message','qaShip3-scene3','qaShip3-credits','qaShip-en2-dialogue','qaShip5-reset-cn']
+snapshots=['pocShip-boot','pocShip-disclaimer','qaShip2-scene2','qaShip2-dialogue','qaShip2-seclink','qaShip2-palster','qaShip2-calculator','qaShip2-video','qaShip4-video','qaShip2-AudioPlayer','qaShip2-VoicePlayIris','focusShip2-message','qaShip3-scene3','qaShip3-credits','qaShip-en2-dialogue','qaShip5-reset-cn','facesY2K-boot','facesY2K-desktop','facesY2K-blog','facesY2K-posts','facesY2K-maze','facesY2K-stars','facesenglish-posts','facesplain-maze','facesplain-posts','facesenglish-maze','facesplain-blog','facesenglish-blog']
+for name in ['facesplain','facesY2K','facesenglish']:
+    for sample in ['blog','posts','maze','desktop','stars']:
+        if name+'-'+sample not in snapshots:snapshots.append(name+'-'+sample)
+shutil.copyfile('tools/preview.html',out/'preview.html')
 for s in snapshots:
     p=ck/(s+'.png')
     assert p.stat().st_size>100000
     shutil.copyfile(p,out/p.name)
 meta=dict(tested=datetime.now(timezone.utc).isoformat(),runs=results,total_assertions=sum(m['assertions'] for m in results.values()),tmp=counts,sha256={n:digest(Path('out')/n) for n in ('LilyCN.dll','zh-CN.json')})
+for p in Path('faces').iterdir():
+    if p.suffix in ('.ttf','.txt'):meta['sha256'][p.name]=digest(p)
 (out/'results.json').write_text(json.dumps(meta,indent=2),encoding='utf-8')
 print(meta['total_assertions'],meta['tmp'],meta['sha256'])
 

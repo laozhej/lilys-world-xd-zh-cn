@@ -11,3 +11,5 @@ IndexOutOfRangeException: Index was outside the bounds of the array.
 at VoicePlayIris.Start () [0x00401] in <7666fb0ac9834a509b9d181ed6109597>:0
 NullReferenceException: Object reference not set to an instance of an object
 at VolumeControl.OnApplicationQuit () [0x00029] in <7666fb0ac9834a509b9d181ed6109597>:0
+Stars control without LilyCN
+at QuizManager.Awake () [0x00011] in <7666fb0ac9834a509b9d181ed6109597>:0

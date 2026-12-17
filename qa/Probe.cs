@@ -146,8 +146,17 @@ public sealed partial class Probe : BaseUnityPlugin
                     if(close)close.onClick.Invoke();
                 }
             }
+            if(test.StartsWith("faces"))yield return Guard("fonts",FontRoute());
             if(test.StartsWith("focus"))yield return Guard("focus",Focus(test[test.Length-1]-'0'));
-            if (test.StartsWith("stock")) {
+            if(test=="stockFaces"){
+                yield return Guard("stock",Explore(2));
+                var ok=All<Button>().FirstOrDefault(x=>x.name=="OKButton"&&x.isActiveAndEnabled && PathOf(x).Contains("OpeningCanvas"));
+                if(ok)ok.onClick.Invoke();
+                yield return Guard("stock-stars",Browse("girlsonly.com/horoscopes"));
+                foreach(var q in All<QuizManager>())
+                    Logger.LogInfo($"Quiz refcheck {PathOf(q)} enabled={q.enabled} start={q.startPanel?.name} quiz={q.quizPanel?.name} question={q.questionText?.name} buttons={q.yesButton?.name}");
+                yield return Shot("stars");
+            }else if (test.StartsWith("stock")) {
                 yield return Guard("stock",Explore(2));
                 yield return Guard("stock-voice",AudioTest(typeof(AudioPlayer)));
                 yield return Guard("stock-iris",AudioTest(typeof(VoicePlayIris)));

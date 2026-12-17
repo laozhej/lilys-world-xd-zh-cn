@@ -5,7 +5,7 @@ base=Path(__file__).resolve().parents[1]
 os.chdir(base)
 dest=base/'release'
 dest.mkdir(exist_ok=True)
-run=dest/'LilyCN-1.0.0'
+run=dest/'LilyCN-1.1.0'
 payload=run/'payload'
 payload.mkdir(parents=True,exist_ok=True)
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -28,8 +28,8 @@ archive=Path('.private/deps/BepInEx_win_x64_5.4.23.6.zip')
 assert digest(archive)=='6c57a714a892efb4e9e1fef63d608a3391f30ec984031c465404e4ee381a0755'
 copy(archive,payload)
 hashes={}
-for name in ['LilyCN.dll','zh-CN.json']:
-    p=Path('out')/name
+for name in ['LilyCN.dll','zh-CN.json','LilyCN-Pixel.ttf','LilyCN-Ink.ttf','LilyCN-Pop.ttf','Font-Licenses.txt']:
+    p=Path('faces' if name.endswith(('.ttf','.txt')) else 'out')/name
     hashes[name]=digest(p);copy(p,payload)
 (payload/'hashes.json').write_text(json.dumps(hashes,indent=2),encoding='ascii')
 bom('tools/LilyCN.ps1',run/'LilyCN.ps1')
@@ -43,11 +43,11 @@ copy('out/coverage.json',run)
 tested=json.loads(Path('evidence/results.json').read_text(encoding='utf-8'))
 if hashes!=tested['sha256']:raise RuntimeError('Tested files do not match the payload')
 rel=[p for p in run.rglob('*') if p.is_file()]
-assert len(rel)==14 and not any('Probe' in p.name for p in rel)
+assert len(rel)==18 and not any('Probe' in p.name for p in rel)
 one=pack(run,rel)
-sources=dest/'LilyCN-1.0.0-source'
+sources=dest/'LilyCN-1.1.0-source'
 inputs=['README.md','out/coverage.json','out/coverage.csv']
-for pattern in ['src/*.cs','qa/*.cs','qa/*.py','qa/*.ps1','tools/*.ps1','tools/*.py','data/*.csv','docs/*.md','docs/*.txt','evidence/*.log','evidence/*.json','evidence/*.png']:
+for pattern in ['src/*.cs','qa/*.cs','qa/*.py','qa/*.ps1','tools/*.ps1','tools/*.py','tools/*.html','data/*.csv','docs/*.md','docs/*.txt','faces/*.ttf','faces/*.txt','faces/*.json','evidence/*.log','evidence/*.json','evidence/*.png','evidence/*.html']:
     inputs.extend(str(p) for p in Path('.').glob(pattern))
 included=[]
 for f in inputs:
@@ -57,5 +57,5 @@ for f in inputs:
     else:shutil.copyfile(f,p)
     included.append(p)
 two=pack(sources,included)
-(dest/'SHA256SUMS.txt').write_text(''.join(digest(p)+'  '+p.name+'\n' for p in [one,two]),encoding='ascii')
+(dest/'SHA256SUMS.txt').write_text(''.join(digest(p)+'  '+p.name+'\n' for p in sorted(dest.glob('LilyCN-*.zip'))),encoding='ascii')
 

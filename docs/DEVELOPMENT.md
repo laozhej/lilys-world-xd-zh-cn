@@ -3,13 +3,14 @@
 ## 文件定位
 
 - `src/Plugin.cs` 负责 I2、语言按钮、启动偏好、TMP 字体、控制台语言判断。首场景前原始插件挂载对象可能被 Unity 销毁，生命周期由静态事件和 Harmony 回调维持。
+- `src/PeriodFonts.cs` 按实际字体家族、对象路径和语言选择点阵、手写或装饰字体。只在指定标签上为原版西文字体配对中文回退，不向全局回退列表插入装饰字体。已有配对的网页克隆共用同一个字体资源。原版使用 Noto 的语言按钮直接采用点阵字。
 - `src/YarnBridge.cs` 按项目与行 ID 增加运行时简中表。仅在查表时将实际项目名中空格去掉，以匹配交接表 `PhoneChatProgram`。英文用原 provider 的 en-US 与 baseLocalization。缺行回退英文。未修改编译程序、元数据、变量、选项 ID 或原始 .yarn 文件。
 - `src/Subtitles.cs` 处理场景、语音信箱及六类代码字幕。场景记录以类别、场景、path ID 分组。Unity 运行时没有直接给出序列化 path ID，插件按同场景、条数、逐行时间和英文 SHA-256 找唯一匹配对象。代码字幕以类名、时间和英文摘要绑定，VoiceNotePlayer 读取三套数组，另五类读取 AudioClip 字典。VoicePlayIris 单音轨的空第二轨登记增加边界检查。
 - `src/Display.cs` 以 TMP 文本预处理器替换显示内容，输入字段的可编辑部分跳过。按场景、层级和原文摘要定位静态文本。克隆预制体兼容层级后缀。动态 UI 表按整句匹配，少量模板保留日期、管理员名和数字。提示、日记、物件说明在游戏创建新文本时翻译。原文被其他脚本改写后可能无法匹配。
-- `src/Bindings.cs` 对原版的空音频引用、歌曲按钮、重复注册的三个 Yarn 命令提供兼容处理。默认 `repairMissingBindings` 为 true。该开关只控制此文件的补丁。调试时可在译文 JSON 中关闭，重新安装前先留存自己的修改。
+- `src/Bindings.cs` 对原版的空音频引用、歌曲按钮、空测验组件、重复注册的三个 Yarn 命令提供兼容处理。默认 `repairMissingBindings` 为 true。该开关只控制此文件的补丁。调试时可在译文 JSON 中关闭，重新安装前先留存自己的修改。
 - `data/` 是 UTF-8 BOM 工作簿。用支持引号、内嵌 CR/LF 的 CSV 工具编辑，Python 读取时要用 `newline=''`。只修改目标译文字段，不要改原文、资源名、项目名、行号、路径、时间或标签。
 - `out/coverage.csv` 给出全部 6,543 个非空 TMP 及来源分类，包含额外扫描到的片尾。用于定位和对照，非空匹配不代表已试遍所有显示状态。`evidence/tmp-audit.json` 记录 4,652 处专项核查，以场景和 path ID 为键。
-- `tools/LilyCN.ps1` 是安装器。运行包中同名脚本采用 UTF-8 BOM 以适配 Windows PowerShell 5.1。`qa/` 只供开发验收，严禁将 LilyProbe.dll、验收目录、隔离用的 app.info、globalgamemanagers 或 steam_appid.txt 复制到玩家目录。
+- `tools/preview.html` 是本地对照页模板，由 `tools/evidence.py` 连同取样截图汇入维护包。`tools/LilyCN.ps1` 是安装器。运行包中同名脚本采用 UTF-8 BOM 以适配 Windows PowerShell 5.1。`qa/` 只供开发验收，严禁将 LilyProbe.dll、验收目录、隔离用的 app.info、globalgamemanagers 或 steam_appid.txt 复制到玩家目录。
 
 ## 构建
 
@@ -28,6 +29,14 @@ python -X utf8 tools\package.py --stage
 ```
 
 先核对依赖说明中的下载包 SHA-256。扫描器只解析文件，不会写回。必须从原交接目录导入 `scripts/unity_tt.py` 的 `nodes_from_json` 和 `parse_object` 处理 MonoBehaviour。扫描用的引擎版本固定为 2022.3.62f2。构建脚本使用 SDK 自带 Roslyn 编译器，引用游戏目录内的托管 DLL、BepInEx.dll 和 0Harmony.dll。最终运行文件在 `out`。打包前要针对新构建重新验收并更新记录，旧测试数据不能用于证明新版效果。
+
+## 字体维护
+
+`faces` 已含本版三个子集及授权文本，安装包重建时不用联网。使用 `python -X utf8 tools/font_map.py` 可在 `.private/font-map.csv` 重建 6,944 个 TMP 元素的原字体、I2 副词条、层级及字号索引。与其它解析工具一样，MonoBehaviour 使用交接的自定义 reader。
+
+子集需要调整时，使用 Python fontTools 4.69.1。将依赖说明中的原版字体和许可证放入 `.private/type`。缝合像素字体的 ZIP 命名为 `pixel.zip`，文楷和快乐体文件为 `LXGWWenKai-Medium.ttf`、`ZCOOLKuaiLe-Regular.ttf`，相应 OFL 文本为 `LXGWWenKai-OFL.txt`、`ZCOOLKuaiLe-OFL.txt`。先生成新译文 JSON，再运行 `python -X utf8 tools/make_faces.py`。原版文件摘要和改名字体的子集摘要在 `faces/subsets.json`。字体本体与授权文本同时交付，不要只取 TTF。
+
+字体实测用 `facesenglish`、`facesplain`、`facesY2K` 三种模式。`facesplain` 之前仅在隔离副本的插件目录创建 `plain-fonts.txt`，该轮结束后移走再测 `facesY2K`。使用 TMP 字符信息核对每个样本的实际渲染字体。截图和可核对的文字见 `docs/FONT-PREVIEW.md`。维护包的 `qa/FontChecks.cs` 含这些用例。
 
 ## 翻译检查
 

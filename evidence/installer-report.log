@@ -1,21 +1,28 @@
-Fresh copy of v2.0 with isolated company identifier. Windows PowerShell 5.1
+1.1.0 clean copy with isolated company identifier. Windows PowerShell 5.1
 PASS Install exit=0 expectedFailure=False
 PASS Verify exit=0 expectedFailure=False
 PASS Install exit=1 expectedFailure=True
+PASS installed 6 payloads including all fonts and licenses
 PASS Uninstall exit=0 expectedFailure=False
 PASS rollback baseline=246 changed=0 added=0
 PASS restored isolated PlayerPrefs I2 Language byte for byte
 Existing BepInEx 5.4.23.6, including original Doorstop files
 PASS Install exit=0 expectedFailure=False
 PASS Verify exit=0 expectedFailure=False
+Test edited optional typeface detection
 PASS Verify exit=1 expectedFailure=True
 PASS Uninstall exit=1 expectedFailure=True
 PASS Uninstall exit=0 expectedFailure=False
 PASS rollback baseline=267 changed=0 added=0
-Final payload 2FABC11CF9A4637F70050659ACD9B711425AA76665DBD06BCACB99A0D1E54BE1
+Final 1.1.0 package on clean baseline
 PASS Install exit=0 expectedFailure=False
 PASS Verify exit=0 expectedFailure=False
-PASS verified installed hash 2FABC11CF9A4637F70050659ACD9B711425AA76665DBD06BCACB99A0D1E54BE1
+PASS LilyCN.dll 50828311EA1FC5322AC8FA55EDBDBD9F7E50AC106411AC2B560B85A01062607D
+PASS zh-CN.json 718F81EA5D1781CAB3169C557BB05E3DC8643A8F03F89EA9061611A80A774FCF
+PASS LilyCN-Pixel.ttf 9D205E3E843AEC439312166B5650FC17BC7C1B27621BDEAE1C6922932648F845
+PASS LilyCN-Ink.ttf EB3DBED68CA0BE1F67BC29024A28A072D414FDBBDE857E5106EE683792C103BC
+PASS LilyCN-Pop.ttf 82C2C81514161C3D504BD6D69D79787259DE695ED3C85FBE8E3A82C7694D207E
+PASS Font-Licenses.txt FAAE1BF257232E00353999688010F17DEB9001B5862C007DE49D3A860A1DECB6
 PASS Uninstall exit=0 expectedFailure=False
 PASS rollback baseline=246 changed=0 added=0
 PASS restored isolated PlayerPrefs I2 Language byte for byte

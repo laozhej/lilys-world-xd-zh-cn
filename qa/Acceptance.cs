@@ -310,8 +310,14 @@ public sealed partial class Probe
         d.Call();yield return new WaitForSecondsRealtime(.5f);
         Assert("voicemail",a.isPlaying && Zh(Drawn(d.subtitleText)) && d.voicemailSubtitles.Count(x=>!String.IsNullOrEmpty(x.chineseText))==9,Clip(Drawn(d.subtitleText)));
         yield return Shot("phone");
-        yield return new WaitForSecondsRealtime(5.25f);
-        Assert("vm-speech",a.isPlaying && Zh(Drawn(d.subtitleText)),Clip(Drawn(d.subtitleText)));
+        // An in-game dialogue can dismiss the CallNow tab at about 5.6 s.
+        // Sample audio playback inside the first spoken cue, not by wall time.
+        var cue=d.voicemailSubtitles[1];
+        float deadline=Time.realtimeSinceStartup+9f;
+        while(a.isPlaying && a.time<cue.startTime+.08f && Time.realtimeSinceStartup<deadline)yield return null;
+        string spoken=Drawn(d.subtitleText);
+        Assert("vm-speech",a.isPlaying && a.time>=cue.startTime && a.time<=cue.endTime &&
+            d.subtitleText.isActiveAndEnabled && spoken==cue.chineseText && Zh(spoken),$"time={a.time:F3} "+Clip(spoken));
         yield return Shot("message");
         d.HangUp();
         Hide("BrowserParent"); Hide("DuplicateSceneBrowserParent");

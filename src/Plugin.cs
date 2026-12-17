@@ -30,7 +30,7 @@ namespace LilyCN
         public Dictionary<string,UiRow> ui {get;set;}
     }
 
-    [BepInPlugin(Id, "Lily CN", "1.0.0")]
+    [BepInPlugin(Id, "Lily CN", "1.1.0")]
     [BepInProcess("lily's world XD.exe")]
     public sealed class Plugin : BaseUnityPlugin
     {
@@ -67,6 +67,7 @@ namespace LilyCN
         internal static void Load(ManualLogSource logger,string path)
         {
             Log=logger;
+            PeriodFonts.Root=Path.GetDirectoryName(path);
             Data=JsonConvert.DeserializeObject<Catalog>(File.ReadAllText(path));
             if(Data?.schema!=1 || Data.i2==null || Data.i2.Count==0 || Data.yarn==null || Data.subs==null ||
                 Data.texts==null || Data.keys==null || Data.ui==null || String.IsNullOrEmpty(Data.glyphs))
@@ -130,8 +131,14 @@ namespace LilyCN
                 (cmp.name=="WebBrowserText" && k=="4-1.txt" && cmp.transform.parent && cmp.transform.parent.parent &&
                  cmp.transform.parent.parent.name=="Webwatchjournal"))
                 mainTranslation=null;
-            if(LocalizationManager.CurrentLanguage==Plugin.English && emptyEnglishFont.Contains(cmp.mTermSecondary))
-                secondaryTranslation=cmp.mTermSecondary;
+            if(LocalizationManager.CurrentLanguage==Plugin.Chinese && PeriodFonts.KeepPrimary(cmp))
+                secondaryTranslation=null;
+            // I2 can infer a secondary key from the TMP label even when
+            // mTermSecondary is empty (e.g. the About Me link on Lily's blog).
+            string originalFont=string.IsNullOrEmpty(cmp.mTermSecondary)?cmp.FinalSecondaryTerm:cmp.mTermSecondary;
+            if(LocalizationManager.CurrentLanguage==Plugin.English &&
+               (emptyEnglishFont.Contains(originalFont) || (Font && secondaryTranslation==Font.name)))
+                secondaryTranslation=originalFont;
         }
         static void AfterButton(SetLanguage __instance)
         {
@@ -210,6 +217,7 @@ namespace LilyCN
             string target=saved==Plugin.English?Plugin.English:Plugin.Chinese;
             source.mLanguages[cn].Code="zh-CN";
             MakeFont();
+            PeriodFonts.Load();
             emptyEnglish.Clear();emptyEnglishFont.Clear();
             int n=0, fonts=0;
             foreach(var t in source.mTerms)

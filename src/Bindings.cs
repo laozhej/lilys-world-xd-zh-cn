@@ -16,6 +16,7 @@ namespace LilyCN
         internal static void Hook()
         {
             Before(typeof(ButtonManager),"Start",nameof(SongButtons));
+            Before(typeof(QuizManager),"Awake",nameof(DecorativePage));
             Before(typeof(VolumeControl),"Start",nameof(VolumeStart));
             Before(typeof(VolumeControl),"OnApplicationQuit",nameof(VolumeQuit));
             var cmd=AccessTools.Method(typeof(Actions),"AddCommandHandler",new[]{typeof(string),typeof(Delegate)});
@@ -29,6 +30,19 @@ namespace LilyCN
             if(!__instance.Commands.Any(c=>c.Name==commandName))return true;
             // First registration wins, exactly as in the original dispatcher.
             Runtime.Log.LogInfo("Keeping existing Yarn handler: "+commandName);
+            return false;
+        }
+        static bool DecorativePage(QuizManager __instance)
+        {
+            // v2.0 has two empty legacy quiz scripts on a decorative website.
+            // Never touch the actual quiz or any instance with a bound field.
+            var q=__instance;
+            if(q.startPanel || q.quizPanel || q.endingPanelsContainer || q.questionText || q.yesButton ||
+               q.noButton || q.maybeButton || q.nextButton || q.quizStateConditional ||
+               (q.name!="Horoscopes" && q.name!="Home") || !q.transform.parent ||
+               q.transform.parent.name.Replace("(Clone)","")!="AmIUgly") return true;
+            Runtime.Log.LogInfo("Ignoring unbound QuizManager on AmIUgly/"+q.name);
+            q.enabled=false;
             return false;
         }
         static void SongButtons(ButtonManager __instance)

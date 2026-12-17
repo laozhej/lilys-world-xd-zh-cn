@@ -34,9 +34,10 @@ namespace LilyCN
         static readonly Dictionary<string,Regex> patterns=new Dictionary<string,Regex>();
         static readonly List<string> templates=new List<string>();
         static readonly Regex score=new Regex(@"^(Score|High Score|Best Score|Time|Attempts|Level):\s*([0-9.: /]+)$");
+        readonly PeriodFonts.Choice typography;
         readonly ITextPreprocessor previous;
         readonly string path,scene;
-        readonly bool clockDate,fitBox,originalAuto,ad;
+        readonly bool clockDate,fitBox,originalAuto,ad,plainPost;
         readonly float originalSize,originalMin,originalMax,originalSpace;
         readonly float sizeFactor;
         bool adjusted;
@@ -93,7 +94,7 @@ namespace LilyCN
         {
             if(Runtime.IsCN && markdown!=null && ui.TryGetValue(markdown,out string translated)) markdown=translated;
         }
-        static string Hierarchy(Transform t)
+        internal static string Hierarchy(Transform t)
         {
             var names=new Stack<string>();
             for(;t;t=t.parent)names.Push(t.name.Replace("(Clone)",""));
@@ -104,6 +105,7 @@ namespace LilyCN
             previous=t.textPreprocessor;
             scene="level"+t.gameObject.scene.buildIndex;
             path=Hierarchy(t.transform);
+            typography=new PeriodFonts.Choice(t,path);
             clockDate=t.GetComponentInParent<DisplayDateMessenger>(true)!=null;
             ad=path.Contains("/WebWatchAd/") && t.name.StartsWith("ParentalControlstext",StringComparison.Ordinal);
             sizeFactor=1f;
@@ -116,6 +118,8 @@ namespace LilyCN
                 else if(path.Contains("/Credits button/"))sizeFactor=.75f;
                 else if(path.StartsWith("Canvas/Buttons/",StringComparison.Ordinal))sizeFactor=.84f;
             }
+            plainPost=!PeriodFonts.HasInk && path.Contains("/PostsPage/") &&
+                path.EndsWith("/Post3/PostText (2)",StringComparison.Ordinal);
             originalSize=t.fontSize;
             originalMin=t.fontSizeMin;
             originalMax=t.fontSizeMax;
@@ -141,10 +145,17 @@ namespace LilyCN
         }
         void Layout(TMP_Text t)
         {
+            typography.Apply(t);
             if(adjusted==Runtime.IsCN)return;
             adjusted=Runtime.IsCN;
             if(originalSpace<0)t.lineSpacing=adjusted?0:originalSpace;
             if(sizeFactor!=1f)t.fontSize=adjusted?originalSize*sizeFactor:originalSize;
+            // The Noto line height crowds the next paragraph on the January 24 entry.
+            if(plainPost)
+            {
+                if(originalAuto)t.fontSizeMax=adjusted?Math.Min(15.5f,originalMax):originalMax;
+                else t.fontSize=adjusted?Math.Min(15.5f,originalSize):originalSize;
+            }
             if(fitBox && !originalAuto && originalSize>0)
             {
                 t.fontSizeMin=adjusted?originalSize*.62f:originalMin;

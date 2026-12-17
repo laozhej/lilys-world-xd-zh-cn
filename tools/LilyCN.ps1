@@ -69,7 +69,7 @@ if($subkey){
 if($Action -eq 'Install'){
     if(Test-Path -LiteralPath $marker){throw '已有本补丁的安装记录，请先卸载旧版'}
     if(Test-Path -LiteralPath (Join-Path $root $dest)){
-        if(@(Get-ChildItem -LiteralPath (Join-Path $root $dest) -Force).Count){throw 'LilyCN 目录非空，不覆盖已有文件'}
+        if(@(Get-ChildItem -LiteralPath (Join-Path $root $dest) -Force | Where-Object {$_.Name -ne 'plain-fonts.txt'}).Count){throw 'LilyCN 目录非空，不覆盖已有文件'}
     }
     $cores=Resolve-LilyFile $root 'BepInEx\core\BepInEx.dll'
     $newLoader=!(Test-Path -LiteralPath $cores)
@@ -87,7 +87,7 @@ if($Action -eq 'Install'){
     }
     $bundle=Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $pkg 'hashes.json') | ConvertFrom-Json
     $files=@()
-    foreach($file in 'LilyCN.dll','zh-CN.json'){
+    foreach($file in 'LilyCN.dll','zh-CN.json','LilyCN-Pixel.ttf','LilyCN-Ink.ttf','LilyCN-Pop.ttf','Font-Licenses.txt'){
         $src=Join-Path $pkg $file
         if((Get-LilyHash $src) -ne $bundle.$file){throw "补丁文件校验失败 $file"}
         $files+=@([pscustomobject]@{from=$src; rel="$dest\$file";sha=$bundle.$file})
@@ -155,7 +155,7 @@ if(!(Test-Path -LiteralPath $info.backup -PathType Container)){throw '备份目�
 $backup=[IO.Path]::GetFullPath($info.backup)
 if(!$backup.StartsWith(($BackupRoot+'\'),[StringComparison]::OrdinalIgnoreCase) -or (Get-LilyHash $marker) -ne (Get-LilyHash "$backup\install.json")){throw '请检查备份位置和安装记录'}
 foreach($file in $info.files){
-    if($file.rel -notmatch '^(BepInEx\\plugins\\LilyCN\\(LilyCN\.dll|zh-CN\.json)|winhttp\.dll|doorstop_config\.ini|\.doorstop_version|BepInEx\\core\\[^\\]+)$'){throw '非预期安装路径'}
+    if($file.rel -notmatch '^(BepInEx\\plugins\\LilyCN\\(LilyCN\.dll|zh-CN\.json|LilyCN-(Pixel|Ink|Pop)\.ttf|Font-Licenses\.txt)|winhttp\.dll|doorstop_config\.ini|\.doorstop_version|BepInEx\\core\\[^\\]+)$'){throw '非预期安装路径'}
     $path=Resolve-LilyFile $root $file.rel
     if(Test-Path -LiteralPath $path){
         if((Get-LilyHash $path) -ne $file.sha){throw "发现手动更改的补丁文件，先移走该文件或恢复对应版本 $path"}

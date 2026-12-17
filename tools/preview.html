@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src 'self' data:; base-uri 'none'">
+<title>Lily CN 1.1.0 · 字体实机对照</title>
+<style>
+* {box-sizing:border-box}
+:root {font-family:"Microsoft YaHei UI","PingFang SC",sans-serif;color:#333353;--edge:#565278;--paper:#fffafc}
+body {margin:0;min-height:100vh;display:grid;place-items:center;padding:24px 16px;background-color:#f0eaff;background-image:radial-gradient(#8472c452 .9px,transparent .9px),linear-gradient(130deg,#d5e9ff,#f1e2ff 52%,#fee1eb);background-size:8px 8px,100% 100%}
+main{width:min(1120px,100%,max(720px,calc((100vh - 245px)*1.77778)));border:2px solid var(--edge);background:#fff3fb;box-shadow:5px 5px #7569985a,inset 2px 2px #fff,inset -2px -2px #d3c2dd;padding:4px}
+header{display:flex;align-items:center;gap:10px;padding:7px 12px 8px;background:linear-gradient(90deg,#595098,#ad518f 72%,#ca7aaa);color:white;border-top:1px solid white}
+header strong{font:700 15px Consolas,monospace;letter-spacing:.025em}
+header small{margin-left:auto;font:13px Consolas,monospace}header svg{width:18px;fill:#ffcede;image-rendering:pixelated}
+section{padding:14px 14px 10px}
+h1{font-size:24px;margin:0 0 6px;letter-spacing:.02em}
+p{font-size:13px;line-height:1.6;margin:0;color:#625a77}
+nav,.tools,.modes,footer{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+nav{padding-top:16px;gap:4px}
+button{font:inherit;font-size:14px;color:inherit;line-height:1.4;background:#efe9fa;cursor:pointer;border:1px solid var(--edge);box-shadow:inset 2px 2px #fff,inset -2px -2px #b2a5ca;padding:7px 15px;touch-action:manipulation}
+button:hover{background:#e1f2ff}
+button:focus-visible{outline:2px dashed #4147b1;outline-offset:3px;z-index:1}
+nav button{margin-bottom:-1px;border-radius:5px 5px 0 0;min-width:94px}
+nav button[aria-pressed=true]{font-weight:bold;background:var(--paper);border-bottom-color:var(--paper);box-shadow:inset 0 3px #ec83ba;padding-top:10px;z-index:1}
+nav{align-items:end}
+.tools{border:1px solid var(--edge);border-bottom:0;justify-content:space-between;padding:9px 11px;background:var(--paper)}
+.modes button{font-size:13px}
+.modes button[aria-pressed=true]{box-shadow:inset 2px 2px #bd94ad,inset -1px -1px white;background:#ffd9ec;color:#6b1c4a;font-weight:bold}
+.tools a{font-size:13px;color:#584188;text-underline-offset:3px}
+figure{margin:0;line-height:0;background:#161627;border:1px solid var(--edge);overflow:hidden}
+img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;display:block}
+footer{font-size:13px;padding:9px 0 0;justify-content:space-between;line-height:1.5}
+footer span:last-child{font-family:Consolas,monospace;color:#655a82}
+@media(min-width:701px) and (max-height:805px){
+ body{padding:10px 16px}section{padding:8px 13px 7px}nav{padding-top:9px}.tools{padding:6px 10px}footer{padding-top:5px}h1{font-size:22px;margin-bottom:3px}
+}
+@media(max-width:700px){
+ body{padding:10px 6px;align-items:start}main{box-shadow:2px 2px #7569985a}section{padding:12px 5px}
+ h1{font-size:21px}nav{display:grid;grid-template-columns:repeat(5,1fr);gap:2px}nav button{min-width:0;padding:8px 2px;font-size:13px}
+ .tools{padding:7px 5px;gap:8px}.tools a{font-size:12px}.modes button{padding:6px 8px;font-size:12px}
+ header small,footer span:last-child{display:none}
+}
+</style></head>
+<body>
+<main>
+<header><svg viewBox="0 0 13 11" aria-hidden="true"><path d="M2 0h3v1h1v1h1V1h1V0h3v1h1v1h1v3h-1v1h-1v1h-1v1H9v1H8v1H7v1H6v-1H5V9H4V8H3V7H2V6H1V5H0V2h1V1h1Z"/></svg><strong>lily's world XD &nbsp;/&nbsp; Lily CN</strong><small>v1.1.0</small></header>
+<section>
+<h1>字体实机对照</h1>
+<p>选择一个页面，再切换字体。点击“查看原图”可放大。这里的选择不会改变游戏设置。</p>
+<nav aria-label="游戏页面">
+<button type="button" aria-pressed="true">博文</button><button type="button" aria-pressed="false">主页</button><button type="button" aria-pressed="false">迷宫</button><button type="button" aria-pressed="false">桌面</button><button type="button" aria-pressed="false">星座</button>
+</nav>
+<div class="tools"><div class="modes" role="group" aria-label="显示模式">
+<button type="button" aria-pressed="true">千禧年中文</button><button type="button" aria-pressed="false">普通中文</button><button type="button" aria-pressed="false">英文原字形</button></div><a id="full" target="_blank" rel="noopener">查看原图 ↗</a></div>
+<figure><img id="screen" alt="博客文章实机截图" width="1280" height="720"></figure>
+<footer><span id="info" aria-live="polite"></span><span>1280 × 720 · PNG</span></footer>
+<noscript>请打开同目录的 PNG 查看截图。</noscript>
+</section></main>
+<script>
+const pages=["posts","blog","maze","desktop","stars"],modes=["facesY2K","facesplain","facesenglish"];
+const descriptions=["手写正文与装饰标题，保留原来的表情图标。","手写导航和心情栏，曲目使用原来的英文字体。","点阵字搭配原版的紫色迷宫标题。","桌面图标使用点阵字，背景和图标保持原样。","星座名采用装饰字体，站标沿用原来的英文字形。"];
+const screenPic=document.getElementById("screen"),info=document.getElementById("info"),full=document.getElementById("full");
+const pageButtons=[...document.querySelectorAll("nav button")],modeButtons=[...document.querySelectorAll(".modes button")];
+let page=0,mode=0;
+function refresh(){
+  pageButtons.forEach((b,i)=>b.setAttribute("aria-pressed",String(i===page)));
+  modeButtons.forEach((b,i)=>b.setAttribute("aria-pressed",String(i===mode)));
+  const file=modes[mode]+"-"+pages[page]+".png";
+  screenPic.src=file;full.href=file;
+  screenPic.alt=pageButtons[page].textContent+" · "+modeButtons[mode].textContent+"实机画面";
+  info.textContent=mode===0?descriptions[page]:mode===1?"普通中文采用游戏内的 Noto Sans SC。":"游戏切回英语后拍摄。";
+}
+pageButtons.forEach((b,i)=>b.onclick=()=>{page=i;refresh()});
+modeButtons.forEach((b,i)=>b.onclick=()=>{mode=i;refresh()});
+refresh();
+</script></body></html>

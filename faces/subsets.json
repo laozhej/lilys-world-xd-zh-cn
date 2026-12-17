@@ -1,0 +1,23 @@
+{
+  "Pixel": {
+    "credit": "Fusion Pixel Font 12px Proportional zh_hans 2026.11.10",
+    "upstream_sha256": "7e93fedda2c55bb37badb2262aaf43b08e3cb5976a0e3de2d90986ce59fe902e",
+    "subset_sha256": "9d205e3e843aec439312166b5650fc17bc7c1b27621bdeae1c6922932648f845",
+    "characters": 2074,
+    "fallback": ""
+  },
+  "Ink": {
+    "credit": "LXGW WenKai Medium 1.530",
+    "upstream_sha256": "f4b8a34d1f838fe411540cb7c97b1c384ac9738a876c4104500bc42508b2312a",
+    "subset_sha256": "eb3dbed68ca0be1f67bc29024a28a072d414fdbbde857e5106ee683792c103bc",
+    "characters": 2074,
+    "fallback": ""
+  },
+  "Pop": {
+    "credit": "ZCOOL KuaiLe Regular",
+    "upstream_sha256": "812a6fc1fe54b6d73a419245c32dfeba8aa33104d5be90d1cf6af082007cb71d",
+    "subset_sha256": "82c2c81514161c3d504bd6d69d79787259de695ed3c85fbe8e3a82c7694d207e",
+    "characters": 2073,
+    "fallback": "瘆"
+  }
+}

@@ -23,6 +23,7 @@ if($Mode.StartsWith('stock')){
     }
 }else{
     Copy-Item -LiteralPath "$root\out\LilyCN.dll","$root\out\zh-CN.json" -Destination $dir -Force
+    Copy-Item -LiteralPath "$root\faces\LilyCN-Pixel.ttf","$root\faces\LilyCN-Ink.ttf","$root\faces\LilyCN-Pop.ttf","$root\faces\Font-Licenses.txt" -Destination $dir -Force
 }
 Copy-Item -LiteralPath "$root\out\LilyProbe.dll" -Destination "$test\BepInEx\plugins" -Force
 Copy-Item -LiteralPath "$root\out\audit.json" -Destination $checks -Force
