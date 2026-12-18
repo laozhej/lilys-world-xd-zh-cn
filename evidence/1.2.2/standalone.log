@@ -1,0 +1,11 @@
+[Info   :   BepInEx] 1 plugin to load
+[Info   :   BepInEx] Loading [Lily CN 1.2.2]
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=184
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1972 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN

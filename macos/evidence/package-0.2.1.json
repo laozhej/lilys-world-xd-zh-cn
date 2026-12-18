@@ -1,0 +1,24 @@
+{
+  "version": "0.2.1",
+  "build": "27263652",
+  "runner": "macos-15",
+  "workflow": "https://github.com/laozhej/lilys-world-xd-zh-cn/actions/runs/50236192224",
+  "architectures": [
+    "arm64",
+    "x86_64"
+  ],
+  "archive_sha256": "64eb675369c432b852765ea89361e4287dcd5891d632a760aa262ce6616aa0c9",
+  "runtime_sha256": "b32cab8ecac58982b5b7f88a9a9d4ddd3fd442e732ac9dbebf72b63d5fa27eee",
+  "plugin_sha256": "9e5d4f1b9310f277e37e092bbb98757bb7c4cc35ce6a8b3f9a2e1bb0f7317112",
+  "catalog_sha256": "a48b59f7fc9eee890ccfc9eaf910dd6f0734e8e1b0437efa0101a7c2a33b7bd9",
+  "files": 29,
+  "launcher_checks": [
+    "unpack",
+    "ad-hoc signature",
+    "architectures",
+    "version",
+    "reject invalid game directory"
+  ],
+  "managed_reference": "Unity 2022.3.62f2 Windows Mono 2.0 API with BepInEx Unity.Mono BE 793 macOS",
+  "game_launched": false
+}

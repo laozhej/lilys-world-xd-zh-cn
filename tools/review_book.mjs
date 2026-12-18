@@ -4,7 +4,7 @@ import {SpreadsheetFile,Workbook} from '@oai/artifact-tool';
 // Run from the root after tools/review.py. Keep each translation and its
 // reviewer fields together in the filterable table, even when sorted.
 const data=JSON.parse(await fs.readFile('out/review.json','utf8'));
-const folder='outputs/lilycn-1.2.0';
+const folder='outputs/lilycn-0.2.1';
 await fs.mkdir(folder,{recursive:true});
 const w=Workbook.create(),s=w.worksheets.add('英中对照');
 const get=a=>s.getRange(a);
@@ -53,7 +53,7 @@ for(const r of data){
  const last=matrix.length;
  for(let i=0;i<pairs.length;i++){
   const part=pairs.length>1?' ['+(i+1)+'/'+pairs.length+']':'';
-  const v=[r.id+part,pairs[i][0],pairs[i][1],null,null,r.group,r.mode,r.removed?'删换行 '+r.removed:r.old?'已调整':null,r.location,r.note||null,r.file];
+  const v=[r.id+part,pairs[i][0],pairs[i][1],null,null,r.group,r.mode,r.added?'新增':r.old?'已调整':null,r.location,r.note||null,r.file];
   matrix.push(v.map(a=>typeof a==='string' && a.startsWith('=')?"'"+a:a));
   const high=Math.max(...v.map(lines));
   heights.push(high===1?14:Math.min(400,high*16+4));
@@ -68,7 +68,7 @@ content.format.verticalAlignment='center';
 content.format.horizontalAlignment='left';
 widths.forEach((width,i)=>{s.getCell(1,1+i).format.columnWidthPx=width});
 get('A1').format.columnWidth=2.83203125;
-get('B2').values=[["lily's world XD 1.2.0 中文补丁校对表"]];
+get('B2').values=[["lily's world XD 0.2.1 中文补丁校对表"]];
 get('B2:L2').format.borders={bottom:{style:'thin',color:'#A7A1C6'}};
 get('B2').format.font={name:'Helvetica Neue',size:14,bold:true,color:'#443774'};
 get('B2').format.rowHeight=26;
@@ -104,6 +104,6 @@ for(const [addr,file] of [['A1:L15','opening'],['A'+segments.find(x=>x[0]==='ext
  await fs.writeFile('out/review-'+file+'.png',new Uint8Array(await pic.arrayBuffer()));
 }
 const out=await SpreadsheetFile.exportXlsx(w);
-await out.save(folder+'/LilyCN-1.2.0-英中校对表.xlsx');
+await out.save(folder+'/LilyCN-0.2.1-英中校对表.xlsx');
 await fs.writeFile('out/review-proof.json',JSON.stringify({segments,matrix,heights,heads}));
 console.log(data.length,'records',matrix.length,'rows',Math.max(...heights),'pt');

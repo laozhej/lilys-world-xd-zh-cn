@@ -24,12 +24,18 @@ foreach($sample in '模拟游戏 ＆ 新玩家','旧版 升级','全量游戏'){
 }
 python -X utf8 tools/setup.py --qa
 if($LASTEXITCODE){throw 'Build failed'}
-$exe=(Get-Item -LiteralPath 'out/setup/LilyCN-1.2.0-Setup.exe').FullName
+$exe=(Get-Item -LiteralPath 'out/setup/LilyCN-0.2.1-Setup.exe').FullName
 $report=[ordered]@{sha256=(Get-FileHash -LiteralPath $exe).Hash.ToLowerInvariant();bytes=(Get-Item -LiteralPath $exe).Length;checks=[ordered]@{};passed=0}
-foreach($case in 'find','ui','ops','failure','full','upgrade','launch'){
-    if($case -eq 'upgrade'){
-        & "$env:SystemRoot\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -File .\release\LilyCN-1.1.0\LilyCN.ps1 Install -GameDir "$qa\旧版 升级" -BackupRoot "$qa\旧版备份"
-        if($LASTEXITCODE){throw 'Failed to stage 1.1.0'}
+$fixtures=@{upgrade='1.1.0';upgrade120='1.2.0';upgrade121='1.2.1';upgrade122='1.2.2';chain='1.1.0'}
+foreach($case in 'find','ui','ops','failure','full','upgrade','upgrade120','upgrade121','upgrade122','chain','launch'){
+    if($fixtures.ContainsKey($case)){
+        $version=$fixtures[$case]
+        & "$env:SystemRoot\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -File ".\release\LilyCN-$version\LilyCN.ps1" Install -GameDir "$qa\旧版 升级" -BackupRoot "$qa\旧版备份"
+        if($LASTEXITCODE){throw "Failed to stage $version"}
+        if($case -eq 'chain'){
+            & "$env:SystemRoot\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -File .\release\LilyCN-1.2.0\LilyCN.ps1 Update -GameDir "$qa\旧版 升级" -BackupRoot "$qa\旧版备份"
+            if($LASTEXITCODE){throw 'Failed to stage a 1.1.0 to 1.2.0 update'}
+        }
     }
     $file=Join-Path $qa "$case.log"
     if($case -eq 'launch'){
@@ -47,5 +53,5 @@ foreach($case in 'find','ui','ops','failure','full','upgrade','launch'){
     $report.passed+=$success.Count
 }
 if($report.sha256 -ne (Get-FileHash -LiteralPath $exe).Hash){throw 'Setup file changed during testing'}
-$report|ConvertTo-Json -Depth 5|Set-Content -LiteralPath 'evidence/setup-tests.json' -Encoding utf8
+$report|ConvertTo-Json -Depth 5|Set-Content -LiteralPath 'evidence/0.2.1/setup-tests.json' -Encoding utf8
 "All $($report.passed) installer checks passed"

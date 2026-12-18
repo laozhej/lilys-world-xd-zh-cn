@@ -61,7 +61,7 @@ namespace LilySetup
                     if(!info.newLoader || !Equal.Equals(f.sha,Storage.HashBytes(loader)))throw new InvalidDataException("加载器与原安装记录不符。");
                 }else if(!package.Plugin.ContainsKey(f.rel))throw new InvalidDataException("安装记录包含未知路径。");
             }
-            var pluginNames=info.Version=="1.0.0"?new[]{Plugins+"LilyCN.dll",Plugins+"zh-CN.json"}:package.Plugin.Keys.ToArray();
+            var pluginNames=info.Version=="0.1.0"?new[]{Plugins+"LilyCN.dll",Plugins+"zh-CN.json"}:package.Plugin.Keys.ToArray();
             var expected=new HashSet<string>(pluginNames,Equal);
             if(info.newLoader)expected.UnionWith(package.Loader.Keys);
             if(!names.SetEquals(expected))throw new InvalidDataException("安装记录缺少必要的文件，未进行操作。");
@@ -138,7 +138,7 @@ namespace LilySetup
             if(action==Operation.Uninstall || action==Operation.UndoUpdate)
                 return RemoveOrUndo(info,action,markerHash,progress,ct);
             bool update=action==Operation.Update;
-            if(update && info.Version!="1.1.0")throw new IOException("仅 1.1.0 可直接升级。已有最新版时请校验安装。");
+            if(update && !info.CanUpdate)throw new IOException("仅 0.1.1、0.2.0 和内测版 1.2.1、1.2.2 可直接升级。已是最新版时请校验安装。");
             if(!update){
                 var pluginDir=Child(root,Plugins.TrimEnd('\\'));
                 if(Directory.Exists(pluginDir) && Directory.EnumerateFileSystemEntries(pluginDir).Any(p=>!Equal.Equals(Path.GetFileName(p),"plain-fonts.txt")))
@@ -165,7 +165,7 @@ namespace LilySetup
             var list=payload.Select(f=>new Record{rel=f.Key,sha=Storage.HashBytes(f.Value)}).ToList();
             if(update)list.AddRange(info.files.Where(x=>package.Loader.ContainsKey(x.rel)));
             var receipt=new Receipt{root=root,backup=snap,newLoader=load,language=pref,files=list.ToArray(),saveSource=saves,
-                previousBackup=update?info.backup:null};
+                previousBackup=update?info.backup:null,initialBackup=update?(info.initialBackup??info.previousBackup):null};
             ValidateRecords(receipt);
             byte[] bytes=receipt.Encode();
             Storage.WriteNew(Child(snap,"install.json"),bytes);
@@ -190,8 +190,9 @@ namespace LilySetup
         {
             string root=info.root,backup=Normalize(info.backup),initial=backup;
             bool undo=action==Operation.UndoUpdate;
-            if(!String.IsNullOrEmpty(info.previousBackup)){
-                initial=Normalize(info.previousBackup);
+            string referenced=undo?info.previousBackup:(info.initialBackup??info.previousBackup);
+            if(!String.IsNullOrEmpty(referenced)){
+                initial=Normalize(referenced);
                 if(!Equal.Equals(Path.GetDirectoryName(initial),Path.GetDirectoryName(backup))||Equal.Equals(backup,initial))
                     throw new InvalidDataException("旧版本的备份路径无效。");
             }
@@ -204,7 +205,8 @@ namespace LilySetup
                 Check(receipt,Storage.HashFile(Child(initial,"install.json")));
                 old=Receipt.Read(receipt);
                 ValidateRecords(old);
-                if(old.Version!="1.1.0"||!Equal.Equals(old.root,root)||!Equal.Equals(old.backup,initial)||old.newLoader!=info.newLoader)
+                if(!info.CanRestore(old) ||
+                   !Equal.Equals(old.root,root)||!Equal.Equals(old.backup,initial)||old.newLoader!=info.newLoader)
                     throw new InvalidDataException("上一版安装记录与游戏不匹配。");
                 foreach(var f in old.files.Where(x=>package.Plugin.ContainsKey(x.rel))){
                     string source=Child(backup,@"game\"+f.rel);
@@ -236,7 +238,7 @@ namespace LilySetup
                 changes.Commit();
             }
             progress?.Report(new ProgressInfo("已完成",100,false));
-            return new Result{Text=undo?"已恢复 1.1.0。游戏进度保持不变。":
+            return new Result{Text=undo?"已恢复 "+old.DisplayVersion+"。游戏进度保持不变。":
                 keep?"卸载完成。已为其他模组保留加载器。":"卸载完成。游戏进度保持不变。",Backup=backup};
         }
 

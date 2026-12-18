@@ -1,6 +1,6 @@
 # 运行依赖与版本
 
-## 1.2.0 中文显示字体
+## 0.2.1 中文显示字体
 
 插件目录中新增三个改名子集，与 `Font-Licenses.txt` 一起安装。每个字体都从上游原始 TTF 提取补丁用字并修改字体名称。没有改动游戏里的西文字体文件。使用 [SIL Open Font License 1.1](https://openfontlicense.org/) 的字体及上游组件说明随附保留。子集和原件摘要可在维护包 `faces/subsets.json` 中核对。
 

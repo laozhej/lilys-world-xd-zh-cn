@@ -22,6 +22,12 @@ namespace LilyCN
         public string zh {get;set;}
         public string scope {get;set;}
     }
+    internal sealed class ContextRow
+    {
+        public string suffix {get;set;}
+        public string en {get;set;}
+        public string zh {get;set;}
+    }
     // TMP preprocesses rendered text without replacing stored identifiers,
     // player input, passwords, save values or strings the game compares.
     internal sealed class Display : ITextPreprocessor
@@ -34,16 +40,27 @@ namespace LilyCN
         static readonly Dictionary<string,Regex> patterns=new Dictionary<string,Regex>();
         static readonly List<string> templates=new List<string>();
         static readonly Regex score=new Regex(@"^(Score|High Score|Best Score|Time|Attempts|Level):\s*([0-9.: /]+)$");
+        static readonly Regex mailDate=new Regex(@"\t[ \t]*(?=\d{2}/\d{2}/\d{4}</b>)");
         readonly PeriodFonts.Choice typography;
         readonly ITextPreprocessor previous;
         readonly string path,scene;
-        readonly bool clockDate,fitBox,originalAuto,plainPost;
+        readonly bool clockDate,fitBox,originalAuto,plainPost,mailRow,contact;
+        readonly ContextRow[] contexts;
         readonly LabelLayout labelLayout;
         readonly float originalSize,originalMin,originalMax,originalSpace;
         readonly float sizeFactor;
-        bool adjusted;
-        string cached,rendered;
+        bool adjusted,notesOnly;
+        string cached,rendered,dateSource,dateChinese;
         bool lang;
+        internal static bool HasChinese(string s)
+        {
+            if(s!=null)foreach(var c in s)
+                if(c>='\u3400' && c<='\u9fff' || c>='\u3000' && c<='\u303f' || c>='\uff01' && c<='\uff60')return true;
+            return false;
+        }
+        internal static bool MailRow(string path) => path.Contains("/Inboxes&Drafts/") &&
+            path.EndsWith("/Text (TMP)",StringComparison.Ordinal) &&
+            (path.Contains("/EmailList/") || path.Contains("/LilyDrafts/") || path.Contains("/UserInbox/"));
         internal static void Hook()
         {
             foreach(var r in Runtime.Data.ui.Values)
@@ -80,6 +97,43 @@ namespace LilyCN
                 prefix:new HarmonyMethod(typeof(Display),nameof(Hint)));
             Runtime.Hooks.Patch(AccessTools.Method(typeof(TextMeshProUGUI),"OnEnable"),
                 prefix:new HarmonyMethod(typeof(Display),nameof(OnEnable)));
+            Runtime.Hooks.Patch(AccessTools.Method(typeof(DisplayDateMessenger),"ApplyDate"),
+                postfix:new HarmonyMethod(typeof(Display),nameof(DateChanged)));
+            Runtime.Hooks.Patch(AccessTools.Method(typeof(TaskBar),"UpdateGroupChrome"),
+                postfix:new HarmonyMethod(typeof(Display),nameof(NoteGroupChanged)));
+        }
+        // The Notes shortcut shares a Notepad group with journals and other files.
+        // Only the single-window case should use the shortcut's translated name.
+        static void NoteGroupChanged(TaskBar __instance,TaskbarGroup __0)
+        {
+            if(!Runtime.Ready || __0?.displayName!="Notepad" || !__0.runtimeButton)return;
+            var t=__0.runtimeButton.label;
+            if(!t || !t.gameObject.scene.IsValid())return;
+            bool notes=false;
+            foreach(var e in __instance.entries)
+            {
+                if(e==null || e.group!=__0 || !e.runtimeActive)continue;
+                if(e.windowName!="NotesParent"){notes=false;break;}
+                notes=true;
+            }
+            var d=t.textPreprocessor as Display ?? Attach(t);
+            if(d==null || d.notesOnly==notes)return;
+            d.notesOnly=notes;
+            d.cached=null;
+            Dirty(t);
+        }
+        // Preserve the game's original string for English and its supplied day
+        // for both new replies and restored history, in any OS locale.
+        static void DateChanged(DisplayDateMessenger __instance,DateTime __0)
+        {
+            var t=__instance.dateText;
+            if(!Runtime.Ready || !t || !t.gameObject.scene.IsValid())return;
+            var d=Attach(t);
+            if(d==null)return;
+            d.dateSource=t.text;
+            d.dateChinese=__0.ToString("yyyy年M月d日",CultureInfo.InvariantCulture);
+            d.cached=null;
+            Dirty(t);
         }
         static void Flavor(ref string text)
         {
@@ -106,6 +160,9 @@ namespace LilyCN
             previous=t.textPreprocessor;
             scene="level"+t.gameObject.scene.buildIndex;
             path=Hierarchy(t.transform);
+            contexts=Runtime.Data.contexts?.Where(x=>path.EndsWith(x.suffix,StringComparison.Ordinal)).ToArray();
+            mailRow=MailRow(path);
+            contact=path.Contains("/MessengerBuddyListParent/WhiteBg/");
             typography=new PeriodFonts.Choice(t,path);
             clockDate=t.GetComponentInParent<DisplayDateMessenger>(true)!=null;
             labelLayout=LabelLayout.For(t,path);
@@ -134,7 +191,7 @@ namespace LilyCN
         }
         static Display Attach(TMP_Text t)
         {
-            if(t.textPreprocessor is Display old)return old;
+            if(t.textPreprocessor is Display old){old.Layout(t);return old;}
             var input=t.GetComponentInParent<TMP_InputField>(true);
             if(input && input.textComponent==t)return null;
             var d=new Display(t);
@@ -145,9 +202,11 @@ namespace LilyCN
         }
         void Layout(TMP_Text t)
         {
-            typography.Apply(t);
-            if(adjusted==Runtime.IsCN)return;
-            adjusted=Runtime.IsCN;
+            bool cn=Runtime.IsCN && (contact || path.Contains("/CalculatorParent/") ||
+                string.IsNullOrEmpty(t.text) || HasChinese(PreprocessText(t.text)));
+            typography.Apply(t,cn);
+            if(adjusted==cn)return;
+            adjusted=cn;
             if(originalSpace<0)t.lineSpacing=adjusted?0:originalSpace;
             if(labelLayout!=null){labelLayout.Apply(t,adjusted);return;}
             if(sizeFactor!=1f)t.fontSize=adjusted?originalSize*sizeFactor:originalSize;
@@ -192,15 +251,37 @@ namespace LilyCN
         {
             if(previous!=null)s=previous.PreprocessText(s);
             if(string.IsNullOrEmpty(s) || !Runtime.IsCN) return s;
-            if(cached==s && lang==Runtime.IsCN)return rendered;
+            if(cached==s && lang==Runtime.IsCN)return MailGreeting(s,rendered);
             lang=Runtime.IsCN;
-            try { rendered=Translate(s); }
+            try {
+                rendered=Translate(s);
+                // The source uses a varying number of tabs calibrated for
+                // English subjects. Align the numeric dates in the preview only.
+                if(mailRow && rendered.IndexOf('\t')>=0 && HasChinese(rendered))
+                    rendered=mailDate.Replace(rendered,"<pos=81%>",1);
+            }
             catch(RegexMatchTimeoutException) {rendered=s;}
             cached=s;
-            return rendered;
+            return MailGreeting(s,rendered);
+        }
+        // The invitation prefab spells the marker differently from the game's
+        // [adminname] updater. Never cache a resolved account name with this template.
+        static string MailGreeting(string source,string translated)
+        {
+            const string greeting="嗨，[admin name]！";
+            if(!source.StartsWith("Hey [admin name],",StringComparison.Ordinal) ||
+               !translated.StartsWith(greeting,StringComparison.Ordinal))return translated;
+            var name=StreamerModeManager.ResolveAdminNameEnabled()?Environment.UserName:"Stephen";
+            return translated.Replace("[admin name]",name);
         }
         string Translate(string s)
         {
+            if(s==dateSource)return dateChinese;
+            if(notesOnly && s=="Notepad" && ui.TryGetValue("Notes",out var notes))return notes;
+            if(contexts!=null)foreach(var rule in contexts)if(rule.en==s)return rule.zh;
+#if LILY_MAC
+            if(s=="App" && path.EndsWith("DuplicateFlyoutItem/Label",StringComparison.Ordinal))return "应用";
+#endif
             if(s.StartsWith("<b>OPERATING SYSTEM:</b>",StringComparison.Ordinal))
             {
                 foreach(var r in Runtime.Data.ui.Values)

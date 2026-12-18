@@ -169,9 +169,14 @@ if($Action -eq 'Verify'){Write-Host "已核验安装文件。备份 $backup";ret
 # Update changes only the six managed plugin files and the local receipt.
 # Keep the initial backup and its receipt immutable. Persist both snapshots.
 $initial=$backup
-if($info.PSObject.Properties.Name -contains 'previousBackup'){
-    $initial=[IO.Path]::GetFullPath($info.previousBackup)
-    if(!$initial.StartsWith(($BackupRoot+'\'),[StringComparison]::OrdinalIgnoreCase)){throw '原安装记录路径不正确'}
+if($info.PSObject.Properties.Name -contains 'previousBackup' -and $info.previousBackup){
+    $reference=$info.previousBackup
+    # Further upgrades retain the first snapshot. Undo always needs the preceding one.
+    if($Action -ne 'UndoUpdate' -and $info.PSObject.Properties.Name -contains 'initialBackup' -and $info.initialBackup){
+        $reference=$info.initialBackup
+    }
+    $initial=[IO.Path]::GetFullPath($reference)
+    if([IO.Path]::GetDirectoryName($initial) -ne $BackupRoot -or $initial -eq $backup){throw '原安装记录路径不正确'}
 }
 if($Action -in @('Update','UndoUpdate')){
     $undo=$Action -eq 'UndoUpdate'
@@ -185,8 +190,14 @@ if($Action -in @('Update','UndoUpdate')){
         $old=Get-Content -LiteralPath $receipt -Encoding UTF8 -Raw | ConvertFrom-Json
         if($old.root -ne $root -or $old.backup -ne $initial){throw '原安装路径不匹配'}
     }else{
-        if($initial -ne $backup -or (Get-LilyHash "$root\$dest\LilyCN.dll") -ne '50828311EA1FC5322AC8FA55EDBDBD9F7E50AC106411AC2B560B85A01062607D'){
-            throw '仅支持从未改动的 1.1.0 直接更新到 1.2.0。请检查安装版本。'
+        $supported=@(
+            '50828311EA1FC5322AC8FA55EDBDBD9F7E50AC106411AC2B560B85A01062607D' # 0.1.1 (original label 1.1.0)
+            '49BB0B7069755606E0063BC20E91F68DD5DCDD7E4C2ADCE018069EE58E958CE7' # 0.2.0 (original label 1.2.0)
+            '7BCB91B2186E62327B848B1435566D6F4C938C1AEFFB135545C5E395932A7F91' # 1.2.1
+            'E9F2EBF5ACDCA6902599F0EBDC72AF9BD01E29BBD40A7D4330BD10CB80FF3B05' # 1.2.2
+        )
+        if((Get-LilyHash "$root\$dest\LilyCN.dll") -notin $supported){
+            throw '仅支持从未改动的 0.1.1（原标 1.1.0）、0.2.0（原标 1.2.0）或内测版 1.2.1、1.2.2 更新到 0.2.1。请检查安装版本。'
         }
         $bundle=Get-Content -LiteralPath "$pkg\hashes.json" -Encoding UTF8 -Raw | ConvertFrom-Json
     }
@@ -207,12 +218,15 @@ if($Action -in @('Update','UndoUpdate')){
         $record[0].sha=$hash
     }
     if(!$undo){
-        $snap=Join-Path $BackupRoot ((Get-Date -Format 'yyyyMMdd-HHmmss-')+[Guid]::NewGuid().ToString('N').Substring(0,8)+'-before-1.2.0')
+        $snap=Join-Path $BackupRoot ((Get-Date -Format 'yyyyMMdd-HHmmss-')+[Guid]::NewGuid().ToString('N').Substring(0,8)+'-before-0.2.1')
         Write-Host "正在备份并核验当前游戏、补丁、存档及偏好到 $snap"
         [void][IO.Directory]::CreateDirectory($snap)
         Write-LilySnapshot $snap
         if((Get-LilyHash "$snap\game\$dest\install.json") -ne (Get-LilyHash $marker)){throw '旧版安装记录备份校验失败'}
-        $info | Add-Member -NotePropertyName previousBackup -NotePropertyValue $backup
+        if($initial -ne $backup){
+            $info | Add-Member -NotePropertyName initialBackup -NotePropertyValue $initial -Force
+        }
+        $info | Add-Member -NotePropertyName previousBackup -NotePropertyValue $backup -Force
         $info.backup=$snap
         $receipt=Join-Path $snap 'install.json'
         $info | ConvertTo-Json -Depth 6 | Set-Content -LiteralPath $receipt -Encoding UTF8
@@ -250,7 +264,7 @@ if($Action -in @('Update','UndoUpdate')){
         if((Get-LilyHash $f) -eq $c.before){Remove-Item -LiteralPath $f}
     }
     if($undo){Write-Host "已撤销升级，恢复旧版补丁。备份仍保留在 $backup"}
-    else{Write-Host "已更新至 1.2.0。原安装备份保留，升级前快照为 $snap"}
+    else{Write-Host "已更新至 0.2.1。原安装备份保留，升级前快照为 $snap"}
     return
 }
 $keepLoader=$false

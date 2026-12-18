@@ -12,10 +12,10 @@ namespace LilyCN
         readonly Vector4 margin;
         readonly TextAlignmentOptions alignment;
         readonly bool wrap,auto;
-        readonly float size,min,max;
+        readonly float size,min,max,paragraph;
         Vector4 target;
         TextAlignmentOptions align;
-        float limit,lower;
+        float limit,lower,spacing;
         bool oneLine;
 
         LabelLayout(TMP_Text t)
@@ -25,6 +25,7 @@ namespace LilyCN
             auto=t.enableAutoSizing;
             wrap=t.enableWordWrapping;
             size=t.fontSize;min=t.fontSizeMin;max=t.fontSizeMax;
+            paragraph=spacing=t.paragraphSpacing;
         }
 
         // Recenter the printable area on the associated button, compensating for
@@ -61,6 +62,37 @@ namespace LilyCN
                 if(centered)d.align=TextAlignmentOptions.Center;
                 return d;
             }
+            if(path.Contains("/MessengerBuddyListParent/WhiteBg/") && t.name=="Text (TMP)")
+            {
+                // The three original buttons have different label pivots and one
+                // is centered. Keep their 24pt Source Code Pro and status dots.
+                var d=Fit(t.fontSizeMax,t.fontSizeMin);
+                d.Box(t,parent,216,34,0,12);
+                d.align=TextAlignmentOptions.MidlineLeft;
+                return d;
+            }
+            if(Ends("/StreamerSettings/disclaimer text") && t.fontSize<=14)
+                return Fit(13,11,false);
+            if(Ends("/SeizureWarning Parent/BeigeBG/Inside/Description"))
+            {
+                var d=Fit(25,22,false);
+                d.target.w-=160;
+                d.spacing=18;
+                return d;
+            }
+            if(Ends("/CultAboutPage/FAQ/FAQanswerstext"))
+            {
+                var d=Fit(20,16,false);
+                d.target.y+=12;
+                d.target.w-=12;
+                return d;
+            }
+            if(Ends("/CultMembersPage/Login/Username") || Ends("/CultMembersPage/Login/Password"))
+            {
+                var d=Fit(20,17);
+                d.target.y-=5;
+                return d;
+            }
             if(path.Contains("/CallNow/PhoneCallHome/Gradient/Plans/") && t.name.StartsWith("Title",StringComparison.Ordinal))
             {
                 var d=Fit(23,18,true,true);
@@ -70,6 +102,14 @@ namespace LilyCN
             if(path.Contains("/Therapy/") && path.Contains("/WhiteBg/TopButtons/"))return Fit(23,15);
             if(Ends("/TherapyTeam/WhiteBg/TeamHeaderText"))return Fit(32,26);
             if(Ends("/HomeFindPeople/White/Wrongpassword"))return Fit(25,20);
+            if(path.Contains("/FindRealPeople/") && Ends("/Name/BasicInfo"))
+            {
+                // Use the empty space to the right of the profile. A wrapped
+                // city pushes the last line into the aliases section below.
+                var d=Fit(20,16,false);
+                d.target.z-=110;
+                return d;
+            }
             if(Ends("/TopButtonHolder/Homebutton/HomeButton"))
             {
                 var d=Fit(18,15);
@@ -150,6 +190,7 @@ namespace LilyCN
         internal void Apply(TMP_Text t,bool chinese)
         {
             t.margin=chinese?target:margin;
+            t.paragraphSpacing=chinese?spacing:paragraph;
             t.alignment=chinese?align:alignment;
             t.enableWordWrapping=chinese && oneLine?false:wrap;
             t.fontSizeMax=chinese?limit:max;

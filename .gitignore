@@ -6,6 +6,7 @@ out/*
 output/
 outputs/
 release/
+docs/英中对照.md
 bin/
 obj/
 __pycache__/

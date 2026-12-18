@@ -6,20 +6,39 @@ import hashlib,os,shutil,json,csv,re
 base=Path(__file__).resolve().parents[1]
 os.chdir(base)
 ck=base/'.private/test/game/checks'
-out=base/'evidence'
-out.mkdir(exist_ok=True)
+version='0.2.1'
+out=base/'evidence'/version
+shots=base/'release'/f'LilyCN-{version}-实机截图'
+out.mkdir(exist_ok=True,parents=True)
+shots.mkdir(exist_ok=True,parents=True)
 modes=['qaShip3','focusShip2','qaShip2','qaShip4','qaShip5','qaShip-en2','qaShip-en4','pocShipRestart','pocShip','facesY2K','facesenglish','facesplain']
 modes+=['layoutShipplain2','layoutShipplain4','layoutpagesShip2','layoutpagesShip4','storeEnglish','layoutMore2']
+modes+=['proofShip2','proofplain2']
 def lines(p):return p.read_text(encoding='utf-8-sig',errors='replace').splitlines()
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+tested={n:digest(Path('out')/n) for n in ('LilyCN.dll','zh-CN.json')}
+for n in ('LilyCN-Pixel.ttf','LilyCN-Ink.ttf','LilyCN-Pop.ttf','Font-Licenses.txt'):
+    tested[n]=digest(Path('faces')/n)
 checks=[]
 results={}
 for mode in modes:
     bep=lines(ck/(mode+'-bep.log'))
     plain=lines(ck/(mode+'-player.log'))
     assertions=lines(ck/(mode+'-assert.log'))
-    assert any('Loading [Lily CN 1.2.0]' in line for line in bep),mode
+    assert json.loads((ck/(mode+'-payload.json')).read_text(encoding='utf-8-sig'))==tested,mode
+    assert any(f'Loading [Lily CN {version}]' in line for line in bep),mode
     assert assertions and all(a.strip().startswith("PASS ") for a in assertions),mode
+    if mode=='qaShip2':
+        required={'console-hack','console-interrupted','invitation-private','invitation-name',
+                  'restart-FakeSettingsParent','restart-Quiz'}
+        assert required.issubset({x.split()[1] for x in assertions}),mode
+    if mode.startswith('proof'):
+        required={'settings-inside','settings-readable','warning-paragraphs','title-StudyGuideButton',
+                  'title-NotesButton','task-NotesButton','task-other-documents','task-notes-again',
+                  'task-notes-switch','handles-aligned','inbox-date-column','voice-title-0','voice-title-1',
+                  'voice-switch-0','voice-switch-1','music-original','diary-title','date-zh-CN',
+                  'date-en-US','date-fr-FR','date-now','date-en','faq-gap','member-email-again'}
+        assert required.issubset({x.split()[1] for x in assertions}), mode
     assert any('PROBE END' in line for line in bep)
     fail=[x for x in bep+plain if re.search(r'^\[Error\s+:|^\[Fatal\s+:|^\w+Exception:|Failed to register command|was not found in the .*font asset|unable to add the character|Can not play a disabled audio|unhandled exception',x,re.I)]
     assert not fail,(mode,fail[:3])
@@ -48,13 +67,22 @@ assert expected.keys()==bindings.keys() and len(expected)==4652
 for key,row in expected.items():
     assert (bindings[key][0]=='unchanged') == (not row['zh'] or row['zh']==row['en'])
 (out/'tmp-audit.json').write_text(json.dumps(bindings,ensure_ascii=False,indent=1),encoding='utf-8')
-for p in ['installer-report.log','baseline-check.json']:
-    shutil.copyfile('out/'+p,out/p)
+report=lines(Path('out/installer-report.log'))
+assert version in report[0] and all(s.startswith('PASS ') for s in report[1:])
+assert any('Clean uninstall restored isolated baseline (246 file hashes)' in s for s in report)
+shutil.copyfile('out/installer-report.log',out/'installer-report.log')
+control=Path('out/qa021/baseline-check.json')
+saved=json.loads(control.read_text(encoding='utf-8-sig'))
+assert saved['installedPatchUnchanged'] and saved['languageUnchanged'] and not saved['changedSaveFiles']
+assert saved['originalFiles']==246 and not saved['changedFiles']
+shutil.copyfile(control,out/control.name)
 release=lines(Path('.private/installQA/release-test.log'))
 assert any('1 plugin to load' in s for s in release)
-assert any('Lily CN 1.2.0' in s for s in release)
+assert any(f'Loading [Lily CN {version}]' in s for s in release)
 assert sum('Typography ' in s and 'family=' in s for s in release)==3
 assert any('scene=1 language=' in s for s in release)
+assert not any(re.search(r'^\[(?:Error|Fatal)\s+:|Exception:',x) for x in release)
+release=[s for s in release if '[Info   :   Lily CN]' in s or 'plugin to load' in s or 'Loading [Lily CN' in s]
 (out/'standalone.log').write_text('\n'.join(release)+'\n',encoding='utf-8')
 stock=lines(ck/'stockEn-player.log')
 compare=[x.strip() for x in stock if re.search(r'at (ButtonManager|VoicePlayIris|VolumeControl)\.|^Failed to register command wait|^IndexOutOfRangeException:|^NullReferenceException:',x)]
@@ -66,6 +94,7 @@ for name in ['facesplain','facesY2K','facesenglish']:
     for sample in ['blog','posts','maze','desktop','stars']:
         if name+'-'+sample not in snapshots:snapshots.append(name+'-'+sample)
 layout={}
+profiles={}
 for scene in (2,4):
     info={}
     for mode in ('layoutBefore','layoutpagesShip','layoutShipplain'):
@@ -79,7 +108,15 @@ for scene in (2,4):
         assert len(icons)==(16 if scene==2 else 8)
         if mode!='layoutBefore':
             assert not any(r['trunc'] for r in rows)
-            assert all(len(r['lines'])==1 and abs(r['dx'])<2 and r['align']=='Center' for r in icons)
+            cards=[r for r in rows if '/FindRealPeople/' in r['path'] and r['path'].endswith('/Name/BasicInfo')]
+            assert len(cards)==6 and all(len(r['lines'])==3 and r['ink']<=r['w']+1 for r in cards),prefix
+            profiles[prefix]=dict(cards=len(cards),lines=3,max_height=round(max(r['ih'] for r in cards),2))
+            for r in icons:
+                assert len(r['lines'])==1 and abs(r['dx'])<2,r['path']
+                if r['raw']=='Holes.png':
+                    assert r['align']=='TopLeft' and r['wrap'] and r['font']=='SourceCodePro-Bold SDF'
+                else:
+                    assert r['align']=='Center' and not r['wrap'],r['path']
         info[mode]=dict(samples=len(rows),truncated=sum(r['trunc'] for r in rows),
             active_icons=sum(r['active'] for r in icons),
             icons={r['path']:dict(label=r['raw'],active=r['active'],lines=len(r['lines']),offset=round(r['dx'],3),size=r['sz']) for r in icons})
@@ -87,16 +124,36 @@ for scene in (2,4):
 for page in ['call','iris','irisw','alex','medabout','license','therapy','vent','patient']:
     snapshots.append('layoutpagesShip2-'+page)
 for page in ['missing','help','simon','record']:snapshots.append('layoutpagesShip4-'+page)
+samples={
+    'evelyn':['就读院校|俄亥俄州立大学','现居加利福尼亚州伍德兰希尔斯','任职单位|未知'],
+    'eric':['就读院校|查普曼大学','任职单位|North Technologies'],
+    'business':['搜索企业名称或档案编号'], 'lookup':['请输入执业编号'],
+    'article':['Drill 学院学生 Simon Boyd 最后一次被人见到'],
+    'shadow':['终极阴影练习'], 'therapyabout':['Hope Therapy Center是最棒的'],
+}
+for page,phrases in samples.items():
+    key='layoutpagesShip4-'+page
+    file=ck/(key+'-layout.json')
+    assert min(file.stat().st_mtime,(ck/(key+'.png')).stat().st_mtime)>=(ck/'layoutpagesShip4-payload.json').stat().st_mtime
+    rows=json.loads(file.read_text(encoding='utf-8-sig'))
+    for phrase in phrases:
+        row=next(r for r in rows if phrase in r['raw'] and r['active'])
+        assert not row['trunc'],(page,phrase)
+        if '伍德兰希尔斯' in phrase:
+            assert len(row['lines'])==3 and row['ih']<=row['h']+1,row
+    snapshots.append(key)
+(out/'revision-layout.json').write_text(json.dumps(dict(profiles=profiles,pages=samples),ensure_ascii=False,indent=2),encoding='utf-8')
 for page in ['bin','archive','result','music','career']:snapshots.append('layoutMore2-'+page)
 (out/'layout-audit.json').write_text(json.dumps(layout,ensure_ascii=False,indent=1),encoding='utf-8')
-shutil.copyfile('tools/preview.html',out/'preview.html')
+preview=Path('tools/preview.html').read_text(encoding='utf-8').replace('1.2.0',version)
+(shots/'preview.html').write_text(preview,encoding='utf-8')
 for s in snapshots:
     p=ck/(s+'.png')
     assert p.stat().st_size>100000
-    shutil.copyfile(p,out/p.name)
-meta=dict(tested=datetime.now(timezone.utc).isoformat(),runs=results,total_assertions=sum(m['assertions'] for m in results.values()),tmp=counts,sha256={n:digest(Path('out')/n) for n in ('LilyCN.dll','zh-CN.json')})
-for p in Path('faces').iterdir():
-    if p.suffix in ('.ttf','.txt'):meta['sha256'][p.name]=digest(p)
+    shutil.copyfile(p,shots/p.name)
+from proof_gallery import build
+build(ck,shots,out)
+meta=dict(version=version,tested=datetime.now(timezone.utc).isoformat(),runs=results,total_assertions=sum(m['assertions'] for m in results.values()),tmp=counts,sha256=tested)
 (out/'results.json').write_text(json.dumps(meta,indent=2),encoding='utf-8')
 print(meta['total_assertions'],meta['tmp'],meta['sha256'])
 

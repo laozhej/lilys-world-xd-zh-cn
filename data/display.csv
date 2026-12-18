@@ -1,6 +1,6 @@
 ﻿id,scope,en,zh,note
 prompt,ConsoleHackAnimationLocalized,C:\Users\Lily>,C:\用户\Lily>,游戏内置中英文本，补丁负责选择语言。
-host,ConsoleHackAnimationLocalized,radiantpath-server.net,radiantpath-server.cn,游戏内置中英文本，补丁负责选择语言。
+host,ConsoleHackAnimationLocalized,radiantpath-server.net,radiantpath-server.net,补丁修正内置中文命令中的域名，保留原版 .net 后缀。
 statusLines1,ConsoleHackAnimationLocalized,[+] Device found: LILY-PC,[+] 已检测到设备: LILY-PC,游戏内置中英文本，补丁负责选择语言。
 statusLines2,ConsoleHackAnimationLocalized,[+] Connecting to Radiant Path server...,[+] 正在连接 Radiant Path 服务器...,游戏内置中英文本，补丁负责选择语言。
 statusLines3,ConsoleHackAnimationLocalized,[+] Connection established.,[+] 连接成功。,游戏内置中英文本，补丁负责选择语言。
@@ -11,7 +11,7 @@ transferLines2,ConsoleHackAnimationLocalized,[>] Photos...,[>] 照片...,游戏�
 transferLines3,ConsoleHackAnimationLocalized,[>] Documents...,[>] 文档...,游戏内置中英文本，补丁负责选择语言。
 transferLines4,ConsoleHackAnimationLocalized,[>] Messages...,[>] 聊天记录...,游戏内置中英文本，补丁负责选择语言。
 transferLines5,ConsoleHackAnimationLocalized,[>] Sending to Radiant Path...,[>] 正在发送到 Radiant Path...,游戏内置中英文本，补丁负责选择语言。
-console1,ConsoleTransferInterrupted,C:\Users\Lily>initiate_transfer.exe --target=mainframe.net --authkey=9X2-7TR-HQ1,C:\用户\Lily>initiate_transfer.exe --target=mainframe.cn --authkey=9X2-7TR-HQ1,游戏内置中英文本，补丁负责选择语言。
+console1,ConsoleTransferInterrupted,C:\Users\Lily>initiate_transfer.exe --target=mainframe.net --authkey=9X2-7TR-HQ1,C:\用户\Lily>initiate_transfer.exe --target=mainframe.net --authkey=9X2-7TR-HQ1,补丁修正内置中文命令中的域名，保留原版 .net 后缀。
 console2,ConsoleTransferInterrupted,[+] Initializing secure handshake...,[+] 正在初始化安全握手...,游戏内置中英文本，补丁负责选择语言。
 console3,ConsoleTransferInterrupted,[+] Verifying encryption keys...,[+] 正在验证加密密钥...,游戏内置中英文本，补丁负责选择语言。
 console4,ConsoleTransferInterrupted,[+] Authentication successful.,[+] 身份验证成功。,游戏内置中英文本，补丁负责选择语言。

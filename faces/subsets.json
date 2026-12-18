@@ -2,22 +2,22 @@
   "Pixel": {
     "credit": "Fusion Pixel Font 12px Proportional zh_hans 2026.11.10",
     "upstream_sha256": "7e93fedda2c55bb37badb2262aaf43b08e3cb5976a0e3de2d90986ce59fe902e",
-    "subset_sha256": "2e64acaf654dafef25bbe56dec1cf7e022fc0be2848c1d3b79769cee0f9a068e",
-    "characters": 2075,
+    "subset_sha256": "cd05c64757b828b25ed25a897fc9df51a036504f92ffdff8859b1de9d70ce38c",
+    "characters": 2071,
     "fallback": ""
   },
   "Ink": {
     "credit": "LXGW WenKai Medium 1.530",
     "upstream_sha256": "f4b8a34d1f838fe411540cb7c97b1c384ac9738a876c4104500bc42508b2312a",
-    "subset_sha256": "025e3b4cc4bf6751d119c4c8d603d8a8fe70efb6731c5d350115d7b07211c168",
-    "characters": 2075,
+    "subset_sha256": "af75809951410f6e8bb598ccc10c7987a63c37afd1860ef2faed2142b79d57c8",
+    "characters": 2071,
     "fallback": ""
   },
   "Pop": {
     "credit": "ZCOOL KuaiLe Regular",
     "upstream_sha256": "812a6fc1fe54b6d73a419245c32dfeba8aa33104d5be90d1cf6af082007cb71d",
-    "subset_sha256": "a51ffa0e206abcea3d32de2bf8e02436cf3777ce0d8ace14167742b71caf6f9e",
-    "characters": 2074,
+    "subset_sha256": "b372e2de210f488784ee087fa710fc38f3e724dc23bb4e145f1de5a8e3eb8579",
+    "characters": 2070,
     "fallback": "瘆"
   }
 }

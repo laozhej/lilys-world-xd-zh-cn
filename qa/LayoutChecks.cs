@@ -74,8 +74,12 @@ public sealed partial class Probe
             if(single && width>0 && height>0)
             {
                 singles++;
+                bool originalFile=icon && s=="Holes.png";
+                bool wrongStyle=originalFile
+                    ? t.font.name!="SourceCodePro-Bold SDF" || !t.enableWordWrapping || t.alignment!=TextAlignmentOptions.TopLeft
+                    : icon && (!Zh(s) || t.alignment!=TextAlignmentOptions.Center);
                 if(x.isTextTruncated || info.lineCount!=1 || visible.Length==0 || b-a>width+4 ||
-                   icon && (Math.Abs(center.x)>2f || t.alignment!=TextAlignmentOptions.Center))
+                   icon && Math.Abs(center.x)>2f || wrongStyle)
                     failed.Add(PathOf(t)+" "+Clip(s,30));
             }
             rows.Add(new {
@@ -115,7 +119,8 @@ public sealed partial class Probe
         {
             var labels=All<TextMeshProUGUI>().Where(Icon).ToArray();
             var settings=labels.Select(x=>new {label=x,margin=x.margin,position=x.rectTransform.anchoredPosition,
-                size=x.rectTransform.sizeDelta,alignment=x.alignment,raycast=x.raycastTarget}).ToArray();
+                size=x.rectTransform.sizeDelta,alignment=x.alignment,raycast=x.raycastTarget,
+                wrap=x.enableWordWrapping,face=x.font.name,drawn=Drawn(x)}).ToArray();
             LocalizationManager.SetLanguageAndCode(Plugin.English,"en-US",false,true);
             yield return new WaitForSecondsRealtime(.45f);
             Assert("desktop-english",labels.All(x=>x.enableWordWrapping && x.alignment!=TextAlignmentOptions.Center &&
@@ -125,7 +130,8 @@ public sealed partial class Probe
             yield return new WaitForSecondsRealtime(.45f);
             Assert("desktop-roundtrip",settings.All(v=>v.label.margin==v.margin && v.label.alignment==v.alignment &&
                 v.label.rectTransform.anchoredPosition==v.position && v.label.rectTransform.sizeDelta==v.size &&
-                v.label.raycastTarget==v.raycast && !v.label.enableWordWrapping && !Drawn(v.label).Contains("\n")),"checked="+settings.Length);
+                v.label.raycastTarget==v.raycast && v.label.enableWordWrapping==v.wrap && v.label.font.name==v.face &&
+                Drawn(v.label)==v.drawn && !v.drawn.Contains("\n")),"checked="+settings.Length);
         }
         if(test.Contains("More"))
         {

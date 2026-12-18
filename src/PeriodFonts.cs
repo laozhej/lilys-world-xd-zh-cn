@@ -133,10 +133,10 @@ namespace LilyCN
                 }else original=t.font;
                 originalMaterial=t.fontSharedMaterial;
             }
-            internal void Apply(TMP_Text t)
+            internal void Apply(TMP_Text t,bool chinese)
             {
                 if(kind==Accent.None || !original)return;
-                if(Runtime.IsCN)
+                if(chinese)
                 {
                     if(!paired)paired=Pair(original,kind);
                     if(t.font!=paired)t.font=paired;

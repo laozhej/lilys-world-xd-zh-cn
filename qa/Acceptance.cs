@@ -19,6 +19,11 @@ using LilyCN;
 
 public sealed partial class Probe
 {
+#if LILY_MAC
+    const string PhoneSample="line:73d25e43", SecLinkSample="line:8f331f08";
+#else
+    const string PhoneSample="line:7e6b60bd", SecLinkSample="line:488e9d08";
+#endif
     static bool Zh(string s)=>s!=null && s.Any(c=>c>=0x4e00 && c<=0x9fff);
     static string Clip(string s,int length=80)=>String.IsNullOrEmpty(s)?"(empty)":s.Substring(0,Math.Min(length,s.Length)).Replace("\r","").Replace("\n","|");
     static string Drawn(TMP_Text t)
@@ -170,7 +175,7 @@ public sealed partial class Probe
             Assert("PhoneChat-auto",live.Any(t=>Zh(t.text)==chinese),$"count={live.Length} active={live.Count(t=>t.isActiveAndEnabled)}");
             if(live.Length==0)
             {
-                var l=runner.lineProvider.GetLocalizedLine(new Yarn.Line{ID="line:7e6b60bd",Substitutions=Array.Empty<string>()});
+                var l=runner.lineProvider.GetLocalizedLine(new Yarn.Line{ID=PhoneSample,Substitutions=Array.Empty<string>()});
                 l.Text=runner.Dialogue.ParseMarkup(l.RawText);
                 helper.RunLine(l,()=>{});
                 yield return new WaitForSecondsRealtime(.5f);
@@ -192,7 +197,7 @@ public sealed partial class Probe
             var t=view.bubbleParent.GetComponentsInChildren<TextMeshProUGUI>(true).LastOrDefault(x=>x.text.Contains("<b>Alex</b>")&&PathOf(x).Contains("Clone"));
             if(!t && sec.lineProvider)
             {
-                var line=sec.lineProvider.GetLocalizedLine(new Yarn.Line{ID="line:488e9d08",Substitutions=Array.Empty<string>()});
+                var line=sec.lineProvider.GetLocalizedLine(new Yarn.Line{ID=SecLinkSample,Substitutions=Array.Empty<string>()});
                 line.Text=sec.Dialogue.ParseMarkup(line.RawText);
                 view.RunLine(line,()=>{});
                 yield return new WaitForSecondsRealtime(.5f);
@@ -289,12 +294,18 @@ public sealed partial class Probe
     IEnumerator ConsoleTest()
     {
         var c=All<ConsoleHackAnimationLocalized>().First();
-        Show(c);yield return new WaitForSecondsRealtime(.45f);
-        Assert("console-hack",c.consoleText.text.Contains("用户"),Clip(c.consoleText.text));
+        Show(c);
+        // Both commands are typed one character at a time. Wait for the end of the upload path.
+        float deadline=Time.realtimeSinceStartup+30;
+        do { yield return null; }
+        while(!c.consoleText.text.Contains(":/lily_backup\"") && Time.realtimeSinceStartup<deadline);
+        string commands=c.consoleText.text;
+        Assert("console-hack",commands.Contains("用户") && commands.Contains("--remote=radiantpath-server.net --target=LILY-PC")
+            && commands.Contains("--destination=\"radiantpath-server.net:/lily_backup\""));
         Hide("CommandPromptStartParent");
         var d=All<ConsoleTransferInterrupted>().First();
         Show(d);yield return new WaitForSecondsRealtime(.5f);
-        Assert("console-interrupted",Zh(d.consoleText.text),Clip(d.consoleText.text));
+        Assert("console-interrupted",Zh(d.consoleText.text) && d.consoleText.text.Contains("--target=mainframe.net --authkey="));
         yield return Shot("console");
         Hide("CommandPromptFinishParent");
     }

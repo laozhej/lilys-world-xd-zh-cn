@@ -30,6 +30,9 @@ namespace LilySetup
         [DataMember]public string language;
         [DataMember]public Record[] files;
         [DataMember(EmitDefaultValue=false)]public string previousBackup;
+        // After consecutive updates, undo targets the preceding version while
+        // generated loader files must be compared to the pre-install snapshot.
+        [DataMember(EmitDefaultValue=false)]public string initialBackup;
         [DataMember(EmitDefaultValue=false)]public string saveSource;
         public byte[] Encode()
         {
@@ -51,13 +54,36 @@ namespace LilySetup
                 }catch(SerializationException){throw new InvalidDataException("无法读取安装记录，请保留原文件并检查备份。");}
             }
         }
+        // The public numbering restarted at 0.x. Rollback must follow build
+        // chronology even when the previous version number is higher.
+        static readonly string[] upgradeOrder={"0.1.1","0.2.0","1.2.1","1.2.2",Assets.Version};
+        public bool CanUpdate => Version!=Assets.Version && Array.IndexOf(upgradeOrder,Version)>=0;
+        public bool CanRestore(Receipt previous) => previous.CanUpdate &&
+            Array.IndexOf(upgradeOrder,previous.Version)<Array.IndexOf(upgradeOrder,Version);
+        public string DisplayVersion
+        {
+            get{
+                string version=Version;
+                switch(version){
+                    case "0.1.0":return version+"（原标 1.0.0）";
+                    case "0.1.1":return version+"（原标 1.1.0）";
+                    case "0.2.0":return version+"（原标 1.2.0）";
+                    case "1.2.1":
+                    case "1.2.2":return "内测版 "+version;
+                    default:return version;
+                }
+            }
+        }
         public string Version
         {
             get{
                 var hash=files.FirstOrDefault(f=>Locations.Equal.Equals(f.rel,Locations.Plugins+"LilyCN.dll"))?.sha.ToLowerInvariant();
                 switch(hash){
-                    case "2fabc11cf9a4637f70050659acd9b711425aa76665dbd06bcacb99a0d1e54be1":return "1.0.0";
-                    case "50828311ea1fc5322ac8fa55edbdbd9f7e50ac106411ac2b560b85a01062607d":return "1.1.0";
+                    case "2fabc11cf9a4637f70050659acd9b711425aa76665dbd06bcacb99a0d1e54be1":return "0.1.0"; // First build was originally marked 1.0.0.
+                    case "50828311ea1fc5322ac8fa55edbdbd9f7e50ac106411ac2b560b85a01062607d":return "0.1.1";
+                    case "49bb0b7069755606e0063bc20e91f68dd5dcdd7e4c2adce018069ee58e958ce7":return "0.2.0";
+                    case "7bcb91b2186e62327b848b1435566d6f4c938c1aeffb135545c5e395932a7f91":return "1.2.1";
+                    case "e9f2ebf5acdca6902599f0ebdc72af9bd01e29bbd40a7d4330bd10cb80ff3b05":return "1.2.2";
                     case Assets.PluginHash:return Assets.Version;
                     default:throw new InvalidDataException("无法确认已安装补丁的版本。请先核实安装记录。");
                 }

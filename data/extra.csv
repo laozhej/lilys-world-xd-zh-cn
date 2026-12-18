@@ -1,7 +1,7 @@
 ﻿id,en,ref,kind,zh
 0,"If checked, lily's world XD will take the input and information from your PC, Steam, and webcam.
-If unchecked, your PC/Steam details and webcam will be hidden and replaced with anonymous information.",level1:335 Main Camera/Canvas/SettingsParent/WhiteBg/white/StreamerSettings/disclaimer text,text,"勾选后，lily's world XD 将读取来自你电脑、Steam 和摄像头的输入及相关信息。
-取消勾选后，你的电脑和 Steam 信息以及摄像头画面将被隐藏，并用匿名信息替代。"
+If unchecked, your PC/Steam details and webcam will be hidden and replaced with anonymous information.",level1:335 Main Camera/Canvas/SettingsParent/WhiteBg/white/StreamerSettings/disclaimer text,text,"勾选后，游戏会使用相应的电脑信息、Steam 资料或摄像头画面。
+取消勾选后，游戏会隐藏相应内容，改用匿名信息。"
 1,Before,level2:32560 Canvases/RecycleBin/Recyclebinparent/JournalTwo/Text,text,以前
 2,Artist,level2:32571 Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongInfoText/AlbumText,text,音乐人
 3,"<align=""center""><size=75%><color=""grey"">DECEMBER 15, 2003</color></size></align>
@@ -58,53 +58,53 @@ If unchecked, your PC/Steam details and webcam will be hidden and replaced with 
 <color=blue><b>irislovesdogs</b></color>: 嘿，干嘛呢？
 <color=red><b>lilypad89</b></color>: 在看《追风筝的人》（the kite runner）:) 好好好好看
 <color=blue><b>irislovesdogs</b></color>: 我有个大消息……
-<color=red><b>lilypad89</b></color>:  ？？？？
+<color=red><b>lilypad89</b></color>: ？？？？
 <color=blue><b>irislovesdogs</b></color>: Cam 约我出去了
-<color=red><b>lilypad89</b></color>:  我靠！！！你答应了吗 
+<color=red><b>lilypad89</b></color>: 我靠！！！你答应了吗
 <color=blue><b>irislovesdogs</b></color>: ……也许吧 XD
 <color=blue><b>irislovesdogs</b></color>: 好啦我答应了哈哈
-<color=red><b>lilypad89</b></color>:  啊啊啊太好啦真替你开心！！Cam 最好对你好点，不然看我怎么收拾他
+<color=red><b>lilypad89</b></color>: 啊啊啊太好啦！！真替你开心！！Cam 最好对你好点，不然看我怎么收拾他
 <color=blue><b>irislovesdogs</b></color>: 哇哈哈 谢谢女侠保护我 ;) 好期待！！！！下周末可能去看《贱女孩》
-<color=red><b>lilypad89</b></color>:  真羡慕，我妈肯定不让我去。回来一定要跟我说怎么样啊！！ 
+<color=red><b>lilypad89</b></color>: 真羡慕，我妈肯定不让我去。回来一定要跟我说怎么样啊！！
 <color=blue><b>irislovesdogs</b></color>: 那当然啦！！先去写作业了
 <align=""center""><size=75%><color=""grey"">2004年1月5日</color></size></align>
 <color=blue><b>irislovesdogs</b></color>: 我有个天大的消息……Cam 问我愿不愿意当他女朋友
-<color=red><b>lilypad89</b></color>:  耶耶耶耶！！！你俩也太甜了吧啊啊啊啊
-<color=red><b>lilypad89</b></color>:  什么时候才能轮到我啊 :(
-<color=red><b>lilypad89</b></color>:  长得丑，只能孤独终老了 *叹气*
-<color=blue><b>irislovesdogs</b></color>: 那 Alex 呢？？他都爱死你了哈哈 他不娶你我娶你 ;)
+<color=red><b>lilypad89</b></color>: 耶耶耶耶！！！你俩也太甜了吧啊啊啊啊
+<color=red><b>lilypad89</b></color>: 什么时候才能轮到我啊 :(
+<color=red><b>lilypad89</b></color>: 长得丑，只能孤独终老了 *叹气*
+<color=blue><b>irislovesdogs</b></color>: 那 Alex 呢？？他都爱死你了哈哈。他不娶你我娶你 ;)
 <color=blue><b>irislovesdogs</b></color>: 还有你瞎说什么呢，你哪儿丑了。不许这么说我最好的朋友 </3
-<color=red><b>lilypad89</b></color>:  信我，他真没那个意思。还记得 Laurence 叫我大饼脸吗？
+<color=red><b>lilypad89</b></color>: 信我，他真没那个意思。还记得 Laurence 叫我大饼脸吗？
 <color=blue><b>irislovesdogs</b></color>: Lily 快闭嘴吧，Alex 就是喜欢你，而且你美死了。Laurence 就是个混蛋，谁在乎他怎么想
 <color=red><b>lilypad89</b></color>: 可他要不是真的这么想，干嘛要这么说？他那么叫我的时候，我一点都没生气，反倒松了口气。总算有人肯对我的长相说句实话了。
-<color=blue><b>irislovesdogs</b></color>: Laurence 就是闲得发慌才会那么说。千万别听他的。对了，你今晚有空吗？  我想跟你讲讲我和 Cam 的事，还想给你看我刚画完的画！
-<color=red><b>lilypad89</b></color>:  不行啊啊啊 我妈要带我去参加什么光明之路的聚会。
+<color=blue><b>irislovesdogs</b></color>: Laurence 就是闲得发慌才会那么说。千万别听他的。对了，你今晚有空吗？我想跟你讲讲我和 Cam 的事，还想给你看我刚画完的画！
+<color=red><b>lilypad89</b></color>: 不行啊啊啊，我妈要带我去参加什么光明之路的聚会。
 <color=red><b>lilypad89</b></color>: 咱们明天一起玩吧！我得去参加聚会了
 <color=blue><b>irislovesdogs</b></color>: 先别走，给你的歌单我终于做好啦。千万别打乱歌曲顺序！按顺序看，你就能想起我最喜欢你哪张照片了 ;)                                       <link=""imusic.com/playlist/38duwi4""><color=#0000FF><u>imusic.com/playlist/38duwi4</u></color></link>
 <align=""center""><size=75%><color=""grey"">2004年4月25日</color></size></align>
 <color=blue><b>irislovesdogs</b></color>: 我好饿啊啊啊，待会儿一起去吃汉堡吗？
-<color=red><b>lilypad89</b></color>:  对不起，去静修营之前我不能吃快餐
+<color=red><b>lilypad89</b></color>: 对不起，去静修营之前我不能吃快餐
 <color=blue><b>irislovesdogs</b></color>: ……好吧
-<color=red><b>lilypad89</b></color>:  怎么了？
+<color=red><b>lilypad89</b></color>: 怎么了？
 <color=blue><b>irislovesdogs</b></color>: 说不上来，咱俩最近都没怎么一起玩了，现在一提到静修营你又怪怪的
-<color=red><b>lilypad89</b></color>:  我吃得健康点就算怪了？
+<color=red><b>lilypad89</b></color>: 我吃得健康点就算怪了？
 <color=blue><b>irislovesdogs</b></color>: 问题是你这样根本就不健康
 <color=blue><b>irislovesdogs</b></color>: 你上学都不带午饭了
 <color=blue><b>irislovesdogs</b></color>: Seraphine 说什么你都当圣旨
 <color=blue><b>irislovesdogs</b></color>: 而且你看看你现在都瘦成什么样了。这也叫“健康”？
-<color=red><b>lilypad89</b></color>:  我没事。准备工作就是得这么辛苦，才能证明我真的下了决心要变好
-<color=red><b>lilypad89</b></color>:  再说瘦点怎么了？我难得好看一回，Seraphine 是在帮我。
-<color=blue><b>irislovesdogs</b></color>: Lily，你以前就漂亮，现在也漂亮。跟这个一点关系都没有。
+<color=red><b>lilypad89</b></color>: 我没事。准备工作就是得这么辛苦，才能证明我真的下了决心要变好
+<color=red><b>lilypad89</b></color>: 再说瘦点怎么了？我好不容易才变好看了，Seraphine 是在帮我。
+<color=blue><b>irislovesdogs</b></color>: Lily，你以前就漂亮，现在也漂亮。我说的跟长相没关系。
 <color=blue><b>irislovesdogs</b></color>: 你为什么一直不理我？
-<color=red><b>lilypad89</b></color>:  不想给你添麻烦。你现在还得操心 Cam 的事。 
-<color=red><b>lilypad89</b></color>:  真希望你能给 Seraphine 一个机会。周末来跟我们见一面吧！
-<color=blue><b>irislovesdogs</b></color>: 姐妹，我去不了。我跟我妈说了，她说 Seraphine 不是什么好人。她不让我去
-<color=red><b>lilypad89</b></color>:  搞什么啊？你不是最讨厌你妈了吗 干嘛跟她说？
-<color=blue><b>irislovesdogs</b></color>: 可能是我想多了吧，可我就是不喜欢 Seraphine
-<color=red><b>lilypad89</b></color>:  你才见过她一次啊！搞什么鬼
-<color=red><b>lilypad89</b></color>:  她是在帮我，你怎么就不明白呢？？？
-<color=blue><b>irislovesdogs</b></color>: 你能不能也试着站在我的角度想一想？
-<color=red><b>lilypad89</b></color>:  哦"
+<color=red><b>lilypad89</b></color>: 不想给你添麻烦。你现在还得操心 Cam 的事。
+<color=red><b>lilypad89</b></color>: 真希望你能给 Seraphine 一个机会。周末来跟我们见一面吧！
+<color=blue><b>irislovesdogs</b></color>: 姐妹，我去不了。我跟我妈说了，她说 Seraphine 不是什么好人，不让我去
+<color=red><b>lilypad89</b></color>: 搞什么？你不是最烦你妈吗？干嘛告诉她？
+<color=blue><b>irislovesdogs</b></color>: 可能是我多心了，可我不喜欢 Seraphine
+<color=red><b>lilypad89</b></color>: 你才见过她一次啊！搞什么鬼
+<color=red><b>lilypad89</b></color>: 她是在帮我，你怎么就不明白呢？？？
+<color=blue><b>irislovesdogs</b></color>: 你能不能也替我想想？
+<color=red><b>lilypad89</b></color>: 哦"
 4,ovfuim,level2:32609 Canvases/RecycleBin/Recyclebinparent/JournalThree/Text (1),keep,
 5,Nicholas Venuti,level2:32613 Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song1Button/Text/Album Text,keep,
 6,Transferring Data,level2:32620 Canvases/ScaryMazeAdvancedCanvas/ScaryMazeAdvancedParent/MazePopUpFour/BeigeBG/Inside/Title,text,正在传输数据
@@ -124,7 +124,7 @@ whyyy is mrs. hansen only giving us until friday 4 our physics project! she’s 
 
 iris",level2:32642 Canvases/EmailCanvas/EmailParent/LilysEmails/Hang2NiteEmail/EmailText,text,"嘿，Iris Virus！（除了“病毒”实在想不出别的押韵词了，对不起嘛啊啊）
 
-天啊我一点都不意外哈哈哈哈 我好想快点毕业啊，这样就再也不用见到她了哈哈。那个课题我连碰都还没碰，因为我还有整整五门别的课也要写作业啊！！！放我出去啊啊啊 还有还有，我好想玩《Prince of Persia》，千万别告诉我妈，不然她就不让我去你家了 
+天啊我一点都不意外哈哈哈哈 我好想快点毕业啊，这样就再也不用见到她了哈哈。那个课题我连碰都还没碰，因为我还有整整五门别的课也要写作业啊！！！放我出去啊啊啊 还有还有，我好想玩《波斯王子》，千万别告诉我妈，不然她就不让我去你家了 
 
 不知道今晚能不能去你家，我妈要带我去做心理咨询。结束以后也许可以（你爸能来接我吗？）
 
@@ -134,7 +134,7 @@ Lily
 <b>2003年12月1日，Iris <<color=""blue"">irislovesdogs6@hotmail<color=""black"">> 写道：</b>
 嗨嗨嗨，小荷叶 Lily-pad！！！
 
-为啥啊啊啊，Hansen 老师干嘛非要我们周五前就把物理课题做完！她最近真够混蛋的，不过听说她可能要离婚了？？哎哟喂哈哈 算了随便啦 我好无聊啊，晚饭后要来我家吗？我妈给我买了《Prince of Persia》，你可以看我接到电视上玩，然后咱俩再去吃冻酸奶！
+为啥啊啊啊，Hansen 老师干嘛非要我们周五前就把物理课题做完！她最近真够混蛋的，不过听说她可能要离婚了？？哎哟喂哈哈 算了随便啦 我好无聊啊，晚饭后要来我家吗？我妈给我买了《波斯王子》，你可以看我接到电视上玩，然后咱俩再去吃冻酸奶！
 
 Iris"
 8,"A very small percentage of people may experience a seizure when exposed to certain visual images, including flashing lights or patterns that may appear in our video games. Even people who have no history of seizures or epilepsy may have an undiagnosed condition that can cause these “photosensitive epileptic seizures” while playing our video games.
@@ -142,21 +142,21 @@ Iris"
 These seizures may have a variety of symptoms, including lightheadedness, altered vision, eye or face twitching, jerking or shaking of arms or legs, disorientation, confusion, or momentary loss of awareness. Seizures may also cause loss of consciousness or convulsions that can lead to injury from falling down or striking nearby objects.  Parents should watch for or ask their children about the above symptoms. Children and teenagers are more likely than adults to experience these seizures.
  You may reduce the risk of photosensitive epileptic seizures by taking the following precautions by playing in a well-lit room or avoid playing if you are drowsy or fatigued.
 If you or any of your relatives have a history of seizures or epilepsy, consult a doctor before playing our video games.
-",level2:32660 Canvases/SeziureWarningCanvas/SeizureWarning Parent/BeigeBG/Inside/Description,text,"对极少数人而言，某些视觉刺激可能诱发癫痫，例如游戏中的闪光或特定图案。即使您从未有过癫痫发作，也没有癫痫病史，仍可能因尚未确诊的病症而在游戏过程中出现“光敏性癫痫发作”。
- 如出现上述任何症状，请立即停止游戏并咨询医生。
-发作时可能出现多种症状，包括头晕、视觉异常、眼部或面部抽动、四肢抽动或颤抖、辨不清方向、思维混乱或短暂失神。发作还可能导致意识丧失或抽搐，患者可能因此跌倒或撞上附近的物体而受伤。  家长应留意孩子是否出现上述症状，或主动询问孩子。与成年人相比，儿童和青少年更容易出现这类发作。
- 为降低光敏性癫痫发作的风险，请在光线充足的房间内游玩，困倦或疲劳时请勿游玩。
-如果您或您的亲属曾出现癫痫发作或有癫痫病史，请在游玩本游戏前咨询医生。
-"
+",level2:32660 Canvases/SeziureWarningCanvas/SeizureWarning Parent/BeigeBG/Inside/Description,text,"极少数人在看到游戏中的闪光或特定图案时，可能会出现光敏性癫痫发作。即使您过去从未发作，也没有癫痫病史，仍可能因尚未确诊的病症而在游戏时发作。
+发作时可能出现头晕、视觉异常、眼部或面部抽动、四肢抽动或颤抖、方向感丧失、思维混乱或短暂失神。发作还可能导致意识丧失或抽搐，进而因跌倒或撞到附近物体而受伤。
+如出现上述任何症状，请立即停止游戏并咨询医生。
+儿童和青少年比成年人更容易发作。家长应留意或主动询问孩子是否出现上述症状。
+为降低发作风险，请在光线充足的房间内游玩。困倦或疲劳时，请勿游玩。
+如果您或您的亲属曾有癫痫发作或癫痫病史，请在游玩前咨询医生。"
 9,"- Photosensitive Seizure Warning: A very small percentage of people may experience a seizure when exposed to certain visual images, including flashing lights or patterns that may appear in our video games. Even people who have no history of seizures or epilepsy may have an undiagnosed condition that can cause these “photosensitive epileptic seizures” while playing our video games.
 - If you experience any of the above symptoms, please stop playing immediately and consult a doctor.
 - If you are streaming or recording the game, please check settings.
 - Visit lilysworldxd.com for trigger warnings and streamer warnings.
 
 
-",level2:32668 Canvases/OpeningCanvas/OpenParent/BeigeBG/Inside/Description,text,"- 光敏性癫痫发作警告：对极少数人而言，某些视觉刺激可能诱发癫痫，例如游戏中的闪光或特定图案。即使您从未有过癫痫发作，也没有癫痫病史，仍可能因尚未确诊的病症而在游戏过程中出现“光敏性癫痫发作”。
-- 如出现上述任何症状，请立即停止游戏并咨询医生。
-- 如果您正在直播或录制游戏，请检查游戏设置。
+",level2:32668 Canvases/OpeningCanvas/OpenParent/BeigeBG/Inside/Description,text,"- 光敏性癫痫发作警告：极少数人在看到游戏中的闪光或特定图案时，可能会出现光敏性癫痫发作。即使您过去从未发作，也没有癫痫病史，仍可能因尚未确诊的病症而在游戏时发作。
+- 如出现相关症状，请立即停止游戏并咨询医生。
+- 如需直播或录制游戏，请先检查游戏设置。
 - 请访问 lilysworldxd.com，查看可能引发不适的内容提示和直播注意事项。
 
 
@@ -197,9 +197,9 @@ do u know what the chem hmwk is? i forgot to write it down
 
 TTYL spoon buddy!!
 lily
-",level2:32758 Canvases/EmailCanvas/EmailParent/LilysEmails/ListentoSongEmail/EmailText,text,"天啊他说啥？？ :0
+",level2:32758 Canvases/EmailCanvas/EmailParent/LilysEmails/ListentoSongEmail/EmailText,text,"等等，他居然……？！:0
 
-天啊天啊天啊 他还给你推荐歌了？？接下来他就该亲手给你录一盘精选集了，到时候你俩婚礼上可一定得放啊 :) 嘿嘿 我去买三张 Modest Mouse 的票，马上回来。这样就能偷偷跟着你俩去第一次约会，顺便坐稳首席伴娘的位子……开玩笑啦
+啊啊啊，他还给你推荐歌？？接下来他就该亲手给你录一盘精选集了，到时候你俩婚礼上可一定得放啊 :) 嘿嘿 我去买三张 Modest Mouse 的票，马上回来。这样就能偷偷跟着你俩去第一次约会，顺便坐稳首席伴娘的位子……开玩笑啦
 
 化学作业是做第 36 页第 13-30 题，我还没动笔，所以这次没答案给你抄了哈哈
 
@@ -228,7 +228,7 @@ after we went home, my mom sat me down and told me about",level2:32807 Canvases/
 21,"seraphine introduced me to someone really cool! his name is <b>simon</b> and we met at a radiant path meeting. he’s in college so I was kinda surprised he wanted to talk to me :0 but he has really cool style and he’s studying aerospace engineering. he said he can help me with the retreat prep!
 
 we’re going on a hike this saturday and i can’t wait! seeing how cool he is made me excited to graduate high school. i’m so excited to study what i actually care about and not do all of these boring classes :/
-",level2:32845 Canvases/JournalRecycleBin/JournalRecycleBinparent/Text (TMP),text,"Seraphine 给我介绍了一个超酷的人！他叫 <b>simon</b>，我们是在光明之路的一次聚会上认识的。他都上大学了，居然愿意跟我聊天，我还挺意外的 :0 他穿衣服特别有范儿，学的还是航空航天工程。他说可以帮我为静修营做准备！
+",level2:32845 Canvases/JournalRecycleBin/JournalRecycleBinparent/Text (TMP),text,"Seraphine 给我介绍了一个超酷的人！他叫 <b>Simon</b>，我们是在光明之路的一次聚会上认识的。他都上大学了，居然愿意跟我聊天，我还挺意外的 :0 他穿衣服特别有范儿，学的还是航空航天工程。他说可以帮我为静修营做准备！
 
 这周六我们要一起去爬山，我都等不及啦！看他那么酷，我也好想快点高中毕业。好想早点学点自己真正感兴趣的东西，再也不用上这些无聊的课了 :/
 "
@@ -304,7 +304,7 @@ she knew i hung out w alex last weeknd when i told her i was going to the mall w
 还好你弄了这个。我知道听着有点离谱，可我总觉得只要是我的事，我妈就有第六感
 我明明跟她说上周末是和你去逛商场的，她居然知道我跟 Alex 出去玩了 
 "
-46,Invalid code. Please try again.,level2:33348 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat Variant/HomeSecretChat/Wrongpassword,text,验证码无效，请重试。
+46,Invalid code. Please try again.,level2:33348 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat Variant/HomeSecretChat/Wrongpassword,text,暗号无效，请重试。
 47,Your browser is out of date,level2:33380 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/BrowserOutdated/WhiteBG/404,text,你的浏览器版本过低
 48,"<color=""purple"">age: <color=""black"">16
 <color=#4F6A00>relationship status: <color=""black"">single :)
@@ -435,7 +435,7 @@ http://palster.com/profiles/irisw"
 69,Scarlett,level2:34139 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/SeraphineProfile/CommentsPanel/ScarlettComment/ScarlettName,keep,
 70,Web Browser,level2:34148 Canvases/BrowserCanvas/BrowserParent/TopBar/WebBrowserText,text,浏览器
 71,i love reading too!!,level2:34195 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/EmmaComment/CoreyCommentText,text,我也超爱看书！！
-72,"<color=#0025DB><u><link=""https://seclink.com"">https://seclink.com</link></u><color=""black""> i made a lil riddle for u to find the code, check the playlist in our messages ;) hint: it's the date my fav photo of you was taken",level2:34234 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/LilyPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/LilyPalster (1)/LilysProfile/CommentsPanel/IrisComment/IrisCommentText,text,"<color=#0025DB><u><link=""https://seclink.com"">https://seclink.com</link></u><color=""black""> 我给你出了道小谜题，解开就能找到验证码啦。去看看咱俩聊天记录里的歌单吧 ;) 提示：你的照片里，我最喜欢的那张是哪天拍的？"
+72,"<color=#0025DB><u><link=""https://seclink.com"">https://seclink.com</link></u><color=""black""> i made a lil riddle for u to find the code, check the playlist in our messages ;) hint: it's the date my fav photo of you was taken",level2:34234 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/LilyPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/LilyPalster (1)/LilysProfile/CommentsPanel/IrisComment/IrisCommentText,text,"<color=#0025DB><u><link=""https://seclink.com"">https://seclink.com</link></u><color=""black""> 我给你出了道小谜题，解开就能找到暗号啦。去看看咱俩聊天记录里的歌单吧 ;) 提示：你的照片里，我最喜欢的那张是哪天拍的？"
 73,Recycle Bin,level2:34239 Canvases/RecycleBin/Recyclebinparent/TopBar/WebBrowserText,text,回收站
 74,DEBUG CONSOLE,level2:34242 Canvases/DebugConsoleCanvas/DebugParent/TopBar/WebBrowserText,text,调试控制台
 75,ovfuim.txt,level2:34260 Canvases/JournalRecycleBin/JournalRecycleBinparent/TopBar/WebBrowserText,keep,
@@ -446,7 +446,7 @@ http://palster.com/profiles/irisw"
 80, lily ur moving? i saw ur email.,level2:34401 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/AlexSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessageBatch2/IrisMessage/TextContainer/Text (TMP),text,Lily 你要搬家了？我看到你的邮件了
 81,trapped,level2:34468 Canvases/SecretFileExplorer (1)/SecretFileExplorerParent1/SecretPhoto1/Text,text,被困
 82,Excellent,level2:34554 Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song2Button/TitleArtistText,keep,
-83,"Seraphine is the founder of The Radiant Path. After struggling to attract her true love, she committed to transforming herself — not only on the inside, but the outside through meditation, diet, and the cleansing ritual. With her hard work and grit, she unlocked her potential and met her soulmate. With a psychology degree at Ohio State, she has dedicated her adult life to studying what makes people happy.  Seraphine started The Radiant Path to share her process of achieving luminous beauty and pure joy. ",level2:34636 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultAbout/Scroll View/Viewport/Content/CultAboutPage/AboutSeraphina/SeraphinaBio,text,Seraphine 是光明之路的创始人。寻觅真爱屡屡受挫后，她决心通过冥想、饮食和净化仪式，让自己从内到外焕然一新。凭借不懈的努力和过人的毅力，她发掘了自身的潜能，也遇见了灵魂伴侣。她在俄亥俄州立大学获得了心理学学位，成年后便一直致力于研究幸福的源泉。  Seraphine 创立光明之路，希望与大家分享她让自己光彩照人、收获纯粹喜悦的方法。
+83,"Seraphine is the founder of The Radiant Path. After struggling to attract her true love, she committed to transforming herself — not only on the inside, but the outside through meditation, diet, and the cleansing ritual. With her hard work and grit, she unlocked her potential and met her soulmate. With a psychology degree at Ohio State, she has dedicated her adult life to studying what makes people happy.  Seraphine started The Radiant Path to share her process of achieving luminous beauty and pure joy. ",level2:34636 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultAbout/Scroll View/Viewport/Content/CultAboutPage/AboutSeraphina/SeraphinaBio,text,Seraphine 是光明之路的创始人。寻觅真爱屡屡受挫后，她决心通过冥想、调整饮食和净化仪式，让自己从内到外焕然一新。凭着不懈的努力和坚定的信念，她发掘了自己的潜能，也遇到了灵魂伴侣。Seraphine 在俄亥俄州立大学获得心理学学位，成年后一直在研究什么能让人幸福。她创立光明之路，就是想和大家分享自己如何变得光彩照人，又如何收获纯粹的喜悦。
 84,Invalid email. Please try again.,level2:34643 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/Login/ErrorMsg,text,邮箱地址无效，请重试。
 85,"Dear Alex,
 
@@ -873,17 +873,17 @@ whyyy is mrs. hansen only giving us until friday 4 our physics project! she’s 
 
 iris",level4:25007 Canvases/EmailCanvasExpose/ExposeEmailParent/LilysEmails/Hang2NiteEmail/EmailText,text,"嘿，Iris Virus！（除了“病毒”实在想不出别的押韵词了，对不起嘛啊啊）
 
-天啊我一点都不意外哈哈哈哈 我好想快点毕业啊，这样就再也不用见到她了哈哈。那个课题我连碰都还没碰，因为我还有整整五门别的课也要写作业啊！！！放我出去啊啊啊 还有还有，我好想玩《Prince of Persia》，千万别告诉我妈，不然她就不让我去你家了 
+天啊我一点都不意外哈哈哈哈 我好想快点毕业啊，这样就再也不用见到她了哈哈。那个课题我连碰都还没碰，因为我还有整整五门别的课也要写作业啊！！！放我出去啊啊啊 还有还有，我好想玩《波斯王子》，千万别告诉我妈，不然她就不让我去你家了 
 
 不知道今晚能不能去你家，我妈要带我去做心理咨询。结束以后也许可以（你爸能来接我吗？）
 
 拜拜啦勺子搭档～～～～ 
 Lily
 
-<b>2003年12月1日，Lily <<color=""blue"">irislovesdogs6@hotmail<color=""black"">> 写道：</b>
+<b>2003年12月1日，Iris <<color=""blue"">irislovesdogs6@hotmail<color=""black"">> 写道：</b>
 嗨嗨嗨，小荷叶 Lily-pad！！！
 
-为啥啊啊啊，Hansen 老师干嘛非要我们周五前就把物理课题做完！她最近真够混蛋的，不过听说她可能要离婚了？？哎哟喂哈哈 算了随便啦 我好无聊啊，晚饭后要来我家吗？我妈给我买了《Prince of Persia》，你可以看我接到电视上玩，然后咱俩再去吃冻酸奶！
+为啥啊啊啊，Hansen 老师干嘛非要我们周五前就把物理课题做完！她最近真够混蛋的，不过听说她可能要离婚了？？哎哟喂哈哈 算了随便啦 我好无聊啊，晚饭后要来我家吗？我妈给我买了《波斯王子》，你可以看我接到电视上玩，然后咱俩再去吃冻酸奶！
 
 Iris"
 116,"<b>From</b>: iriswangwork6@gmail.com

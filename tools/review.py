@@ -2,7 +2,8 @@
 from collections import Counter,defaultdict
 import base64,csv,json,hashlib,os,re
 from pathlib import Path
-from format_checks import key,BREAK,TOKEN,expected_tokens
+from format_checks import key,BREAK,TOKEN,expected_tokens,protected_source
+from review_md import export as export_markdown
 
 root=Path(__file__).resolve().parents[1]
 os.chdir(root)
@@ -13,6 +14,8 @@ def sha(s):return hashlib.sha256(s.encode('utf-8')).hexdigest()
 def clean(s):
     return re.sub(r'</?(?:b|i|s|u|align|size|color|font|link|mark|line-height|cspace|voffset|alpha|indent|nobr)(?:=[^<>]*)?>|\[/?color(?:=[^\]]*)?\]','',s,flags=re.I).replace('**','')
 edits=load('data/layout.json')
+previous_revisions=load('data/revisions.json')
+revisions=load('data/revisions-0.2.1.json')
 cat=load('out/zh-CN.json')
 i2=rows('data/i2.csv')
 source=rows('out/coverage.csv')
@@ -32,7 +35,10 @@ def place(refs):
 pairs=[]
 names={'i2':'界面词条','tmp':'场景与网页','extra':'补充界面','yarn':'剧情对话','video':'视频字幕','phone':'语音信箱','code':'录音字幕','ui':'动态界面','hints':'谜题提示','dynamic':'动态片段','display':'显示规则与内置文本'}
 projects={'SeclinkChat':'SecLink','SteamChatProject':'Steam 聊天','PhoneChatProgram':'手机聊天','AlexSeclink':'SecLink / Alex'}
-for file in ['tmp_0','tmp_450','tmp_820','extra','i2','ui','dynamic','hints','yarn','video','phone','code','display']:
+names['context']='分场景用语'
+context_rows=rows('data/context.csv')
+assert len(context_rows)==len(cat['contexts'])
+for file in ['tmp_0','tmp_450','tmp_820','extra','i2','ui','dynamic','hints','yarn','video','phone','code','display','context']:
     name='tmp' if file.startswith('tmp_') else file
     for r in rows('data/'+file+'.csv'):
         if name=='i2' and r['term_type']!='0':continue
@@ -47,7 +53,7 @@ for file in ['tmp_0','tmp_450','tmp_820','extra','i2','ui','dynamic','hints','ya
                 mode='英文栏为空'
                 notes.append('原版英文栏为空，左列列出词条键。实际显示可能使用场景原文。')
         elif name in ('tmp','extra'):
-            refs=paths[e]
+            refs=[x for x in paths[e] if x['decision']!='context']
             assert refs,(k,e[:44])
             location=place(refs)
             if r['kind']=='i2':
@@ -57,6 +63,16 @@ for file in ['tmp_0','tmp_450','tmp_820','extra','i2','ui','dynamic','hints','ya
                 mode='动态占位';notes.append('运行时赋值，右列仅展示原始占位。')
             if r['kind'] in ('keep','dynamic'):z=e
             if z!=e:assert cat['texts'][sha(e)]['zh']==z,(k,z[:24])
+        elif name=='context':
+            location=r['scope']
+            if k in ('context:restart_title','context:restart_button'):
+                notes.append('电脑设置仍用“重启”，与测验结局的“重新开始”分开处理。')
+            refs=[x for x in source if x['path'].endswith(r['suffix'])]
+            if r['ref']:
+                z=i2[int(r['ref'].split(':')[1])]['zh']
+                notes.append('与 '+r['ref']+' 共用同一条译文。')
+            assert dict(suffix=r['suffix'],en=e,zh=z) in cat['contexts'],k
+            if not refs:notes.append('运行时写入的标题，控件初始为空。')
         elif name=='yarn':
             location=projects[r['project']]
             assert cat['yarn'][r['project']][r['line_id']]==z
@@ -79,36 +95,44 @@ for file in ['tmp_0','tmp_450','tmp_820','extra','i2','ui','dynamic','hints','ya
         if k=='tmp:82':notes.append('原版为故意重复的视觉效果。')
         if k in ('i2:75','extra:65','i2:208','extra:52'):notes.append('保留可能与解谜有关的英文错拼。')
         change=edits.get(k,{})
-        if change:notes.append(change['note']+'。')
+        revision=revisions.get(k,{})
+        if revision:notes.append(revision['note']+'。')
+        elif k in previous_revisions:notes.append('内测版 1.2.1 调整，'+previous_revisions[k]['note']+'。')
+        elif change:notes.append('0.2.0 排版调整，'+change['note']+'。')
         if name!='display':
-            assert expected_tokens(e,change.get('remove',[]))==TOKEN.findall(z),k
+            checked=protected_source(k,e)
+            assert expected_tokens(checked,change.get('remove',[]))==TOKEN.findall(z),k
             assert all(z.count(a)==z.count(b) for a,b in ['“”','《》','（）','「」','【】']),k
             for pattern in (r'</?[A-Za-z][^<>\r\n]*>|<#[a-fA-F0-9]+>',r'[A-Za-z0-9_.+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}',r'\\n|\\t|\\r|%[ds]|\{[^{}\r\n]*\}|\[[^\[\]\n]*\]'):
-                assert re.findall(pattern,e)==re.findall(pattern,z),(k,pattern)
+                assert re.findall(pattern,checked)==re.findall(pattern,z),(k,pattern)
         assert not re.search(r'[\x00-\x08\x0b\x0c\x0e-\x1f\uFFFD]',z),k
         where=[x['key']+' '+x['path'] for x in refs]
         entry=dict(id=k,group='桌面图标' if location=='桌面图标' else names[name],location=location,mode=mode,
-            en=e,zh=z,file=file+'.csv',note=' '.join(notes),refs=where,old=change.get('previous',''),
+            en=e,zh=z,file=file+'.csv',note=' '.join(notes),refs=where,old=revision.get('previous',''),
+            added=k in ('context:restart_title','context:restart_button'),
             removed=len(change.get('remove',[])),term=r.get('term',''))
         pairs.append(entry)
-assert len(pairs)==len({v['id'] for v in pairs})==3027
-assert set(edits)=={v['id'] for v in pairs if v['old']}
+assert len(pairs)==len({v['id'] for v in pairs})==3027+len(context_rows)
+assert set(revisions)=={v['id'] for v in pairs if v['old'] and v['old']!=v['zh']}
 assert sum(v['removed'] for v in pairs)==load('out/coverage.json')['checks']['reviewed_breaks_removed']
 first=['tmp:72','tmp:66','tmp:1018']
 pairs.sort(key=lambda x:first.index(x['id']) if x['id'] in first else 3 if x['group']=='桌面图标' else 4)
 print(len(pairs),Counter(v['group'] for v in pairs),Counter(v['mode'] for v in pairs))
-print('edits',len(edits),'breaks',sum(v['removed'] for v in pairs),'retained multiline',sum(bool(BREAK.search(v['zh'])) for v in pairs))
+print('edits',len(revisions),'breaks',sum(v['removed'] for v in pairs),'retained multiline',sum(bool(BREAK.search(v['zh'])) for v in pairs))
 data=json.dumps(pairs,ensure_ascii=False,separators=(',',':'))
 Path('out/review.json').write_text(data,encoding='utf-8')
+export_markdown(pairs)
 template=Path('tools/review.html')
 if template.exists():
-    target=Path('release/LilyCN-1.2.0-英中对照.html')
+    target=Path('release/LilyCN-0.2.1-英中对照.html')
     target.parent.mkdir(exist_ok=True)
     html=template.read_text(encoding='utf-8')
     assert html.count('__LILY_ROWS__')==1
     pictures={}
+    shots=Path('release/LilyCN-0.2.1-实机截图')
+    if not (shots/'layoutpagesShip4-english.png').exists():shots=Path('evidence')
     for scene in ('2','4'):
-        pictures[scene]=[base64.b64encode((Path('evidence')/(p+scene+'-'+k+'.png')).read_bytes()).decode('ascii')
+        pictures[scene]=[base64.b64encode((shots/(p+scene+'-'+k+'.png')).read_bytes()).decode('ascii')
                          for p,k in [('layoutpagesShip','desktop'),('layoutBefore','desktop'),('layoutpagesShip','english')]]
     html=html.replace('__LILY_PICS__',json.dumps(pictures))
     target.write_text(html.replace('__LILY_ROWS__',data.replace('<',r'\u003c').replace('>',r'\u003e').replace('&',r'\u0026')),encoding='utf-8')

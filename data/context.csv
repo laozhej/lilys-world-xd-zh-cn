@@ -1,0 +1,11 @@
+id,scope,suffix,en,zh,ref
+member_email,光明之路 · 会员登录与找回密码,/CultMembersPage/Login/Username,Email,邮箱,
+signup_email,Life After Cults · 注册,/LilySignUp/White/pink/emailtext,Email,邮箱,
+voice_iris,音频播放器 · 正在播放,/VoicePlayerParent/Content/SelectedSongText,IRIS I'M DELETING THIS,,i2:275
+voice_newyear,音频播放器 · 正在播放,/VoicePlayerParent/Content/SelectedSongText,new year's resolutions!!,,i2:273
+diary_one,秘密日记 · 正在播放,/ActualSecretDiaryParent/Content/SelectedSongText,recording 1,,i2:247
+diary_two,秘密日记 · 正在播放,/ActualSecretDiaryParent/Content/SelectedSongText,recording 2,,i2:248
+music_secret,音乐播放器 · 第七首歌名,/MusicPlayerParent/Content/SongsList/Song7Button/TitleArtistText,Secret,Secret,
+music_selected,音乐播放器 · 正在播放,/MusicPlayerParent/Content/SelectedSongText,Secret,Secret,
+restart_title,电脑设置 · 重启标题,/FakeSettingsParent/White/Restart/Restarttitle,Restart,重启,
+restart_button,电脑设置 · 重启按钮,/FakeSettingsParent/White/Restart/restartbutton/Text (TMP),Restart,重启,

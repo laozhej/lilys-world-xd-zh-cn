@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>lily's world XD · 0.2.1 实机对照</title>
+<style>
+*{box-sizing:border-box}
+:root{font:15px/1.55 "Microsoft YaHei UI","PingFang SC",sans-serif;color:#332e4b;--edge:#51496c;--paper:#fffafd;--active:#ffdfee}
+body{margin:0;background-color:#f0eaff;background-image:radial-gradient(#9983cd4a .85px,transparent .85px),linear-gradient(130deg,#dceaff,#f3e6ff 52%,#ffe3f1);background-size:8px 8px,100% 100%;min-height:100vh;display:grid;place-items:center;padding:20px}
+main{width:min(100%,1460px,max(850px,calc((100vh - 232px)*1.77778 + 220px)));min-width:0;background:#fff4fa;border:2px solid var(--edge);padding:4px;box-shadow:inset 2px 2px #fff,inset -2px -2px #d7c5db,5px 5px #75699850}
+header,.bar,.controls,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{background:linear-gradient(90deg,#544987,#99487f 70%,#c5749e);color:#fff;padding:6px 11px;font:600 15px Consolas,monospace}
+header span{color:#ffe0f0}header small{margin-left:auto;font:13px Consolas,monospace}
+.layout{display:grid;grid-template-columns:164px minmax(0,1fr);gap:16px;padding:15px}
+h1{font-size:21px;line-height:1.4;margin:0 0 10px}h2{font-size:18px;margin:0}
+nav{display:grid;gap:3px}button,select{font:inherit;color:inherit;cursor:pointer;background:#f3eefb;border:1px solid var(--edge);box-shadow:inset 1px 1px white,inset -2px -2px #bdb1ce;padding:6px 11px;touch-action:manipulation}
+button:hover{background:#e0eeff}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #645cb7;outline-offset:2px}
+button[aria-pressed=true]{font-weight:bold;color:#70284c;background:var(--active);box-shadow:inset 2px 2px #c19bb0,inset -1px -1px white}
+nav button{text-align:left;background:var(--paper);border-color:#beb1d2;box-shadow:none}
+nav button[aria-pressed=true]{border-color:var(--edge)}
+nav span{font:14px Consolas,monospace;color:#77638c;margin-right:9px;display:inline-block;width:18px}
+.bar{justify-content:space-between;min-height:35px;margin:0 0 8px}
+.controls{gap:4px;font-size:14px}
+.hint{margin:0;padding:10px 12px;background:var(--paper);border:1px solid var(--edge);border-bottom:none;font-size:14px}
+figure{margin:0;line-height:0;border:1px solid var(--edge);background:#ede7f5}
+img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+footer{justify-content:space-between;font-size:13px;padding:9px 0 0;color:#696081}
+a{color:#594185;text-underline-offset:3px}select{display:none}
+@media(min-width:851px) and (max-height:810px){body{padding:9px 14px}main{width:min(100%,max(850px,calc((100vh - 184px)*1.77778 + 212px)))}.layout{padding:10px;gap:13px}nav button{padding:5px 9px}.hint{padding:7px 10px}.bar{margin-bottom:6px}}
+@media(max-width:850px){body{padding:7px;align-items:start}.layout{display:block;padding:10px}aside{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}nav,h2,header small,.desktop{display:none}h1{font-size:18px;margin:0}select{display:block;max-width:63%;font-size:14px}.controls{font-size:13px}button{padding:7px 10px}.hint{min-height:61px;font-size:13px}.bar{margin-bottom:5px}footer{font-size:12px}}
+</style></head>
+<body>
+<main>
+<header><span aria-hidden="true">♥</span> lily's world XD　/　Lily CN <small>Windows　·　v0.2.1</small></header>
+<div class="layout">
+<aside><h1>实机截图对照</h1><nav aria-label="选择界面"></nav><select aria-label="选择界面"></select></aside>
+<section>
+<div class="bar"><h2></h2><div class="controls" role="group" aria-label="选择版本">
+<button type="button" aria-pressed="true">0.2.1 中文</button><button type="button" aria-pressed="false">0.2.0 中文</button>
+<button type="button" aria-pressed="false">普通字体</button><button type="button" aria-pressed="false" hidden>英文</button>
+</div></div>
+<p class="hint" aria-live="polite"></p>
+<figure><a id="zoom" target="_blank" rel="noopener"><img width="2560" height="1440" alt="游戏界面截图"></a></figure>
+<footer><span class="desktop">↑ ↓ 切换界面　·　← → 切换版本　·　含剧情剧透</span><span>2560 × 1440　·　<a id="full" target="_blank" rel="noopener">查看原图 ↗</a></span></footer>
+<details><summary>0.2.1 校对截图（1280 × 720，含剧透）</summary>
+<footer>
+<a href="layoutpagesShip4-evelyn.png">Evelyn 的资料</a>
+<a href="layoutpagesShip4-eric.png">Eric 的资料</a>
+<a href="layoutpagesShip4-business.png">企业查询</a>
+<a href="layoutpagesShip4-lookup.png">执业编号</a>
+<a href="layoutpagesShip4-article.png">纪事报</a>
+<a href="layoutpagesShip4-shadow.png">阴影练习</a>
+<a href="layoutpagesShip4-therapyabout.png">心理咨询中心</a>
+</footer></details>
+<noscript>请在同目录查看 PNG 原图。文件名前缀 proofShip2 对应本版，proofPrevious2 对应 0.2.0（原标 1.2.0）。</noscript>
+</section></div></main>
+<script>
+const pages=__LILY_PAGES__;
+const $=s=>document.querySelector(s),tabs=[...document.querySelectorAll('.controls button')];
+const pane=$('nav'),pick=$('select'),photo=$('img'),buttons=[];
+let current=0,side=0;
+function draw(){
+ const [key,no,title,desc]=pages[current],english=key==='inbox'||key==='contacts';
+ if(!english&&side===3)side=0;
+ tabs[3].hidden=!english;
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===current)));
+ tabs.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===side)));
+ pick.selectedIndex=current;
+ const src=['proofShip2','proofPrevious2','proofplain2','proofShip2'][side]+'-'+key+(side===3?'-en':'')+'.png';
+ $('#full').href=$('#zoom').href=photo.src=src;
+ $('h2').textContent=no+'　'+title;
+ photo.alt=title+' · '+tabs[side].textContent+'实机截图';
+ $('.hint').textContent=(side===1?'对照要点　':side===3?'中文界面调整　':'')+desc;
+}
+pages.forEach(([key,no,title],i)=>{
+ const b=document.createElement('button'),n=document.createElement('span');
+ n.textContent=no;b.type='button';b.append(n,title);b.onclick=()=>{current=i;draw()};
+ pane.append(b);buttons.push(b);pick.add(new Option(no+'　'+title,key));
+});
+tabs.forEach((b,i)=>b.onclick=()=>{side=i;draw()});
+pick.onchange=()=>{current=pick.selectedIndex;draw()};
+document.addEventListener('keydown',e=>{
+ if(e.target===pick||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+ const limit=tabs[3].hidden?3:4;
+ if(e.key==='ArrowUp')current=(current+pages.length-1)%pages.length;
+ else if(e.key==='ArrowDown')current=(current+1)%pages.length;
+ else if(e.key==='ArrowLeft')side=(side+limit-1)%limit;
+ else if(e.key==='ArrowRight')side=(side+1)%limit;
+ else return;
+ e.preventDefault();draw();
+});
+draw();
+</script>
+</body></html>

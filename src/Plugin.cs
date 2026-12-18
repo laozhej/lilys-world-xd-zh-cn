@@ -7,6 +7,9 @@ using System.Security.Cryptography;
 using System.Reflection.Emit;
 using System.Runtime.CompilerServices;
 using BepInEx;
+#if LILY_MAC
+using BepInEx.Unity.Mono;
+#endif
 using BepInEx.Logging;
 using HarmonyLib;
 using I2.Loc;
@@ -19,6 +22,10 @@ namespace LilyCN
 {
     internal sealed class Catalog
     {
+#if LILY_MAC
+        public string macBuild {get;set;}
+        public Dictionary<string,string> macNotepad {get;set;}
+#endif
         public bool repairMissingBindings {get;set;}
         public int schema {get;set;}
         public string glyphs {get;set;}
@@ -28,17 +35,26 @@ namespace LilyCN
         public Dictionary<string,TextRow> texts {get;set;}
         public Dictionary<string,string> keys {get;set;}
         public Dictionary<string,UiRow> ui {get;set;}
+        public ContextRow[] contexts {get;set;}
     }
 
-    [BepInPlugin(Id, "Lily CN", "1.2.0")]
+    [BepInPlugin(Id, "Lily CN", "0.2.1")]
+#if !LILY_MAC
     [BepInProcess("lily's world XD.exe")]
+#endif
     public sealed class Plugin : BaseUnityPlugin
     {
         public const string Id = "local.lilysworld.cn";
         public const string Chinese = "Chinese (Simplified)", English = "English (United States)";
         private void Awake()
         {
-            try { Runtime.Load(Logger,Path.Combine(Path.GetDirectoryName(Info.Location),"zh-CN.json")); }
+            try
+            {
+#if LILY_MAC
+                if(!Mac.Verify(Logger))return;
+#endif
+                Runtime.Load(Logger,Path.Combine(Path.GetDirectoryName(Info.Location),"zh-CN.json"));
+            }
             catch(Exception e) { Logger.LogError("Lily CN failed to load: "+e); }
         }
     }
@@ -79,6 +95,9 @@ namespace LilyCN
             }
             try
             {
+#if LILY_MAC
+                Mac.Hook();
+#endif
                 Hooks.Patch(AccessTools.Method(typeof(SetLanguage), "ApplyLanguage"),
                     postfix:Method(nameof(AfterButton)));
                 Hooks.Patch(AccessTools.Method(typeof(Localize),"OnLocalize"),prefix:Method(nameof(AllowLocalize)));
@@ -111,7 +130,14 @@ namespace LilyCN
         {
             foreach(var ins in instructions)
             {
-                if(ins.opcode==OpCodes.Ldstr && (ins.operand as string)=="Chinese") ins.operand=Plugin.Chinese;
+                if(ins.opcode==OpCodes.Ldstr && ins.operand is string text)
+                {
+                    if(text=="Chinese") ins.operand=Plugin.Chinese;
+                    // Fix the shared host before the connect and upload commands are typed.
+                    else if(text=="radiantpath-server.cn") ins.operand="radiantpath-server.net";
+                    else if(text.StartsWith(@"C:\用户\Lily>initiate_transfer.exe --target=mainframe.cn ",StringComparison.Ordinal))
+                        ins.operand=text.Replace("--target=mainframe.cn ","--target=mainframe.net ");
+                }
                 yield return ins;
             }
         }
@@ -125,17 +151,28 @@ namespace LilyCN
         {
             if(!Ready || !cmp)return;
             string k=cmp.mTerm??"";
-            if(emptyEnglish.Contains(k) ||
+            // These labels are owned by the music player. With no explicit
+            // term I2 infers the first selection as a permanent translation key.
+            if((string.IsNullOrEmpty(k) && (cmp.name=="SelectedSongText" || cmp.name=="SelectedSongTitle")) ||
+                emptyEnglish.Contains(k) ||
                 (cmp.name=="Wrongpassword" && k.StartsWith("Start your own room",StringComparison.Ordinal)) ||
                 (cmp.name=="PageNotFound (1)" && k.StartsWith("The page you are looking for",StringComparison.Ordinal)) ||
                 (cmp.name=="WebBrowserText" && k=="4-1.txt" && cmp.transform.parent && cmp.transform.parent.parent &&
                  cmp.transform.parent.parent.name=="Webwatchjournal"))
                 mainTranslation=null;
-            if(LocalizationManager.CurrentLanguage==Plugin.Chinese && PeriodFonts.KeepPrimary(cmp))
-                secondaryTranslation=null;
             // I2 can infer a secondary key from the TMP label even when
             // mTermSecondary is empty (e.g. the About Me link on Lily's blog).
             string originalFont=string.IsNullOrEmpty(cmp.mTermSecondary)?cmp.FinalSecondaryTerm:cmp.mTermSecondary;
+            if(LocalizationManager.CurrentLanguage==Plugin.Chinese)
+            {
+                var label=cmp.GetComponent<TextMeshProUGUI>();
+                // Some serialized objects already use Noto. Merely skipping the
+                // secondary translation on those would keep the wrong font.
+                if(label && !string.IsNullOrEmpty(originalFont) && originalFont!="-" &&
+                    (!Display.HasChinese(mainTranslation??label.text) || Display.MailRow(Display.Hierarchy(label.transform))))
+                    secondaryTranslation=originalFont;
+                else if(PeriodFonts.KeepPrimary(cmp))secondaryTranslation=null;
+            }
             if(LocalizationManager.CurrentLanguage==Plugin.English &&
                (emptyEnglishFont.Contains(originalFont) || (Font && secondaryTranslation==Font.name)))
                 secondaryTranslation=originalFont;

@@ -1,0 +1,218 @@
+{
+ "code:100": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Lily] 今年不是说好了要许点现实的愿望吗？"
+ },
+ "code:102": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Lily] 抱歉啦，可就凭你上次那张成绩单，"
+ },
+ "code:104": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Lily] 争取门门拿 B……B- 吧。"
+ },
+ "code:107": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Lily] 我的新年愿望，第一，瘦 15 磅。"
+ },
+ "code:109": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Lily] 该我说了吧？"
+ },
+ "code:73": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Iris] 最近有啥新鲜的？"
+ },
+ "code:74": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Lily] 空气啊。"
+ },
+ "code:75": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Iris] 噫——就冲你这破笑话，"
+ },
+ "code:76": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Iris] 我偏要说咱俩为啥录音。"
+ },
+ "code:77": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Lily] Iris，求你了求你了，别说，太傻了！"
+ },
+ "code:80": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Iris] 超级超级喜欢一个人——"
+ },
+ "code:83": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Lily] 天哪，我才没有！我真要走了！我发誓，我——"
+ },
+ "code:84": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Iris] 她对着他的消息傻笑，我看见了！"
+ },
+ "code:85": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Lily] 朋友发的消息就不能笑啦？"
+ },
+ "code:91": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Iris] 破案了，Lily 有喜欢的人啦！"
+ },
+ "code:93": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Iris] 想想看，你俩婚礼上还能放这段。"
+ },
+ "code:95": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Lily] Iris，我们又不会结婚。"
+ },
+ "code:96": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Iris] 暂时不会。哇哈哈哈哈！"
+ },
+ "code:98": {
+  "note": "按录音节奏调整好友间的对话，保留说话人和时间轴",
+  "previous": "[Iris] 你好，2004！这里是 Iris 和 Lily，来听听我俩的新年愿望吧！"
+ },
+ "extra:0": {
+  "note": "压缩直播模式说明，收起面板时不露字",
+  "previous": "勾选后，lily's world XD 将读取来自你电脑、Steam 和摄像头的输入及相关信息。\n取消勾选后，你的电脑和 Steam 信息以及摄像头画面将被隐藏，并用匿名信息替代。"
+ },
+ "extra:16": {
+  "note": "与邮件预览一致",
+  "previous": "天啊他说啥？？ :0\n\r\n天啊天啊天啊 他还给你推荐歌了？？接下来他就该亲手给你录一盘精选集了，到时候你俩婚礼上可一定得放啊 :) 嘿嘿 我去买三张 Modest Mouse 的票，马上回来。这样就能偷偷跟着你俩去第一次约会，顺便坐稳首席伴娘的位子……开玩笑啦\r\n\r\n化学作业是做第 36 页第 13-30 题，我还没动笔，所以这次没答案给你抄了哈哈\n\r\n正耐心等着你去约会呢 ;)\r\nIris\r\n\n<b>2004年4月27日，Lily <<color=\"blue\">lilypad088@hotmail.com<color=\"black\">> 写道：</b>\n\n嗨嗨嗨嗨\r\n\r\n你听过 Modest Mouse 的《Float On》吗？Alex 推荐给我的，我一直在单曲循环！昨天我俩打电话还在商量要不要去看他们的演唱会，可最近的那一场居然也得开两个小时的车。你都能猜到我妈会说什么了吧哈哈。总有一天能去的吧。 \r\n\r\n你知道化学作业是什么吗？我忘了记下来\n\r\n回头聊，勺子搭档！！\r\nLily\r\n"
+ },
+ "extra:3": {
+  "note": "删去账号后的重复空格，缩短 Iris 与 Lily 的几条消息，保留歌单链接",
+  "previous": "<align=\"center\"><size=75%><color=\"grey\">2003年12月15日</color></size></align>\r\n<color=blue><b>irislovesdogs</b></color>: 嘿，干嘛呢？\r\n<color=red><b>lilypad89</b></color>: 在看《追风筝的人》（the kite runner）:) 好好好好看\r\n<color=blue><b>irislovesdogs</b></color>: 我有个大消息……\r\n<color=red><b>lilypad89</b></color>:  ？？？？\r\n<color=blue><b>irislovesdogs</b></color>: Cam 约我出去了\r\n<color=red><b>lilypad89</b></color>:  我靠！！！你答应了吗 \r\n<color=blue><b>irislovesdogs</b></color>: ……也许吧 XD\r\n<color=blue><b>irislovesdogs</b></color>: 好啦我答应了哈哈\r\n<color=red><b>lilypad89</b></color>:  啊啊啊太好啦真替你开心！！Cam 最好对你好点，不然看我怎么收拾他\r\n<color=blue><b>irislovesdogs</b></color>: 哇哈哈 谢谢女侠保护我 ;) 好期待！！！！下周末可能去看《贱女孩》\r\n<color=red><b>lilypad89</b></color>:  真羡慕，我妈肯定不让我去。回来一定要跟我说怎么样啊！！ \r\n<color=blue><b>irislovesdogs</b></color>: 那当然啦！！先去写作业了\r\n<align=\"center\"><size=75%><color=\"grey\">2004年1月5日</color></size></align>\r\n<color=blue><b>irislovesdogs</b></color>: 我有个天大的消息……Cam 问我愿不愿意当他女朋友\r\n<color=red><b>lilypad89</b></color>:  耶耶耶耶！！！你俩也太甜了吧啊啊啊啊\r\n<color=red><b>lilypad89</b></color>:  什么时候才能轮到我啊 :(\r\n<color=red><b>lilypad89</b></color>:  长得丑，只能孤独终老了 *叹气*\r\n<color=blue><b>irislovesdogs</b></color>: 那 Alex 呢？？他都爱死你了哈哈 他不娶你我娶你 ;)\r\n<color=blue><b>irislovesdogs</b></color>: 还有你瞎说什么呢，你哪儿丑了。不许这么说我最好的朋友 </3\r\n<color=red><b>lilypad89</b></color>:  信我，他真没那个意思。还记得 Laurence 叫我大饼脸吗？\r\n<color=blue><b>irislovesdogs</b></color>: Lily 快闭嘴吧，Alex 就是喜欢你，而且你美死了。Laurence 就是个混蛋，谁在乎他怎么想\r\n<color=red><b>lilypad89</b></color>: 可他要不是真的这么想，干嘛要这么说？他那么叫我的时候，我一点都没生气，反倒松了口气。总算有人肯对我的长相说句实话了。\r\n<color=blue><b>irislovesdogs</b></color>: Laurence 就是闲得发慌才会那么说。千万别听他的。对了，你今晚有空吗？  我想跟你讲讲我和 Cam 的事，还想给你看我刚画完的画！\r\n<color=red><b>lilypad89</b></color>:  不行啊啊啊 我妈要带我去参加什么光明之路的聚会。\r\n<color=red><b>lilypad89</b></color>: 咱们明天一起玩吧！我得去参加聚会了\r\n<color=blue><b>irislovesdogs</b></color>: 先别走，给你的歌单我终于做好啦。千万别打乱歌曲顺序！按顺序看，你就能想起我最喜欢你哪张照片了 ;)\r                                       <link=\"imusic.com/playlist/38duwi4\"><color=#0000FF><u>imusic.com/playlist/38duwi4</u></color></link>\n<align=\"center\"><size=75%><color=\"grey\">2004年4月25日</color></size></align>\r\n<color=blue><b>irislovesdogs</b></color>: 我好饿啊啊啊，待会儿一起去吃汉堡吗？\r\n<color=red><b>lilypad89</b></color>:  对不起，去静修营之前我不能吃快餐\r\n<color=blue><b>irislovesdogs</b></color>: ……好吧\r\n<color=red><b>lilypad89</b></color>:  怎么了？\r\n<color=blue><b>irislovesdogs</b></color>: 说不上来，咱俩最近都没怎么一起玩了，现在一提到静修营你又怪怪的\r\n<color=red><b>lilypad89</b></color>:  我吃得健康点就算怪了？\r\n<color=blue><b>irislovesdogs</b></color>: 问题是你这样根本就不健康\r\n<color=blue><b>irislovesdogs</b></color>: 你上学都不带午饭了\r\n<color=blue><b>irislovesdogs</b></color>: Seraphine 说什么你都当圣旨\r\n<color=blue><b>irislovesdogs</b></color>: 而且你看看你现在都瘦成什么样了。这也叫“健康”？\r\n<color=red><b>lilypad89</b></color>:  我没事。准备工作就是得这么辛苦，才能证明我真的下了决心要变好\r\n<color=red><b>lilypad89</b></color>:  再说瘦点怎么了？我难得好看一回，Seraphine 是在帮我。\r\n<color=blue><b>irislovesdogs</b></color>: Lily，你以前就漂亮，现在也漂亮。跟这个一点关系都没有。\r\n<color=blue><b>irislovesdogs</b></color>: 你为什么一直不理我？\r\n<color=red><b>lilypad89</b></color>:  不想给你添麻烦。你现在还得操心 Cam 的事。 \r\n<color=red><b>lilypad89</b></color>:  真希望你能给 Seraphine 一个机会。周末来跟我们见一面吧！\r\n<color=blue><b>irislovesdogs</b></color>: 姐妹，我去不了。我跟我妈说了，她说 Seraphine 不是什么好人。她不让我去\r\n<color=red><b>lilypad89</b></color>:  搞什么啊？你不是最讨厌你妈了吗 干嘛跟她说？\r\n<color=blue><b>irislovesdogs</b></color>: 可能是我想多了吧，可我就是不喜欢 Seraphine\r\n<color=red><b>lilypad89</b></color>:  你才见过她一次啊！搞什么鬼\r\n<color=red><b>lilypad89</b></color>:  她是在帮我，你怎么就不明白呢？？？\r\n<color=blue><b>irislovesdogs</b></color>: 你能不能也试着站在我的角度想一想？\r\n<color=red><b>lilypad89</b></color>:  哦\r"
+ },
+ "extra:8": {
+  "note": "清除行首和段内空格，先列症状再说明如何处理，家长须知另起一段",
+  "previous": "对极少数人而言，某些视觉刺激可能诱发癫痫，例如游戏中的闪光或特定图案。即使您从未有过癫痫发作，也没有癫痫病史，仍可能因尚未确诊的病症而在游戏过程中出现“光敏性癫痫发作”。\r\n 如出现上述任何症状，请立即停止游戏并咨询医生。\r\n发作时可能出现多种症状，包括头晕、视觉异常、眼部或面部抽动、四肢抽动或颤抖、辨不清方向、思维混乱或短暂失神。发作还可能导致意识丧失或抽搐，患者可能因此跌倒或撞上附近的物体而受伤。  家长应留意孩子是否出现上述症状，或主动询问孩子。与成年人相比，儿童和青少年更容易出现这类发作。\r\n 为降低光敏性癫痫发作的风险，请在光线充足的房间内游玩，困倦或疲劳时请勿游玩。\r\n如果您或您的亲属曾出现癫痫发作或有癫痫病史，请在游玩本游戏前咨询医生。\r\n"
+ },
+ "extra:83": {
+  "note": "清除段内多余空格，理顺人物介绍",
+  "previous": "Seraphine 是光明之路的创始人。寻觅真爱屡屡受挫后，她决心通过冥想、饮食和净化仪式，让自己从内到外焕然一新。凭借不懈的努力和过人的毅力，她发掘了自身的潜能，也遇见了灵魂伴侣。她在俄亥俄州立大学获得了心理学学位，成年后便一直致力于研究幸福的源泉。  Seraphine 创立光明之路，希望与大家分享她让自己光彩照人、收获纯粹喜悦的方法。"
+ },
+ "extra:9": {
+  "note": "与完整警告统一，保留原版提示和网址",
+  "previous": "- 光敏性癫痫发作警告：对极少数人而言，某些视觉刺激可能诱发癫痫，例如游戏中的闪光或特定图案。即使您从未有过癫痫发作，也没有癫痫病史，仍可能因尚未确诊的病症而在游戏过程中出现“光敏性癫痫发作”。\r\n- 如出现上述任何症状，请立即停止游戏并咨询医生。\r\n- 如果您正在直播或录制游戏，请检查游戏设置。\r\n- 请访问 lilysworldxd.com，查看可能引发不适的内容提示和直播注意事项。\r\n\r\n\r\n"
+ },
+ "i2:121": {
+  "note": "与桌面和任务栏统一，保留文件扩展名",
+  "previous": "笔记.txt"
+ },
+ "i2:123": {
+  "note": "与 Iris 的邮件摘要保持一致",
+  "previous": "天啊他干嘛了？？:0 *倒吸一口气* 天哪天哪天哪，他还给你推荐歌？？下一步他就该给你录混音带了，到时候你们婚礼上一定要放。　　原信里写道：嗨嗨嗨 你听过 Modest Mouse 的《Float On》吗？Alex 推荐给我的，我就一直在单曲循环！昨天打电话，我俩还在说要不要去听他们的演唱会，可最近的一场居然也要坐 2 个小时的车才能到。我妈会怎么说，你懂的哈哈。也许以后有机会吧。 *祈祷好运* 你知道今天的化学作业是什么吗？我忘了记下来 -_- 回头聊，勺子搭档（spoon buddy）！！ Lily"
+ },
+ "i2:13": {
+  "note": "让邮件预览读起来更完整",
+  "previous": "<b>Alex\n<size=80%><color=#D96CD8>去博物馆那天的照片！\t\t \t03/03/2004</b>\n<color=#676767>亲爱的 Alex，我也玩得很开心！谢谢你给我发这张…"
+ },
+ "i2:157": {
+  "note": "与桌面图标和密码提示统一",
+  "previous": "学习指南"
+ },
+ "i2:24": {
+  "note": "统一省略号",
+  "previous": "<b>Charlotte\n<size=80%><color=#D96CD8>想活命就看完这封信\t \t04/19/2004</b>\n<color=#676767>你好，我叫 Laura Smith。我才 9 岁。等你读到…"
+ },
+ "i2:273": {
+  "note": "与录音中两人的说法统一",
+  "previous": "新年计划！！"
+ },
+ "i2:275": {
+  "note": "点明正在录音，保留大写标题的语气",
+  "previous": "Iris，我要把这个删了"
+ },
+ "i2:281": {
+  "note": "与 Iris 的邮件摘要保持一致",
+  "previous": "天啊他干嘛了？？:0 *倒吸一口气* 天哪天哪天哪，他还给你推荐歌？？下一步他就该给你录混音带了，到时候你们婚礼上一定要放。　　原信里写道：嗨嗨嗨 你听过 Modest Mouse 的《Float On》吗？Alex 推荐给我的，我就一直在单曲循环！昨天打电话，我俩还在说要不要去听他们的演唱会，可最近的一场居然也要坐 2 个小时的车才能到。我妈会怎么说，你懂的哈哈。也许以后有机会吧。 *祈祷好运* 你知道今天的化学作业是什么吗？我忘了记下来 回头聊，勺子搭档（spoon buddy）！！ Lily"
+ },
+ "i2:282": {
+  "note": "与 Iris 的邮件摘要保持一致",
+  "previous": "天啊他干嘛了？？:0 天哪天哪天哪，他还给你推荐歌？？下一步他就该给你录混音带了，到时候你们婚礼上一定要放。　　原信里写道：嗨嗨嗨 你听过 Modest Mouse 的《Float On》吗？Alex 推荐给我的，我就一直在单曲循环！昨天打电话，我俩还在说要不要去听他们的演唱会，可最近的一场居然也要坐 2 个小时的车才能到。我妈会怎么说，你懂的哈哈。也许以后有机会吧。 *祈祷好运* 你知道今天的化学作业是什么吗？我忘了记下来 回头聊，勺子搭档（spoon buddy）！！ Lily"
+ },
+ "i2:283": {
+  "note": "与 Iris 的邮件摘要保持一致",
+  "previous": "天啊他干嘛了？？:0 天哪天哪天哪，他还给你推荐歌？？下一步他就该给你录混音带了，到时候你们婚礼上一定要放。　　原信里写道：嗨嗨嗨 你听过 Modest Mouse 的《Float On》吗？Alex 推荐给我的，我就一直在单曲循环！昨天打电话，我俩还在说要不要去听他们的演唱会，可最近的一场居然也要坐 2 个小时的车才能到。我妈会怎么说，你懂的哈哈。也许以后有机会吧。 你知道今天的化学作业是什么吗？我忘了记下来 回头聊，勺子搭档（spoon buddy）！！ Lily"
+ },
+ "i2:284": {
+  "note": "与 Iris 的邮件摘要保持一致",
+  "previous": "天啊他干嘛了？？:0\n\r\n天哪天哪天哪，他还给你推荐歌？？下一步他就该给你录混音带了，到时候你们婚礼上一定要放 :) 嘿嘿，等我一下，我这就去买 3 张 Modest Mouse 的票，偷偷跟去看你俩第一次约会，先把首席伴娘的位子坐稳了……开玩笑的啦\r\n\r\n化学作业是做第 36 页的第 13-30 题，我还没动笔，这次没答案给你抄啦哈哈\n\r\n耐心等着你俩约会 ;)\r\nIris\r\n\n<b>2004年4月27日，Lily <<color=\"blue\">lilypad088@hotmail.com<color=\"black\">> 写道：</b>\n\n嗨嗨嗨\r\n\r\n你听过 Modest Mouse 的《Float On》吗？Alex 推荐给我的，我就一直在单曲循环！昨天打电话，我俩还在说要不要去听他们的演唱会，可最近的一场居然也要坐 2 个小时的车才能到。我妈会怎么说，你懂的哈哈。也许以后有机会吧。 \r\n\r\n你知道今天的化学作业是什么吗？我忘了记下来\n\r\n回头聊，勺子搭档（spoon buddy）！！\r\nLily\r\n"
+ },
+ "i2:31": {
+  "note": "将与 Iris 的相同对话统一译法，保留各版本独有的内容",
+  "previous": "<align=\"center\"><size=75%><color=\"grey\">2003年12月15日</color></size></align>\r\n<color=blue><b>irislovesdogs</b></color>: 嘿，干嘛呢？\r\n<color=red><b>lilypad89</b></color>: 在看《追风筝的人》（kite runner）:) 好好好好看\r\n<color=blue><b>irislovesdogs</b></color>: 我要宣布一件大事……\r\n<color=red><b>lilypad89</b></color>:  ????\r\n<color=blue><b>irislovesdogs</b></color>: Cam 约我出去了\r\n<color=red><b>lilypad89</b></color>:  我的天啊啊啊你答应了没 \r\n<color=blue><b>irislovesdogs</b></color>: ……你猜 XD\r\n<color=blue><b>irislovesdogs</b></color>: 好啦，答应了哈哈\r\n<color=red><b>lilypad89</b></color>:  天哪太好啦！！真替你高兴！！Cam 最好对你好点，不然有他好看的\r\n<color=blue><b>irislovesdogs</b></color>: 哇哈哈哈，谢谢女侠保护我 ;) 好激动啊啊啊！！！！下周末可能去看《贱女孩》\r\n<color=red><b>lilypad89</b></color>:  真羡慕你，我妈都不让我看。回来一定要跟我说怎么样啊！！ \r\n<color=blue><b>irislovesdogs</b></color>: 那当然！！先闪了，写作业去\r\n<align=\"center\"><size=75%><color=\"grey\">2004年1月5日</color></size></align>\r\n<color=blue><b>irislovesdogs</b></color>: 这回真有大事要宣布……Cam 问我要不要做他女朋友\r\n<color=red><b>lilypad89</b></color>:  啊啊啊啊太好了！！你俩也太甜了吧天哪啊啊啊\r\n<color=red><b>lilypad89</b></color>:  什么时候才轮到我啊 :(\r\n<color=red><b>lilypad89</b></color>:  长得丑，注定要孤独一辈子了 *叹气*\r\n<color=blue><b>irislovesdogs</b></color>: 那 Alex 呢？？他都爱死你了好吧哈哈，他不娶你我娶 ;)\r\n<color=blue><b>irislovesdogs</b></color>: 还有你瞎说什么呢，你哪儿丑了。不许这么说我最好的朋友 </3\r\n<color=red><b>lilypad89</b></color>:  相信我，他真没那意思。你忘了 Laurence 叫我大饼脸吗？\r\n<color=blue><b>irislovesdogs</b></color>: Lily 你给我打住，Alex 就是喜欢你，而且你超漂亮。Laurence 就是个混蛋，谁管他怎么想\r\n<color=red><b>lilypad89</b></color>: 可他要不是真这么想，干嘛要说呢？他那么说我的时候，我一点都没生气，反倒松了口气。好像终于有人肯说句实话，告诉我自己到底长什么样了。\r\n<color=blue><b>irislovesdogs</b></color>: Laurence 那是闲得没事干。千万别听他的。对了，今晚有空没？我想跟你说说我和 Cam 的事，还想给你看看我刚画的画！\r\n<color=red><b>lilypad89</b></color>:  不行啊啊啊，我妈要带我去参加什么光明之路的聚会。\r\n<color=red><b>lilypad89</b></color>: 明天一起玩吧！得去参加聚会了\r\n<color=blue><b>irislovesdogs</b></color>: 哎先别走，给你做的歌单我终于弄好啦。千万别改歌的顺序！这样你就能想起，你的照片里我最喜欢哪一张了 ;)\r\n<align=\"center\"><size=75%><color=\"grey\">2004年4月25日</color></size></align>\r\n<color=blue><b>irislovesdogs</b></color>: 饿死我啦，待会儿一起去吃汉堡不？\r\n<color=red><b>lilypad89</b></color>:  对不起啊，去静修营之前我不能吃快餐\r\n<color=blue><b>irislovesdogs</b></color>: ……哦\r\n<color=red><b>lilypad89</b></color>:  怎么了？\r\n<color=blue><b>irislovesdogs</b></color>: 说不上来，咱俩都多久没一起玩了，现在你又为了那个静修营变得怪怪的\r\n<color=red><b>lilypad89</b></color>:  我注意健康也叫怪？\r\n<color=blue><b>irislovesdogs</b></color>: 问题是你这样根本就不健康\r\n<color=blue><b>irislovesdogs</b></color>: 你上学都不带午饭了\r\n<color=blue><b>irislovesdogs</b></color>: Seraphine 说什么你都当圣旨\r\n<color=blue><b>irislovesdogs</b></color>: 而且你看你现在都瘦成什么样了。这哪叫“注意健康”\r\n<color=red><b>lilypad89</b></color>:  我没事。准备起来是很辛苦，可这样才能证明我有决心变好\r\n<color=red><b>lilypad89</b></color>:  再说瘦点怎么了？我好不容易才变好看了，Seraphine 是在帮我。\r\n<color=blue><b>irislovesdogs</b></color>: Lily，你以前就漂亮，现在也漂亮。我说的跟长相没关系。\r\n<color=blue><b>irislovesdogs</b></color>: 你最近为什么老不理我？\r\n<color=red><b>lilypad89</b></color>:  不想给你添麻烦。你现在还得操心 Cam 的事。 \r\n<color=red><b>lilypad89</b></color>:  真希望你能给 Seraphine 一个机会。周末来见见我们吧！\r\n<color=blue><b>irislovesdogs</b></color>: 我去不了啊。我跟我妈说了，她说 Seraphine 不是什么好人，不让我去\r\n<color=red><b>lilypad89</b></color>:  搞什么？你不是最烦你妈了吗，干嘛跟她说啊？\r\n<color=blue><b>irislovesdogs</b></color>: 也许是我想多了吧，可我就是不喜欢 Seraphine\r\n<color=red><b>lilypad89</b></color>:  你就见过她 1 次啊，我真服了\r\n<color=red><b>lilypad89</b></color>:  她是在帮我，你怎么就不明白呢？？？\r\n<color=blue><b>irislovesdogs</b></color>: 拜托，你能不能也站在我的角度想想？\r\n<color=red><b>lilypad89</b></color>:  哦\r"
+ },
+ "i2:36": {
+  "note": "简化人物介绍，保留网站的宣传口吻",
+  "previous": "Whitmore 医生参加了首届光明静修营，全心践行 Seraphine 的教诲，蜕变成了最出色、最幸福的自己。在光明之路的帮助下，他在加州千橡市开设了自己的诊所。如今他加入了光明之路团队，帮助社群成员实现各自的健康目标。"
+ },
+ "i2:361": {
+  "note": "说明读取的是账户的用户名",
+  "previous": "使用电脑管理员名称"
+ },
+ "i2:48": {
+  "note": "将与 Alex 的相同对话统一译法，保留各版本独有的内容",
+  "previous": "<align=\"center\"><size=75%><color=\"grey\">2004年2月12日</color></size></align>\n<color=blue><b>alexfob4eva</b></color>: 嘿 :) 我是 Alex 哈哈\r\n<color=red><b>lilypad89</b></color>:  嗨！！干嘛呢 :)\n<color=blue><b>alexfob4eva</b></color>: 没干嘛，听歌呢，你呢 :3\r\n<color=red><b>lilypad89</b></color>:  写作业 *叹气* :( 听什么呢\r\n<color=blue><b>alexfob4eva</b></color>: Grizzly Bear 的《Two Weeks》 \r\n<color=red><b>lilypad89</b></color>:  真的假的，我超超超喜欢那首歌！！！\r\n<color=blue><b>alexfob4eva</b></color>: 是吗？？有品位 :D \r\n<color=red><b>lilypad89</b></color>:  哈哈谢啦 :) 你也是\r\n<color=blue><b>alexfob4eva</b></color>: 哈哈，可能有点突然，不过你想不想哪天一起出去玩？\r\n<color=red><b>lilypad89</b></color>:  好啊！我跟 Iris 可能要去逛商场，你要不要一起\r\n<color=blue><b>alexfob4eva</b></color>: 听着不错，不过我是想说，就咱俩去？哈哈 :3\r\n<color=red><b>lilypad89</b></color>:  噢噢噢真的啊？好呀。去哪儿？\r\n<color=blue><b>alexfob4eva</b></color>: 要不去博物馆？或者你想去哪儿都行 \r\n<color=red><b>lilypad89</b></color>:  好啊，我想去博物馆\r\n<color=blue><b>alexfob4eva</b></color>: 那说定啦 :3 好期待哈哈\r\n<color=red><b>lilypad89</b></color>:  好哒，我得睡啦。晚安！\r\n<color=blue><b>alexfob4eva</b></color>: 晚安 <3\r\n<align=\"center\"><size=75%><color=\"grey\">2004年3月3日</color></size></align>\r\n<color=blue><b>alexfob4eva</b></color>: 早安 <3\r\n<color=red><b>lilypad89</b></color>:  早呀呀呀 :)\n<color=blue><b>alexfob4eva</b></color>: 上周末玩得真开心，咱俩再找时间出去吧 :3 你真的很酷\r\n<color=red><b>lilypad89</b></color>:  哪有啊啊啊，明明你才酷\r\n<color=red><b>lilypad89</b></color>:  最近有点忙，我妈那边有点事哈哈，不过好呀，一定要再去 xD\r\n\r<align=\"center\"><size=75%><color=\"grey\">2004年6月4日</color></size></align>\n<color=blue><b>alexfob4eva</b></color>: 嗨，就是想问问你还好吗？你一直不接电话，在学校也见不到你了…… \r\n<color=blue><b>alexfob4eva</b></color>: 你还想再一起出去玩吗？\r\n\r<align=\"center\"><size=75%><color=\"grey\">2004年6月10日</color></size></align>\n<color=blue><b>alexfob4eva</b></color>: Iris 说你搬家了\r\n<color=blue><b>alexfob4eva</b></color>: 你要是能跟我说一声就好了。你还好吗？\r\n"
+ },
+ "i2:49": {
+  "note": "统一账号与消息之间的间距",
+  "previous": "<align=\"center\"><size=75%><color=\"grey\">2004年2月18日</color></size></align>\n<color=blue><b>scorpiobby45</b></color>: 嗨，我是 Stephanie。今晚的微积分作业你做了没？\r\n<color=red><b>lilypad89</b></color>:  做了呀，怎么了\r\n<color=blue><b>scorpiobby45</b></color>: 你知道第 12 题答案是多少吗？？\r\n<color=red><b>lilypad89</b></color>:  是 25，做两次分部积分再化简就行了\r\n<color=blue><b>scorpiobby45</b></color>: 天啊你救了我一命，谢啦！！！\r"
+ },
+ "i2:84": {
+  "note": "精简问句和课程说明，保留全部金额、分段和加粗标记",
+  "previous": "<b>我怎么知道光明之路适不适合我？</b> 你有没有想过，如果自己再漂亮一点，日子就会好过得多？你苦苦追寻爱情或事业上的成功，却始终求而不得吗？看着有些人仿佛活在“简单模式”里，你也会嫉妒吗？只要你有过其中任何一种感受，光明之路就适合你。\n\n<b>怎样才能踏上光明之路？</b> 光明之路每周都会开课，由 Seraphine 亲自与社群成员交流，传授教诲。你真正的人生，将从这里开始。\n\n<b>加入光明之路需要多少钱？</b> 我们希望每个有心实现梦想的人都能迈出第一步，因此首堂课免费。另有多种付费课程方案可选，价格从 $1,111 到 $9,999 不等。欲了解付款方案，敬请联系 Whitmore 医生。"
+ },
+ "i2:91": {
+  "note": "统一省略号",
+  "previous": "<b>Iris\n<size=80%><color=#D96CD8>（无主题）\t\t \t\t 06/10/2004</b>\n<color=#676767>致 Lily 的妈妈：我知道您会看这封信。请让我…"
+ },
+ "i2:92": {
+  "note": "使收件箱摘要和正文语气一致",
+  "previous": "<b>Iris\n<size=80%><color=#D96CD8>回复：快听听这首歌\t \t\t 04/27/2004</b>\n<color=#676767>天啊他干嘛了？？:0 *倒吸一口气* 天哪天哪天哪，他还给你推荐…"
+ },
+ "i2:94": {
+  "note": "统一省略号",
+  "previous": "<b>Iris\n<size=80%><color=#D96CD8>回复：我要搬家了…\t\t \t\t 05/10/2004</b>\n<color=#676767>现在就给我打电话。"
+ },
+ "tmp:108": {
+  "note": "统一账号后的间距，删去行尾空格并润色 Alex 的消息",
+  "previous": "<align=\"center\"><size=75%><color=\"grey\">2004年2月12日</color></size></align>\n<color=blue><b>alexfob4eva</b></color>: 嗨 :) 我是 Alex 哈哈\r\n<color=red><b>lilypad89</b></color>:  嗨嗨！！在干嘛呀 :)\n<color=blue><b>alexfob4eva</b></color>: 在听歌放空呢 你呢 :3\r\n<color=red><b>lilypad89</b></color>:  在搞一个秘密计划 XD\n<color=blue><b>alexfob4eva</b></color>:  什么计划呀？\n<color=red><b>lilypad89</b></color>:  笨蛋，说了还叫什么秘密呀！你在听什么歌？\n<color=blue><b>alexfob4eva</b></color>: The Postal Service 的《Such Great Heights》\n<color=red><b>lilypad89</b></color>:  天哪我超超超喜欢这首歌！！！\r\n<color=blue><b>alexfob4eva</b></color>: 真的？？你品味不错嘛 :D \r\n<color=red><b>lilypad89</b></color>:  哈哈谢谢 :) 你也是\r\n<color=blue><b>alexfob4eva</b></color>: 这么问有点突然哈哈 要不要哪天一起出去玩？\r\n<color=red><b>lilypad89</b></color>:  好呀！我跟 Iris 可能要去逛商场，你要不要一起来\r\n<color=blue><b>alexfob4eva</b></color>: 听着不错，不过我是想说……就咱俩？哈哈 :3\r\n<color=red><b>lilypad89</b></color>:  噢噢噢真的呀？好啊 去哪儿？\r\n<color=blue><b>alexfob4eva</b></color>: 要不去博物馆？或者你想去哪儿都行 \r\n<color=red><b>lilypad89</b></color>:  好呀 我想去博物馆\r\n<color=blue><b>alexfob4eva</b></color>: 那就这么定了 :3 好期待啊哈哈\r\n<color=red><b>lilypad89</b></color>:  好哒 我得去睡了 晚安！\r\n<color=blue><b>alexfob4eva</b></color>: 晚安 <3\r\n<align=\"center\"><size=75%><color=\"grey\">2004年3月3日</color></size></align>\r\n<color=blue><b>alexfob4eva</b></color>: 早安 <3\r\n<color=red><b>lilypad89</b></color>:  早呀～～～ :)\n<color=blue><b>alexfob4eva</b></color>: 上周末玩得好开心啊 下次再一起出去吧 :3 你真的好酷\r\n<color=red><b>lilypad89</b></color>:  哪有啊——明明你才酷好不好\r\n<color=red><b>lilypad89</b></color>:  我最近有点忙，我妈那边有点事哈哈 不过好呀 再一起出去玩 xD\r\n\r<align=\"center\"><size=75%><color=\"grey\">2004年6月4日</color></size></align>\n<color=blue><b>alexfob4eva</b></color>: 嘿，想问问你最近还好吗？你一直不接电话，在学校也见不到你了…… \r\n<color=blue><b>alexfob4eva</b></color>: 改天还想跟我一起出去玩吗？\r\n\r<align=\"center\"><size=75%><color=\"grey\">2004年6月10日</color></size></align>\n<color=blue><b>alexfob4eva</b></color>: Iris 跟我说你搬走了\r\n<color=blue><b>alexfob4eva</b></color>: 要是你能亲口告诉我就好了。你还好吗？\r\n"
+ },
+ "tmp:1188": {
+  "note": "统一直播模式名称",
+  "previous": "启用主播模式"
+ },
+ "tmp:181": {
+  "note": "统一私聊记录中昵称后的间距，顺一顺 Iris 劝说 Lily 时的语气",
+  "previous": "<align=\"center\">2004年1月19日<align=\"left\">\r\n\r\n<color=blue><b>Iris</b></color>: 找到这个聊天室了就吱一声 ;)\r\n<color=red><b>Lily</b></color>:  嗨——我来啦哈哈\r\n<color=red><b>Lily</b></color>:  还好你弄了这个。我知道听着有点离谱，可我总觉得只要是我的事，我妈就有第六感\r\n<color=red><b>Lily</b></color>:  我明明跟她说上周末是和你去逛商场的，她居然知道我跟 Alex 出去玩了 \r\n<color=blue><b>Iris</b></color>: 你妈真他妈烦！\r\n<color=blue><b>Iris</b></color>: 以后有悄悄话，咱俩就来这儿说\r\n<color=blue><b>Iris</b></color>: 还可以用来商量咱俩毁灭世界的大计 哇哈哈哈哈哈 XD\r\n\r\n<align=\"center\">2004年5月10日<align=\"left\">\r\n\r\n<color=blue><b>Iris</b></color>: Lily 你要搬家了？我看到你的邮件了\r\n<color=red><b>Lily</b></color>:  嗯\r\n<color=blue><b>Iris</b></color>: 搬去哪儿？\r\n<color=red><b>Lily</b></color>:  不能告诉你\r\n<color=blue><b>Iris</b></color>: 哦好吧 :( 静修营怎么样？ \r\n<color=red><b>Lily</b></color>:  挺好的\r\n<color=blue><b>Iris</b></color>: …\r\n<color=blue><b>Iris</b></color>: 拜托，咱俩都当了多少年闺蜜了，我还不了解你吗\r\n<color=blue><b>Iris</b></color>: 你之前满脑子都是这个静修营。到底出什么事了\r\n<color=red><b>Lily</b></color>:  真的很难开口，对不起\r\n<color=blue><b>Iris</b></color>: 你不说我就一直给你发消息\r\n<color=blue><b>Iris</b></color>: 说嘛\r\n<color=blue><b>Iris</b></color>: Lily 回我啊\r\n<color=blue><b>Iris</b></color>: 告诉我到底发生了什么\r\n<color=red><b>Lily</b></color>:  我都说了我不想聊这个\n<color=blue><b>Iris</b></color>: 为什么啊？\r\n<color=red><b>Lily</b></color>:  都是我的错。 \r\n<color=blue><b>Iris</b></color>: 什么是你的错\r\n<color=red><b>Lily</b></color>: Seraphine 发现了，她气得简直要疯了。\r\n<color=red><b>Lily</b></color>:  Seraphine 跟我妈说我们得搬家\r\n<color=red><b>Lily</b></color>:  说我得为下次静修营多做点准备，我觉得她说得对\n<color=blue><b>Iris</b></color>: Lily……我这么说你别恨我，可你自己也知道 Seraphine 有问题啊。 \r\n<color=blue><b>Iris</b></color>: 我妈还试着查过她的底细，因为她说心理咨询师不该是这个样子的。 \r\n<color=blue><b>Iris</b></color>: 那人让我瘆得慌。\r\n<color=blue><b>Iris</b></color>: 我知道你现在生我的气，可我求你了，跟我妈谈谈吧。Lily，她真的很担心你。\r\n<color=red><b>Lily</b></color>:  因为静修营那件事，我妈罚我禁足了，这次她是来真的。我现在连跟你聊天都不行\n<color=blue><b>Iris</b></color>: 你能偷溜出来吗？我哥说他愿意帮你。我妈不会告诉你妈的。\r\n<color=red><b>Lily</b></color>:  Iris 你疯了吧\r\n<color=blue><b>Iris</b></color>: 还不是为了我最好的朋友才疯的 <3\r\n<color=red><b>Lily</b></color>:  唉好吧。我去见你，不过见完我就马上回家，说好了啊？\n<color=blue><b>Iris</b></color>: 凌晨一点我哥去你家找你。回头聊。你会没事的。\r\r"
+ },
+ "tmp:21": {
+  "note": "与开始菜单用语一致",
+  "previous": "查看直播设置（轻微剧透）"
+ },
+ "tmp:642": {
+  "note": "统一不同网页中的同一段私聊记录，保留各自原有的换行",
+  "previous": "<align=\"center\">2004年1月19日<align=\"left\">\r\n\r\n<color=blue><b>Iris</b></color>: 进了聊天室吱一声哈 ;)\r\n<color=red><b>Lily</b></color>:  嗨嗨嗨嗨 我来啦哈哈\r\n<color=red><b>Lily</b></color>:  还好你建了这个聊天室。我知道听起来很扯，可我总觉得我妈对我的事有种第六感\r\n<color=red><b>Lily</b></color>:  上周末我跟她说我要和你去逛商场，结果她居然知道我是跟 Alex 出去了 \r\n<color=blue><b>Iris</b></color>: 靠，你妈真他妈烦！！\r\n<color=blue><b>Iris</b></color>: 以后有啥悄悄话咱俩就在这儿说吧\r\n<color=blue><b>Iris</b></color>: 也可以在这儿商量咱们毁灭世界的大计 哇哈哈哈哈哈 XD\r\n\r\n<align=\"center\">2004年5月10日<align=\"left\">\r\n\r\n<color=blue><b>Iris</b></color>: Lily 你要搬家了？我看到你邮件了\r\n<color=red><b>Lily</b></color>:  嗯\r\n<color=blue><b>Iris</b></color>: 搬去哪儿？\r\n<color=red><b>Lily</b></color>:  不能告诉你\r\n<color=blue><b>Iris</b></color>: 哦，好吧 :( 静修营怎么样？ \r\n<color=red><b>Lily</b></color>:  挺好的\r\n<color=blue><b>Iris</b></color>: ……\r\n<color=blue><b>Iris</b></color>: 姐妹，咱俩都当了多少年闺蜜了。我还不了解你吗\r\n<color=blue><b>Iris</b></color>: 你之前满脑子都是静修营的事。到底怎么了\r\n<color=red><b>Lily</b></color>:  真的很难开口，对不起\r\n<color=blue><b>Iris</b></color>: 你不告诉我，我就一直给你发消息\r\n<color=blue><b>Iris</b></color>: 说嘛\r\n<color=blue><b>Iris</b></color>: Lily 回我啊\r\n<color=blue><b>Iris</b></color>: 告诉我到底出了什么事\r\n<color=red><b>Lily</b></color>:  都说了我不想聊这个\n<color=blue><b>Iris</b></color>: 能说说为什么吗？\r\n<color=red><b>Lily</b></color>:  全是我的错。 \r\n<color=blue><b>Iris</b></color>: 什么事是你的错\r\n<color=red><b>Lily</b></color>: Seraphine 发现了，发了好大好大的火。\r\n<color=red><b>Lily</b></color>:  Seraphine 跟我妈说我们得搬家\r\n<color=red><b>Lily</b></color>:  说下次去静修营之前我还得多做些准备，\r我觉得她说得对\n<color=blue><b>Iris</b></color>: Lily……我说了你别恨我，可你明明也知道 Seraphine 不对劲。 \r\n<color=blue><b>Iris</b></color>: 我妈还试着查过她，说哪有心理治疗师会那样对人。 \r\n<color=blue><b>Iris</b></color>: 她这人让人心里发毛。\r\n<color=blue><b>Iris</b></color>: 我知道你现在生我的气，可求求你跟我妈谈谈吧。Lily，她真的很担心你。\r\n<color=red><b>Lily</b></color>:  就因为静修营那件事，我妈罚我不许出门，这次她是来真的。我现在就不该跟你聊天\n<color=blue><b>Iris</b></color>: 你能偷偷溜出来吗？我哥说他会帮你。我妈不会告诉你妈的。\r\n<color=red><b>Lily</b></color>:  你疯了吧 Iris\r\n<color=blue><b>Iris</b></color>: 我就乐意为我最好的朋友发疯 <3\r\n<color=red><b>Lily</b></color>:  唉好吧。我去见你，不过见完我就马上回家，好吗？\n<color=blue><b>Iris</b></color>: 我哥凌晨1点到你家。回头聊。你会没事的。\r\r"
+ },
+ "tmp:785": {
+  "note": "统一不同网页中的同一段私聊记录，保留各自原有的换行",
+  "previous": "<align=\"center\">2004年1月19日<align=\"left\">\r\n\r\n<color=blue><b>Iris</b></color>: 进了聊天室吱一声哈 ;)\r\n<color=red><b>Lily</b></color>:  嗨嗨嗨嗨 我来啦哈哈\r\n<color=red><b>Lily</b></color>:  还好你建了这个聊天室。我知道听起来很扯，可我总觉得我妈对我的事有种第六感\r\n<color=red><b>Lily</b></color>:  上周末我跟她说我要和你去逛商场，结果她居然知道我是跟 Alex 出去了 \r\n<color=blue><b>Iris</b></color>: 靠，你妈真他妈烦！！\r\n<color=blue><b>Iris</b></color>: 以后有啥悄悄话咱俩就在这儿说吧\r\n<color=blue><b>Iris</b></color>: 也可以在这儿商量咱们毁灭世界的大计 哇哈哈哈哈哈 XD\r\n\r\n<align=\"center\">2004年5月10日<align=\"left\">\r\n\r\n<color=blue><b>Iris</b></color>: Lily 你要搬家了？我看到你邮件了\r\n<color=red><b>Lily</b></color>:  嗯\r\n<color=blue><b>Iris</b></color>: 搬去哪儿？\r\n<color=red><b>Lily</b></color>:  不能告诉你\r\n<color=blue><b>Iris</b></color>: 哦，好吧 :( 静修营怎么样？ \r\n<color=red><b>Lily</b></color>:  挺好的\r\n<color=blue><b>Iris</b></color>: ……\r\n<color=blue><b>Iris</b></color>: 姐妹，咱俩都当了多少年闺蜜了。我还不了解你吗\r\n<color=blue><b>Iris</b></color>: 你之前满脑子都是静修营的事。到底怎么了\r\n<color=red><b>Lily</b></color>:  真的很难开口，对不起\r\n<color=blue><b>Iris</b></color>: 你不告诉我，我就一直给你发消息\r\n<color=blue><b>Iris</b></color>: 说嘛\r\n<color=blue><b>Iris</b></color>: Lily 回我啊\r\n<color=blue><b>Iris</b></color>: 告诉我到底出了什么事\r\n<color=red><b>Lily</b></color>:  都说了我不想聊这个\n<color=blue><b>Iris</b></color>: 能说说为什么吗？\r\n<color=red><b>Lily</b></color>:  全是我的错。 \r\n<color=blue><b>Iris</b></color>: 什么事是你的错\r\n<color=red><b>Lily</b></color>: Seraphine 发现了，发了好大好大的火。\r\n<color=red><b>Lily</b></color>:  Seraphine 跟我妈说我们得搬家\r\n<color=red><b>Lily</b></color>: 说下次去静修营之前我还得多做些准备，我觉得她说得对\n<color=blue><b>Iris</b></color>: Lily……我说了你别恨我，可你明明也知道 Seraphine 不对劲。 \r\n<color=blue><b>Iris</b></color>: 我妈还试着查过她，说哪有心理治疗师会那样对人。 \r\n<color=blue><b>Iris</b></color>: 她这人让人心里发毛。\r\n<color=blue><b>Iris</b></color>: 我知道你现在生我的气，可求求你跟我妈谈谈吧。Lily，她真的很担心你。\r\n<color=red><b>Lily</b></color>:  就因为静修营那件事，我妈罚我不许出门，这次她是来真的。我现在就不该跟你聊天\n<color=blue><b>Iris</b></color>: 你能偷偷溜出来吗？我哥说他会帮你。我妈不会告诉你妈的。\r\n<color=red><b>Lily</b></color>:  你疯了吧 Iris\r\n<color=blue><b>Iris</b></color>: 我就乐意为我最好的朋友发疯 <3\r\n<color=red><b>Lily</b></color>:  唉好吧。我去见你，不过见完我就马上回家，好吗？\n<color=blue><b>Iris</b></color>: 我哥凌晨1点到你家。回头聊。你会没事的。\r\r"
+ },
+ "ui:app_study_guide": {
+  "note": "与桌面图标和密码提示统一",
+  "previous": "学习指南"
+ },
+ "yarn:PhoneChatProgram:line:7aada04e": {
+  "note": "统一账号与消息之间的间距",
+  "previous": "Me:<color=red><b>lilypad89</b></color>:  我查到是哪座城市了。"
+ },
+ "yarn:PhoneChatProgram:line:7e6b60bd": {
+  "note": "保留 Iris 突然收到消息时的惊愕和质问",
+  "previous": "Them: <color=blue><b>irislovesdogs</b></color>: 拿这种事开玩笑，你觉得很有意思吗？"
+ }
+}

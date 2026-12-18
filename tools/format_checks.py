@@ -8,6 +8,14 @@ def key(name,r):
     if name in ('video','phone'):return ':'.join((name,r['scene'],r['object_path_id'],r['index']))
     return name+':'+r.get('idx',r.get('id',''))
 
+def protected_source(key, en):
+    # The quoted newspaper interview uses [club] as an editorial clarification.
+    # The Chinese noun 广播社 includes it. Keep all other bracketed tokens protected.
+    if key == 'tmp:542':
+        assert en.count('quit radio [club] out of nowhere') == 1
+        return en.replace('quit radio [club] out of nowhere', 'quit radio club out of nowhere')
+    return en
+
 def expected_tokens(en,deleted):
     """Only remove explicitly reviewed line breaks. Indices start at 1, CRLF counts once."""
     lines=BREAK.split(en)

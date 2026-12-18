@@ -87,7 +87,7 @@ tab_alex_blog,TabManager.listofTabs.pageName,Alex Never Sleeps,不睡觉的 Alex
 tab_iris_blog,TabManager.listofTabs.pageName,Iris Inks,Iris 的笔墨
 tab_bella_witch,TabManager.listofTabs.pageName,Bella Witch,Bella 女巫
 tab_after_cults,TabManager.listofTabs.pageName,Life After Cults,离开邪教后的生活
-tab_outdated,TabManager.listofTabs.pageName,Outdated,页面已过期
+tab_outdated,TabManager.listofTabs.pageName,Outdated,浏览器版本过低
 tab_quiz,TabManager.listofTabs.pageName,Quiz,小测验
 tab_missing_people,TabManager.listofTabs.pageName,Missing People,失踪人口
 tab_friendship_test,TabManager.listofTabs.pageName,BFF Test,闺蜜测试
@@ -120,7 +120,7 @@ page_radiant_path,AddressSystemHookup.offsitePagesNew.pageTitle,Radiant Path,光
 page_chronicle_search,AddressSystemHookup.offsitePagesNew.pageTitle,Calasbas Search,卡拉巴萨斯搜索
 page_chronicle,AddressSystemHookup.offsitePagesNew.pageTitle,Calabasas Chronicle,卡拉巴萨斯纪事报
 app_browser,TaskBar.entries.appName,Browser,浏览器
-app_study_guide,TaskBar.entries.appName,Study Guide,学习指南
+app_study_guide,TaskBar.entries.appName,Study Guide,复习指南
 app_secret_diary,TaskBar.entries.appName,Secret Diary,秘密日记
 app_email,TaskBar.entries.appName,Email,邮件
 app_buddy_list,TaskBar.entries.appName,Buddy List,好友列表

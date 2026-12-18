@@ -26,7 +26,7 @@ internal static class SetupChecks
     const string Game="lily's world XD", Plugin=@"BepInEx\plugins\LilyCN\";
     const BindingFlags All=BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance|BindingFlags.Static;
     static Type T(string n)=>asm.GetType("LilySetup."+n,true);
-    static object New(string n,params object[] args)=>Activator.CreateInstance(T(n),All,null,args,null);
+    static object New(string n,params object[] args)=>Activator.CreateInstance(T(n),All & ~BindingFlags.Static,null,args,null);
     static object Invoke(object target,string n,params object[] args){
         try{return (target as Type??target.GetType()).GetMethod(n,All).Invoke(target is Type?null:target,args);}
         catch(TargetInvocationException e){throw e.InnerException;}
@@ -125,12 +125,18 @@ internal static class SetupChecks
         if(!String.IsNullOrEmpty(game)){
             Check(F("GameBox").Text.Equals(game,StringComparison.OrdinalIgnoreCase),"game autodetected");
             Check(F("SaveBox").Text.Equals(saves,StringComparison.OrdinalIgnoreCase),"save autodetected");
-            Check(B("Primary").IsEnabled&&B("Primary").Content.ToString()=="校验安装","existing 1.2.0 recognized");
+            Check(B("Primary").IsEnabled&&B("Primary").Content.ToString()=="更新补丁" &&
+                L("Status").Text=="可从 0.2.0（原标 1.2.0） 升级至 0.2.1","existing 0.2.0 (original label 1.2.0) recognized");
             Check(B("Undo").IsVisible && B("Remove").IsVisible,"existing upgrade and uninstall available");
-            win.Dispatcher.BeginInvoke(new Action(()=>B("Primary").RaiseEvent(new RoutedEventArgs(Button.ClickEvent))));
+            // The auto-detected Steam installation is a read-only fixture.
+            // Only verification is allowed. Upgrades run under .private below.
+            Check(B("Verify").IsVisible && B("Verify").IsEnabled,"separate verification available");
+            var installed=State(Path.Combine(game,Plugin.TrimEnd('\\')));
+            win.Dispatcher.BeginInvoke(new Action(()=>B("Verify").RaiseEvent(new RoutedEventArgs(Button.ClickEvent))));
             Pump(()=>!(bool)Field(panel,"busy") && B("Primary").IsEnabled);
             Console.WriteLine(L("Message").Text);
             Check(L("Message").Text.Contains("通过校验"),"actual verification button");
+            Check(Same(installed,State(Path.Combine(game,Plugin.TrimEnd('\\')))),"live installation unchanged");
         }
         TestPicker(win,Path.Combine(test,"我的 存档","Saves"),true);
         TestPicker(win,Path.Combine(test,"模拟游戏 ＆ 新玩家"),false);
@@ -166,6 +172,16 @@ internal static class SetupChecks
     }
     static void LocationsTests()
     {
+        // A first-edition receipt has two plugin files and is uninstall-only.
+        var first=New("Receipt");
+        var record=New("Record");
+        Set(record,"rel",Plugin+"LilyCN.dll");
+        Set(record,"sha","2fabc11cf9a4637f70050659acd9b711425aa76665dbd06bcacb99a0d1e54be1");
+        var records=Array.CreateInstance(T("Record"),1);
+        records.SetValue(record,0);
+        Set(first,"files",records);
+        Check((string)Invoke(first,"get_DisplayVersion")=="0.1.0（原标 1.0.0）" &&
+              !(bool)Invoke(first,"get_CanUpdate"),"first edition 0.1.0 recognized without direct upgrade");
         var loc=T("Locations");string library=Path.Combine(test,"其他 磁盘 [1] & 用户's 游戏");
         string steam=Path.Combine(test,"模拟 Steam");
         string target=Path.Combine(library,"steamapps","common","自定义目录");
@@ -230,20 +246,35 @@ internal static class SetupChecks
         Check(File.ReadAllText(userFile)=="updated progress","player progress preserved");
         Check(Same(baseFiles,State(game)),"all original game files restored");
     }
-    static void TestUpgrade(){
+    static void TestUpgrade(string version, string displayVersion, bool chain=false){
         var game=Path.Combine(test,"旧版 升级");
         var save=Path.Combine(test,"我的 存档","Saves");var store=Path.Combine(test,"旧版备份");
         var old=State(game);
+        var originalSave=State(save);
+        Check(Hash(Path.Combine(game,Plugin+"LilyCN.dll"))==Hash(Path.Combine("release","LilyCN-"+version,"payload","LilyCN.dll")),
+            "valid "+version+" fixture");
         Run("Verify",game,save,store);
         var result=Run("Update",game,save,store);
         Check(Same(old,State(Path.Combine((string)Field(result,"Backup"),"game"))),"previous installation backed up");
+        Check(Hash(Path.Combine(game,Plugin+"LilyCN.dll"))==Hash(Path.Combine("out","LilyCN.dll")) &&
+              Hash(Path.Combine(game,Plugin+"zh-CN.json"))==Hash(Path.Combine("out","zh-CN.json")),
+              "updated "+version+" to current plugin and translations");
         Run("Verify",game,save,store);
         Reject(()=>Run("Update",game,save,store),"repeated update rejected");
-        Run("UndoUpdate",game,save,store);
-        Check(Same(old,State(game)),"exact undo to 1.1.0");
+        var undo=Run("UndoUpdate",game,save,store);
+        Check(Same(old,State(game))&&((string)Field(undo,"Text")).Contains("已恢复 "+displayVersion+"。"),"exact undo to "+displayVersion);
+        if(chain){
+            var prior=Run("UndoUpdate",game,save,store);
+            Check(((string)Field(prior,"Text")).Contains("0.1.1（原标 1.1.0）"),"second rollback restores original version");
+            Run("Verify",game,save,store);
+            Run("Uninstall",game,save,store);
+            Check(Same(originalSave,State(save)),"chained rollbacks preserve saves");
+            return;
+        }
         Run("Update",game,save,store);
         Run("Uninstall",game,save,store);
         Check(!File.Exists(Path.Combine(game,Plugin+"install.json"))&&!File.Exists(Path.Combine(game,"winhttp.dll")),"update then uninstall");
+        Check(Same(originalSave,State(save)),"upgrade and uninstall preserve saves");
     }
     sealed class Observer:IProgress<object>
     {
@@ -314,7 +345,11 @@ internal static class SetupChecks
                 case "ui":TestUi(args.Length>2?args[2]:"",args.Length>3?args[3]:"");break;
                 case "find":LocationsTests();break;
                 case "ops":TestOps();break;
-                case "upgrade":TestUpgrade();break;
+                case "upgrade":TestUpgrade("1.1.0","0.1.1（原标 1.1.0）");break;
+                case "upgrade120":TestUpgrade("1.2.0","0.2.0（原标 1.2.0）");break;
+                case "upgrade121":TestUpgrade("1.2.1","内测版 1.2.1");break;
+                case "upgrade122":TestUpgrade("1.2.2","内测版 1.2.2");break;
+                case "chain":TestUpgrade("1.2.0","0.2.0（原标 1.2.0）",true);break;
                 case "full":TestFull();break;
                 case "failure":TestFailure();break;
                 default:throw new Exception("Invalid test");

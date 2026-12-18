@@ -3,6 +3,9 @@ using System.IO;
 using System.Linq;
 using System.Collections;
 using BepInEx;
+#if LILY_MAC
+using BepInEx.Unity.Mono;
+#endif
 using I2.Loc;
 using TMPro;
 using UnityEngine;
@@ -19,7 +22,11 @@ public sealed partial class Probe : BaseUnityPlugin
     string folder;
     void Awake()
     {
+#if LILY_MAC
+        if(!MacIsolated())return;
+#else
         if (Application.companyName != "LilyCN_Test_02") return;
+#endif
         Application.runInBackground = true;
         Application.targetFrameRate=60;
         folder=Path.Combine(Paths.GameRootPath,"checks");
@@ -30,6 +37,9 @@ public sealed partial class Probe : BaseUnityPlugin
         Track("qa awake");
         SceneManager.sceneLoaded += Loaded;
         var h=new HarmonyLib.Harmony("local.lilysworld.cn.privateprobe");
+#if LILY_MAC
+        MacTestHooks(h);
+#endif
         h.Patch(HarmonyLib.AccessTools.Method(typeof(StartScreen),"Awake"),postfix:new HarmonyLib.HarmonyMethod(typeof(Probe),nameof(Init)));
         current=this;
     }
@@ -45,7 +55,7 @@ public sealed partial class Probe : BaseUnityPlugin
     static void Loaded(Scene s,LoadSceneMode m){current.Track("qa loaded "+s.name);if(s.buildIndex==1)Init();}
     void Track(string x) => File.AppendAllText(Path.Combine(Paths.GameRootPath, "checks","trace.txt"), x+"\n");
     void Start() { Track("qa start"); }
-    void OnDisable() { Track("qa disabled"); }
+    void OnDisable() { if(folder!=null) Track("qa disabled"); }
     static T[] All<T>() where T: Component => Resources.FindObjectsOfTypeAll<T>().Where(o=>o && o.gameObject.scene.IsValid()).ToArray();
     static string PathOf(Component c) {
         string s=c.name;
@@ -101,7 +111,8 @@ public sealed partial class Probe : BaseUnityPlugin
         }
         var cam=All<Canvas>().Where(c=>c.isActiveAndEnabled && c.isRootCanvas && c.worldCamera).Select(c=>c.worldCamera).FirstOrDefault()??Camera.main;
         if(cam==null){Logger.LogWarning("No camera");yield break;}
-        var target=RenderTexture.GetTemporary(1280,720,24,RenderTextureFormat.ARGB32);
+        int width=test.StartsWith("proof")?2560:1280,height=width*9/16;
+        var target=RenderTexture.GetTemporary(width,height,24,RenderTextureFormat.ARGB32);
         var old=cam.targetTexture;
         cam.targetTexture=target;
         yield return null;
@@ -111,8 +122,8 @@ public sealed partial class Probe : BaseUnityPlugin
         cam.Render();
         RenderTexture prev=RenderTexture.active;
         RenderTexture.active=target;
-        var texture=new Texture2D(1280,720,TextureFormat.RGB24,false);
-        texture.ReadPixels(new Rect(0,0,1280,720),0,0);
+        var texture=new Texture2D(width,height,TextureFormat.RGB24,false);
+        texture.ReadPixels(new Rect(0,0,width,height),0,0);
         texture.Apply();
         RenderTexture.active=prev;
         cam.targetTexture=old;
@@ -147,6 +158,7 @@ public sealed partial class Probe : BaseUnityPlugin
                 }
             }
             if(test.StartsWith("faces"))yield return Guard("fonts",FontRoute());
+            if(test.StartsWith("proof"))yield return Guard("proof",ProofRoute());
             if(test.StartsWith("layout"))yield return Guard("layout",LayoutRoute(test[test.Length-1]-'0'));
             if(test.StartsWith("focus"))yield return Guard("focus",Focus(test[test.Length-1]-'0'));
             if(test=="stockFaces"){
@@ -183,6 +195,9 @@ public sealed partial class Probe : BaseUnityPlugin
             yield return new WaitForSecondsRealtime(.8f);
             Assert("saved-en",PlayerPrefs.GetString("I2 Language","")==Plugin.English);
         }
+#if LILY_MAC
+        if(test.StartsWith("qa") || test.StartsWith("poc"))yield return Guard("mac",MacCheck());
+#endif
         File.WriteAllText(Path.Combine(folder,test+"-completed.txt"),"PROBE END");
         Logger.LogInfo("PROBE END"); yield return new WaitForSecondsRealtime(3.5f);
         Application.Quit();

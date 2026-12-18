@@ -1,22 +1,36 @@
 # 维护与复现
 
+## 版本编号
+
+原标 1.0.0、1.1.0、1.2.0 分别对应公开版 0.1.0、0.1.1、0.2.0。为保证旧安装记录与校验值仍有效，历史文件的文件名、DLL 及日志保留原标。1.2.1 和 1.2.2 为本次校对使用的内测编号。本版统一使用 0.2.1。安装器按已知插件摘要和实际发布顺序判断升级与回退，不能用版本号数值比较替代。
+
 ## 图形安装器
 
-`installer/` 包含 WPF 界面、Steam 和存档路径识别、备份、文件事务和许可说明。目标是 .NET Framework 4.7.2 和 Windows x64，按当前用户权限运行。安装器直接读取经过校验的内嵌资源，不需要外部 payload。游戏版本仍为 2.0，补丁插件仍为 1.2.0。
+`installer/` 包含 WPF 界面、Steam 和存档路径识别、备份、文件事务和许可说明。目标是 .NET Framework 4.7.2 和 Windows x64，按当前用户权限运行。安装器直接读取经过校验的内嵌资源，不需要外部 payload。游戏版本仍为 2.0，本次补丁版本为 0.2.1。
 
-先按下文构建插件及译文，并在本机准备 .NET Framework 4.7.2 参考程序集。运行 `python -X utf8 tools/setup.py`，生成 `out/setup/LilyCN-1.2.0-Setup.exe`。脚本核验运行文件与 `evidence/results.json` 中的六个 SHA-256，加入原版加载器 ZIP、说明和许可文件，生成像素图标并由 Roslyn 编译。构建安装器不需要联网。
+先按下文构建插件及译文，并在本机准备 .NET Framework 4.7.2 参考程序集。运行 `python -X utf8 tools/setup.py`，生成 `out/setup/LilyCN-0.2.1-Setup.exe`。脚本核验运行文件与 `evidence/0.2.1/results.json` 中的六个 SHA-256，加入原版加载器 ZIP、说明和许可文件，生成像素图标并由 Roslyn 编译。构建安装器不需要联网。
 
 安装器可接受 `--game`、`--saves`、`--backup` 或 `--action` 设置初始窗口。可选 CMD 快捷方式传入操作名，实际写操作始终需要在窗口中确认。自动识别读取 Steam 注册表、libraryfolders.vdf、appmanifest_3195580.acf、常用游戏库和 LocalAppDataLow。不会搜索整个磁盘。版本校验使用 EXE 和主程序集摘要。游戏目录、默认存档目录、手选 .es3 与备份均使用本地绝对路径。
 
-回归入口为 `qa/installer/test.ps1`。需要 246 文件原始基线、旧 1.1.0 的命令行安装包、可用的图形桌面、已升级至 1.2.0 的本机安装以及默认 Saves 路径。`LILY_GAME` 指向该安装，只做识别和只读校验。安装、撤销和卸载仅针对工作区模拟目录和完整副本。小型模拟目录复用相同的游戏 EXE、app.info 和主程序集，不启动游戏。测试执行后的 SHA-256 及检查名保存在 `evidence/setup-tests.json`。重新运行 `python -X utf8 tools/package.py` 时必须与已验收的安装器摘要匹配。只需构建维护用的旧版脚本和散装文件时使用 `--stage`。
+回归入口为 `qa/installer/test.ps1`。需要 246 文件原始基线、原标 1.1.0、1.2.0 和内测版 1.2.1、1.2.2 的命令行安装包、可用的图形桌面、已安装 0.2.0（原标 1.2.0）的本机安装以及默认 Saves 路径。`LILY_GAME` 指向该安装，只做识别和只读校验。安装、撤销和卸载仅针对工作区模拟目录和完整副本。小型模拟目录复用相同的游戏 EXE、app.info 和主程序集，不启动游戏。测试执行后的 SHA-256 及检查名保存在 `evidence/0.2.1/setup-tests.json`。重新运行 `python -X utf8 tools/package.py` 时必须与已验收的安装器摘要匹配。只需构建维护用的旧版脚本和散装文件时使用 `--stage`。
 
-## 1.2.0 排版与校对
+## 0.2.1 排版与校对
 
+- 译文由原始工作表和 `data/context.csv` 一起生成。场景用语仅在对象路径后缀和原文同时匹配时生效。录音播放栏引用曲目词条，歌曲 Secret 单独保留原文。`data/revisions-0.2.1.json` 记录本轮 65 条旧译与修订理由，`data/revisions.json` 保留内测版 1.2.1 的记录。测验结束时显示“重新开始”，电脑设置的标题和按钮各有一条“重启”规则。
+- 中文界面优先保留英文控件原来的字形和排版。收件箱使用原版英文字体和中文后备字形，预览的制表符仅在渲染时换为日期列位置。聊天日期从游戏传入的日期值获取。任务栏在便笺单独打开时使用应用名，多文件时恢复组名。
+- 运行 `python -X utf8 tools/review.py` 后，`docs/英中对照.md` 和 release 下的副本均可按编号检索。生成器核对源文本、编号、目录链接、表格列数与生成摘要。遇到含手写批注的 Markdown 会停止写入，请先将批注版移到其他文件名。
 - `src/LabelLayout.cs` 依据对象层级选择短标签。桌面按按钮中心换算 TMP 边距，只调整文字可用区域和对齐。密集网页使用单独的字号上限，正文、聊天和输入框不套用桌面规则。切换英语时恢复原参数。
-- `data/layout.json` 以稳定编号记录旧版译文、变更说明和可删除的换行序号。序号从 1 开始，CRLF 算一次。`tools/format_checks.py` 与 `tools/catalog.py` 比对删去获准换行后的全部受保护标记。只改中文列，新调整需要保持删行清单与原始英文对应。
-- `data/display.csv` 收录游戏两段控制台内置文字和插件显示规则示例，仅用于校对。正文来源仍以各原始表为准。运行 `python -X utf8 tools/review.py` 可核对目录、邮箱、全角成对符号、变量及标签，生成 `out/review.json` 和自带六张实机图的英中对照 HTML。附带的 evidence 已含全部六张图。
+- `data/layout.json` 以稳定编号记录旧版译文、变更说明和可删除的换行序号。序号从 1 开始，CRLF 算一次。`tools/format_checks.py` 与 `tools/catalog.py` 比对删去获准换行后的全部受保护标记。仅调整中文列，删行清单与原始英文对应。新闻引语 `tmp:542` 中的 radio [club] 译为“广播社”。仅对该编号及这段原文豁免 [club]，其余标记照常检查。
+- `data/display.csv` 收录游戏两段控制台内置文字和插件显示规则示例，用于校对。两段控制台命令来自游戏程序集，`src/Plugin.cs` 在播放前修正中文命令中的两个域名。只修改 CSV 不会改变控制台显示。运行 `python -X utf8 tools/review.py` 可核对目录、邮箱、全角成对符号、变量及标签，生成 `out/review.json` 和自带六张实机图的英中对照 HTML。附带的 evidence 已含全部六张图。
 - `tools/review_book.mjs` 读同一份 JSON，需 Node.js 与 @oai/artifact-tool。工作目录为项目根目录。Excel 表仅用于筛选和填写意见，长文分段共用编号，原始富文本以 HTML 详情为准。不得直接把校对表写回游戏。
-- 构建并准备好隔离副本后，执行 `./qa/regression.ps1`。布局测量用活动组件的实际网格，非活动组件用独立复制的文字样式测量，不激活其游戏脚本。桌面和最新网页记录位于 checks 下的 layout 系列文件。1.1.0 的 layoutBefore 基线单独留存，切勿用新版覆盖。运行包暂存后可在另一份干净的隔离副本里运行 `./qa/upgrade.ps1`，需要 release 中有旧版 1.1.0 及新版 1.2.0。汇总用 `python -X utf8 tools/evidence.py`，最终打包用 `python -X utf8 tools/package.py`。
+
+### 0.2.1 验收顺序
+
+1. 先按下文构建译文和插件，检查新字是否需要重建字体子集，再用 `./tools/build.ps1 -TestProbe` 编译验收插件。运行 `python -X utf8 tools/package.py --stage` 暂存脚本和安装文件。正式游戏已安装 0.2.0（原标 1.2.0）时，用 `./qa/installed.ps1 -Phase Before -Game $env:LILY_GAME` 记录游戏、补丁、存档和语言偏好的摘要。测试期间保持正式游戏关闭。
+2. 备好隔离副本后运行 `./qa/regression.ps1`。每次启动记录实际加载的六个文件摘要。proofShip2 和 proofplain2 覆盖设置、警告、任务栏、联系人、日期、收件箱、录音和会员页。活动组件测量实际网格，非活动组件使用独立复制的文字样式。
+3. 另用 `./qa/run.ps1 -Mode proofPrevious2` 加载校验过的 1.2.0 文件，取得相同位置的基准截图。旧版不满足新检查的地方不计入新版通过数。保留 layoutBefore 对应的 1.1.0 历史桌面。
+4. 在 `.private/installQA/game` 另备 246 个文件的隔离副本，运行 `./qa/upgrade.ps1` 测试脚本升级、撤销、独立启动和卸载。用 `./qa/installed.ps1 -Phase After -Game $env:LILY_GAME` 复核正式游戏，运行 `python -X utf8 tools/evidence.py` 汇总。
+5. 运行 `./qa/installer/test.ps1`。通过后再次执行 After 核对，重新汇总证据，再依次运行 `python -X utf8 tools/review.py` 和 `python -X utf8 tools/package.py`。前者会优先嵌入本版截图，后者会比对通过 GUI 验收的 EXE 摘要。
 
 ## 文件定位
 
@@ -24,11 +38,11 @@
 - `src/PeriodFonts.cs` 按实际字体家族、对象路径和语言选择点阵、手写或装饰字体。只在指定标签上为原版西文字体配对中文回退，不向全局回退列表插入装饰字体。已有配对的网页克隆共用同一个字体资源。原版使用 Noto 的语言按钮直接采用点阵字。
 - `src/YarnBridge.cs` 按项目与行 ID 增加运行时简中表。仅在查表时将实际项目名中空格去掉，以匹配交接表 `PhoneChatProgram`。英文用原 provider 的 en-US 与 baseLocalization。缺行回退英文。未修改编译程序、元数据、变量、选项 ID 或原始 .yarn 文件。
 - `src/Subtitles.cs` 处理场景、语音信箱及六类代码字幕。场景记录以类别、场景、path ID 分组。Unity 运行时没有直接给出序列化 path ID，插件按同场景、条数、逐行时间和英文 SHA-256 找唯一匹配对象。代码字幕以类名、时间和英文摘要绑定，VoiceNotePlayer 读取三套数组，另五类读取 AudioClip 字典。VoicePlayIris 单音轨的空第二轨登记增加边界检查。
-- `src/Display.cs` 以 TMP 文本预处理器替换显示内容，输入字段的可编辑部分跳过。按场景、层级和原文摘要定位静态文本。克隆预制体兼容层级后缀。动态 UI 表按整句匹配，少量模板保留日期、管理员名和数字。提示、日记、物件说明在游戏创建新文本时翻译。原文被其他脚本改写后可能无法匹配。
+- `src/Display.cs` 以 TMP 文本预处理器替换显示内容，输入字段的可编辑部分跳过。按场景、层级和原文摘要定位静态文本。克隆预制体兼容层级后缀。动态 UI 表按整句匹配，少量模板保留日期、管理员名和数字。画展邀请函的 [admin name] 在渲染时按直播模式设置替换，已填入的姓名保持原样。提示、日记、物件说明在游戏创建新文本时翻译。原文被其他脚本改写后可能无法匹配。
 - `src/Bindings.cs` 对原版的空音频引用、歌曲按钮、空测验组件、重复注册的三个 Yarn 命令提供兼容处理。默认 `repairMissingBindings` 为 true。该开关只控制此文件的补丁。调试时可在译文 JSON 中关闭，重新安装前先留存自己的修改。
 - `data/` 是 UTF-8 BOM 工作簿。用支持引号、内嵌 CR/LF 的 CSV 工具编辑，Python 读取时要用 `newline=''`。只修改目标译文字段，不要改原文、资源名、项目名、行号、路径、时间或标签。
-- `out/coverage.csv` 给出全部 6,543 个非空 TMP 及来源分类，包含额外扫描到的片尾。用于定位和对照，非空匹配不代表已试遍所有显示状态。`evidence/tmp-audit.json` 记录 4,652 处专项核查，以场景和 path ID 为键。
-- `tools/preview.html` 是本地对照页模板，由 `tools/evidence.py` 连同取样截图汇入维护包。`tools/LilyCN.ps1` 保留作为原有命令行安装和历史兼容测试工具。正式 EXE 自包含，无需调用 PowerShell。`qa/` 只供开发验收，严禁将 LilyProbe.dll、验收目录、隔离用的 app.info、globalgamemanagers 或 steam_appid.txt 复制到玩家目录。
+- `out/coverage.csv` 给出全部 6,543 个非空 TMP 及来源分类，包含额外扫描到的片尾。用于定位和对照，非空匹配不代表已试遍所有显示状态。`evidence/0.2.1/tmp-audit.json` 记录 4,652 处专项核查，以场景和 path ID 为键。
+- `tools/preview.html` 是本地对照页模板，本版实机截图由 `tools/evidence.py` 单独汇集到 release 目录，版本切换页面由 `tools/proof_gallery.py` 生成。`tools/LilyCN.ps1` 保留作为原有命令行安装和历史兼容测试工具。正式 EXE 自包含，无需调用 PowerShell。`qa/` 只供开发验收，严禁将 LilyProbe.dll、验收目录、隔离用的 app.info、globalgamemanagers 或 steam_appid.txt 复制到玩家目录。
 
 ## 构建
 
@@ -71,6 +85,7 @@ python -X utf8 tools\package.py --stage
 | tmp_source.csv、tmp_0/450/820.csv | 首次出现的稳定编号 id，结合 coverage.csv 查对象 |
 | extra_source.csv、extra.csv | 额外 TMP 去重编号及首次出现位置 |
 | ui.csv、hints.csv、dynamic.csv | 独立 id，scope 标识出处，提示在原命令参数送入游戏解析前替换 |
+| context.csv | id 区分场景，suffix 和 en 一起定位，ref 可引用 i2 词条以共用译名 |
 
 维护包只含补丁及测试代码、翻译内容、必要的基线摘要、截图和精选日志。原始 Unity 游戏、反编译目录、完整玩家日志、账号资料、存档和注册表备份不随包分发。
 

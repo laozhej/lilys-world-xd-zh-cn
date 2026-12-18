@@ -17,9 +17,9 @@ using static LilySetup.Locations;
 [assembly: AssemblyTitle("lily's world XD 简体中文补丁安装器")]
 [assembly: AssemblyProduct("Lily CN")]
 [assembly: AssemblyDescription("Steam Windows 2.0 简体中文补丁")]
-[assembly: AssemblyVersion("1.2.0.0")]
-[assembly: AssemblyFileVersion("1.2.0.0")]
-[assembly: AssemblyInformationalVersion("1.2.0")]
+[assembly: AssemblyVersion("0.2.1.0")]
+[assembly: AssemblyFileVersion("0.2.1.0")]
+[assembly: AssemblyInformationalVersion("0.2.1")]
 [assembly: System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.7.2")]
 namespace LilySetup
 {
@@ -252,11 +252,11 @@ namespace LilySetup
                 changing=false;
                 status.Foreground=Ink("#26695D");
                 status.Text=info==null?"已找到游戏，可以安装":info.Version==Assets.Version?"已安装最新版  "+Assets.Version:
-                    info.Version=="1.1.0"?"可从 1.1.0 升级至 "+Assets.Version:"已安装 "+info.Version;
+                    info.CanUpdate?"可从 "+info.DisplayVersion+" 升级至 "+Assets.Version:"已安装 "+info.DisplayVersion;
                 gameNote.Text="已验证 Steam Windows 版 2.0，游戏文件与支持的版本一致。";
                 if(info!=null && !preserve)
                     Message(info.Version==Assets.Version?"可校验已安装的文件。通过 Steam 启动游戏即可使用中文。":
-                        info.Version=="1.0.0"?"请先卸载 1.0.0，再安装新版。":"更新会保留存档和语言选项，可在此撤销升级。");
+                        info.Version=="0.1.0"?"请先卸载首版 0.1.0（原标 1.0.0），再安装新版。":"本版采用新的版本编号。更新会保留存档和语言选项，可在此撤销升级。");
             }catch(Exception e){
                 if(token!=generation||closed)return;
                 status.Text="请检查游戏目录";status.Foreground=Ink("#9E274E");
@@ -270,7 +270,7 @@ namespace LilySetup
         {
             bool ready=validGame!=null&&!scanning&&!busy;
             bool installed=info!=null;
-            bool upgradable=installed&&info.Version=="1.1.0";
+            bool upgradable=installed&&info.CanUpdate;
             bool canUndo=installed && !String.IsNullOrEmpty(info.previousBackup);
             action=!installed?Operation.Install:upgradable?Operation.Update:Operation.Verify;
             if(requested.HasValue && installed &&
@@ -305,7 +305,7 @@ namespace LilySetup
                     string s=req.NoSaves?"尚无存档，此次跳过存档备份。":SaveRoot(req.Saves);
                     note="游戏目录\n"+req.Root+"\n\n存档备份来源\n"+s+"\n\n备份位置\n"+Normalize(req.Store)+
                         "\n\n安装器将先创建完整备份，校验后再写入补丁。是否继续？";
-                }else if(op==Operation.UndoUpdate)note="将补丁恢复到 1.1.0，保留当前存档和游戏进度。\n\n"+req.Root+"\n\n是否继续？";
+                }else if(op==Operation.UndoUpdate)note="将补丁恢复到上一次升级前的版本，保留当前存档和游戏进度。\n\n"+req.Root+"\n\n是否继续？";
                 else if(op==Operation.Uninstall)note="将移除当前中文补丁，保留游戏存档和已有备份。\n\n"+req.Root+"\n\n是否继续？";
                 else note=null;
                 if(note!=null && MessageBox.Show(Window,note,Title(op),MessageBoxButton.YesNo,MessageBoxImage.Question,MessageBoxResult.No)!=MessageBoxResult.Yes)return;

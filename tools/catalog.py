@@ -2,7 +2,7 @@
 import csv,hashlib,json,os,re,sys
 from collections import Counter,defaultdict
 from pathlib import Path
-from format_checks import key as row_key,TOKEN,expected_tokens
+from format_checks import key as row_key,TOKEN,expected_tokens,protected_source
 root=Path(__file__).resolve().parents[1]
 os.chdir(root)
 Path("out").mkdir(exist_ok=True)
@@ -22,7 +22,7 @@ checks=Counter()
 def validate(key,en,zh):
     require(zh.strip() and '\ufffd' not in zh,('blank/encoding',key))
     deleted=edits.get(key,{}).get('remove',[])
-    a,b=expected_tokens(en,deleted),TOKEN.findall(zh)
+    a,b=expected_tokens(protected_source(key,en),deleted),TOKEN.findall(zh)
     require(a==b,('markup',key,a[:48],b[:48]))
     unverified.discard(key)
     checks['reviewed_breaks_removed']+=len(deleted)
@@ -49,6 +49,22 @@ for r in i2:
     c['i2'][key]=r['zh']
     if r['en']:eng[r['en']]=r['zh']
 stats['i2']={'text':len(c['i2']),'english':sum(bool(r['en']) and r['term_type']=='0' for r in i2),'unchanged':sum((r['en'] or r['term'])==r['zh'] for r in i2 if r['term_type']=='0')}
+# Match both the exact text and the owning control. An application name,
+# a login field and a track name can share the same English word.
+context=read('data/context.csv')
+context_paths=set()
+c['contexts']=[]
+for r in context:
+    if r['ref']:
+        table,idx=r['ref'].split(':')
+        require(table=='i2' and i2[int(idx)]['en']==r['en'] and not r['zh'],r['id'])
+        r['zh']=i2[int(idx)]['zh']
+    validate(row_key('context',r),r['en'],r['zh'])
+    pair=(r['suffix'],r['en'])
+    require(r['suffix'].startswith('/') and pair not in context_paths,pair)
+    context_paths.add(pair)
+    c['contexts'].append({k:r[k] for k in ('suffix','en','zh')})
+stats['contexts']=len(context)
 for r in original('yarn','yarn_lines',739):
     d=c['yarn'].setdefault(r['project'],{})
     k=r['line_id']
@@ -100,6 +116,8 @@ stats['extra_distinct']=dict(Counter(r['kind'] for r in more))
 original_map=json.loads((src/'nonlocalized_tmp_texts.json').read_text(encoding='utf-8-sig'))
 units={(scene,str(pid)):en for scene,items in original_map.items() for pid,en in items}
 scan=read('.private/scan.csv')
+for suffix,_ in context_paths:
+    require(any(r['path'].endswith(suffix) for r in scan),('unresolved control',suffix))
 all_rows=[];audit=Counter();seen=set()
 for r in scan:
     scene,pid,en=r['scene'],r['pid'],r['en']
@@ -124,7 +142,12 @@ for r in scan:
         text['refs'].append(obj)
         c['keys'][obj]=r['path']
         if any(x in en for x in ('[date]','[adminname]','[admin name]')):text['template']=en
-    all_rows.append({'key':obj,'path':r['path'],'source':origin,'decision':kind,'id':decisions.get(en,('',''))[0],'term':r['term'],'en':en,'zh':zh})
+    entry=decisions.get(en,('',''))[0]
+    matches=[x for x in context if x['en']==en and r['path'].endswith(x['suffix'])]
+    if matches:
+        require(len(matches)==1,('ambiguous context',obj))
+        kind,entry,zh='context',matches[0]['id'],matches[0]['zh']
+    all_rows.append({'key':obj,'path':r['path'],'source':origin,'decision':kind,'id':entry,'term':r['term'],'en':en,'zh':zh})
 require(len(units)==len(seen)==4652,'incomplete TMP path set')
 stats['tmp_instances']=dict(audit)
 stats['surfaces']=dict(Counter(r['source'] for r in all_rows))

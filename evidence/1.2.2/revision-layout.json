@@ -1,0 +1,50 @@
+{
+  "profiles": {
+    "layoutpagesShip2": {
+      "cards": 6,
+      "lines": 3,
+      "max_height": 65.53
+    },
+    "layoutShipplain2": {
+      "cards": 6,
+      "lines": 3,
+      "max_height": 65.53
+    },
+    "layoutpagesShip4": {
+      "cards": 6,
+      "lines": 3,
+      "max_height": 65.53
+    },
+    "layoutShipplain4": {
+      "cards": 6,
+      "lines": 3,
+      "max_height": 65.53
+    }
+  },
+  "pages": {
+    "evelyn": [
+      "就读院校|俄亥俄州立大学",
+      "现居加利福尼亚州伍德兰希尔斯",
+      "任职单位|未知"
+    ],
+    "eric": [
+      "就读院校|查普曼大学",
+      "任职单位|North Technologies"
+    ],
+    "business": [
+      "搜索企业名称或档案编号"
+    ],
+    "lookup": [
+      "请输入执业编号"
+    ],
+    "article": [
+      "Drill 学院学生 Simon Boyd 最后一次被人见到"
+    ],
+    "shadow": [
+      "终极阴影练习"
+    ],
+    "therapyabout": [
+      "Hope Therapy Center是最棒的"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "attachment_sha256": "0dcfaeada752db01d586dc9f05b788f915f2773bc3a426d66c33d489f1bf67cd",
+  "previous_markdown_sha256": "8000de0f8b176a9976a69afab361411276e3fb6f882b62fb11df601519ce5505",
+  "markdown_sha256": "5d7d19856accdd560a8e1cb8d07eb2d35123cb6d4e1b9ad9a9df8ea7071abaa3",
+  "original_ids": 3035,
+  "original_bilingual_rows": 3470,
+  "revised_ids": 65,
+  "unchanged_ids": 2970,
+  "changes": {
+    "display": 2,
+    "extra": 5,
+    "i2": 6,
+    "tmp": 50,
+    "ui": 1,
+    "yarn": 1
+  },
+  "corrected_school_names": {
+    "tmp:382": [
+      "俄亥俄州立就读院校",
+      "俄亥俄州立大学"
+    ],
+    "tmp:421": [
+      "查普曼就读院校",
+      "查普曼大学"
+    ]
+  },
+  "added_contexts": [
+    "context:restart_button",
+    "context:restart_title"
+  ],
+  "final_ids": 3037,
+  "source_text_changes": 0,
+  "subtitle_changes": 0,
+  "changed_object_paths": 0,
+  "catalog_sha256": "23bcd86f3f930b3f2dffaced126b3b6275510aa2a1e7eb92b610873dafb3c421",
+  "version": "0.2.1"
+}

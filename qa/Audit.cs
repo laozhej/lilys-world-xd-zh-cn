@@ -64,6 +64,14 @@ public sealed partial class Probe
             else
             {
                 var proc=(ITextPreprocessor)Activator.CreateInstance(engine,System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance,null,new object[]{t},null);
+                if(key=="sharedassets2.assets:5170")
+                {
+                    Assert("invitation-private",!StreamerModeManager.ResolveAdminNameEnabled() &&
+                        proc.PreprocessText(en)==zh.Replace("[admin name]","Stephen"));
+                    Assert("invitation-name",proc.PreprocessText(en.Replace("[admin name]","QA_01"))==
+                        zh.Replace("[admin name]","QA_01"));
+                    zh=zh.Replace("[admin name]","Stephen");
+                }
                 state=proc.PreprocessText(t.text)==zh?"prefab":"miss";
             }
             counts[state]=counts.TryGetValue(state,out int n)?n+1:1;
@@ -74,6 +82,13 @@ public sealed partial class Probe
     }
     void DynamicTest()
     {
+        var restart=All<TextMeshProUGUI>().Where(x=>x.text=="Restart").ToArray();
+        foreach(var kind in new[]{"FakeSettingsParent","Quiz"})
+        {
+            var buttons=restart.Where(x=>PathOf(x).Contains("/"+kind+"/")).ToArray();
+            var caption=kind=="Quiz"?"重新开始":"重启";
+            Assert("restart-"+kind,buttons.Length>0 && buttons.All(x=>x.textPreprocessor?.PreprocessText(x.text)==caption));
+        }
         var t=All<TextMeshProUGUI>().First(x=>x.textPreprocessor!=null && x.name=="AboutAlexDesc");
         string[] samples={"Score: 123", "<s>Grab paints.</s>", "1234p (Native)", "<b>OPERATING SYSTEM:</b> Windows\n<b>SESSION LENGTH:</b> 02:03:04\n<b>LOCAL TIME:</b> 11:12\n\n<b>Status:</b> Active\n<b>YOU ARE BEING OBSERVED</b>"};
         foreach(string s in samples)

@@ -7,7 +7,7 @@ os.chdir(root)
 src=Path('installer')
 work=Path('out/setup')
 work.mkdir(parents=True,exist_ok=True)
-version='1.2.0'
+version='0.2.1'
 name=f'LilyCN-{version}-Setup'
 release=Path('release')
 release.mkdir(exist_ok=True)
@@ -53,8 +53,9 @@ def prepare():
     loader=Path('.private/deps/BepInEx_win_x64_5.4.23.6.zip')
     if not loader.exists():loader=release/('LilyCN-'+version)/'payload'/loader.name
     assert sha(loader)=='6c57a714a892efb4e9e1fef63d608a3391f30ec984031c465404e4ee381a0755'
-    report=json.loads(Path('evidence/results.json').read_text(encoding='utf8'))
-    assert report['total_assertions']>=210
+    report=json.loads((Path('evidence')/version/'results.json').read_text(encoding='utf8'))
+    assert report['version']==version and report['total_assertions']>=300
+    assert len(report['runs'])>=20 and all(report['runs'][mode]['assertions']>=45 for mode in ('proofShip2','proofplain2'))
     tested=report['sha256'];assert len(tested)==6
     with zipfile.ZipFile(work/'bundle.zip','w') as z:
         for n,digest in sorted(tested.items()):
