@@ -157,6 +157,18 @@ public sealed partial class Probe : BaseUnityPlugin
                     if(close)close.onClick.Invoke();
                 }
             }
+            if(test=="visualMac0212"){
+                if(LocalizationManager.CurrentLanguage!=Plugin.Chinese){Switch(Plugin.Chinese);yield return new WaitForSecondsRealtime(.6f);}
+                yield return Guard("load",Explore(2));
+                var notice=All<Button>().FirstOrDefault(x=>x.name=="OKButton" && x.isActiveAndEnabled && PathOf(x).Contains("OpeningCanvas"));
+                if(notice){if(!RealClick(notice))notice.onClick.Invoke();yield return new WaitForSecondsRealtime(.7f);}
+                foreach(var obj in All<Transform>().Where(x=>x.name.StartsWith("Recyclebinparent",StringComparison.OrdinalIgnoreCase)))obj.gameObject.SetActive(false);
+                yield return new WaitForSecondsRealtime(.5f);
+                Assert("clear-overlay",All<Transform>().All(x=>!x.name.StartsWith("Recyclebinparent",StringComparison.OrdinalIgnoreCase)||!x.gameObject.activeInHierarchy));
+                yield return Shot("desktop");
+                yield return Guard("contacts",ContactProof());
+                yield return Guard("chat",DialogueTest(2,true));
+            }
             if(test.StartsWith("faces"))yield return Guard("fonts",FontRoute());
             if(test.StartsWith("proof"))yield return Guard("proof",ProofRoute());
             if(test.StartsWith("layout"))yield return Guard("layout",LayoutRoute(test[test.Length-1]-'0'));

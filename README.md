@@ -8,7 +8,7 @@
 
 ![汉化后的主桌面，图标下方使用单行中文名称](evidence/layoutpagesShip2-desktop.png)
 
-**macOS 版**使用独立的 `Lily CN.app` 启动游戏，保持 Steam 已登录即可。请看 [Mac 版使用和验证范围](macos/README.md)。本版已验证 Mac 包签名和启动器，尚未在 Mac 游戏内实测。以下安装和卸载步骤适用于 Windows。
+**macOS 版**使用独立的 `Lily CN.app` 启动游戏，保持 Steam 已登录即可。请看 [Mac 版使用和验证范围](macos/README.md)。本版已在 Apple Silicon Mac 上用发布包实测游戏内中文显示，Intel Mac 未实测。以下安装和卸载步骤适用于 Windows。
 
 Windows 安装器适用于 Steam Windows x64 版 2.0，Unity 2022.3.62f2 Mono。运行包可离线安装，不需要 Python 或 .NET SDK。请保留原版游戏，通过 Steam 正常启动。
 
@@ -111,4 +111,4 @@ Windows 安装器会识别旧版。升级时保留存档与语言选项，退出
 
 安装器内置 BepInEx 5.4.23.6、插件、译文、三套字体子集和许可文本。遇到兼容的现有加载器会沿用。插件安装位置为 `BepInEx\plugins\LilyCN`。原始游戏程序集、场景和素材均不写回。点击“说明与许可”可查看使用说明和授权文本。
 
-`LilyCN-0.2.1-source.zip` 是单独的维护包，含源码、安装器工程、译文数据、校验工具及测试记录。本版测试摘要见 `evidence/0.2.1/`。新版截图单独放在 `release/LilyCN-0.2.1-实机截图/`，打开 `index.html` 可以逐项对照。维护包与校对文档含大量剧情和谜题剧透，仅供本地交接，请勿公开上传。
+`LilyCN-0.2.1-source.zip` 是单独的维护包，含源码、安装器工程、译文数据、校验工具及测试记录。本版测试摘要见 `evidence/0.2.1/`，Mac 实测摘要见 `macos/evidence/0.2.1/`。新版截图单独放在 `release/LilyCN-0.2.1-实机截图/`，打开 `index.html` 可以逐项对照。维护包与校对文档含大量剧情和谜题剧透，仅供本地交接，请勿公开上传。

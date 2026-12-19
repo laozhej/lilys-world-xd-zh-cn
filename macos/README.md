@@ -19,7 +19,29 @@
 
 [下载 macOS 安装包](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.2.1/LilyCN-0.2.1-macOS.zip) · [校验值](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.2.1/LilyCN-0.2.1-macOS.sha256) · [构建记录](evidence/package-0.2.1.json)
 
-本版使用 Mac 专用的 BepInEx Unity.Mono 793 和 `LILY_MAC` 编译选项，在 Windows 上引用同版游戏的托管接口交叉编译插件。核对了旧版 Mac 插件依赖与新增游戏接口。启动器在 [GitHub Actions 的 macOS 环境](https://github.com/laozhej/lilys-world-xd-zh-cn/actions/runs/50236192224) 中编译和临时签名，解压后检查了两个架构、签名、版本、运行文件及错误目录提示。构建环境没有安装游戏，未验证 0.2.1 在 Mac 上的实际游玩。
+本版使用 Mac 专用的 BepInEx Unity.Mono 793 和 `LILY_MAC` 编译选项，在 Windows 上引用同版游戏的托管接口交叉编译插件。核对了旧版 Mac 插件依赖与新增游戏接口。启动器在 [GitHub Actions 的 macOS 环境](https://github.com/laozhej/lilys-world-xd-zh-cn/actions/runs/50236192224) 中编译和临时签名，解压后检查了两个架构、签名、版本、运行文件及错误目录提示。构建环境没有安装游戏。游戏内验证见下一节。
+
+## 0.2.1 实测记录
+
+![0.2.1 游戏桌面实机截图](evidence/0.2.1/desktop.jpg)
+
+2026-12-18 在 macOS 27.3、Apple Silicon arm64 上实测。测试对象是已发布的 `LilyCN-0.2.1-macOS.zip`，其安装包、插件和译文摘要均与[构建记录](evidence/package-0.2.1.json)一致。实际测试用签名完好的独立副本和测试存档。共 14 轮、317 项检查通过，失败为 0，共有 116 张截图。另用发布包中的 Lily CN.app 分别以两种字体模式启动到主菜单。记录见[机器可读结果](evidence/0.2.1/results.json)。
+
+| 项目 | 已核对的范围 |
+|---|---|
+| 语言 | 开始页与重置页的按钮，保存英语后重启，两个主场景的中文和英文 |
+| 对话 | 两个主场景分别逐行查表 739 行和 199 行，无错行。抽测选项、自动回复和 SecLink 气泡 |
+| 字幕与媒体 | 13 个视频播放器、6 类语音播放器、电话留言，以及计算器和控制台动画 |
+| 本版修订 | 默认和普通字体各 58 项：直播设置、警告、复习指南、便笺、联系人、收件箱日期列、录音、日记、聊天日期、常见问题和会员页。另含画展邀请函、控制台 .net 及“重启”“重新开始” |
+| 字体与排版 | 1,972 个预热字符，7 个画面的字形完整性和三套装饰字体。两处桌面 24 个单行标签、4,202 个文字样本无截断，人物资料卡均为三行 |
+| 原生消息 | 5 条 TextEdit 文案的中英结果。测试探针阻止 Apple Events，不请求自动化权限 |
+| 测试后核对 | 游戏签名、8 个关键文件和 6 个运行文件摘要，系统偏好已恢复，正式存档未变 |
+
+![即时通讯中的中文对话](evidence/0.2.1/chat.jpg)
+
+截图复核一轮只在测试副本中隐藏了挡住桌面的回收站窗口，测试插件为 `qa/Probe.cs` 中的 `visualMac0212` 模式，汉化插件与正式包相同。另有[联系人](evidence/0.2.1/contacts.jpg)和[人物资料卡](evidence/0.2.1/evelyn.jpg)截图。截图含剧情和谜题剧透。
+
+不代表完整通关。未在 Intel Mac 上实测，未自动操作启动器的图形界面和文件选择器。探针禁止触发摄像头、TextEdit 控制和成就写入，正式补丁保留原版行为。运行 `python -X utf8 macos/report_021.py` 可由本目录的记录重建 `release/macos/LilyCN-0.2.1-实测报告.html`，原报告按此方法逐字节复现。
 
 ## 0.2.0（原标 1.2.0）实测记录
 
@@ -69,7 +91,7 @@ python3 macos/release.py
 "$(cat out/mac/app-path.txt)/Contents/MacOS/LilyCN" --check
 ```
 
-包及 SHA-256 校验文件输出到 `release/macos/`。`release.py` 核对启动器和插件的版本、压缩包内容、运行文件摘要、权限和译文条数。公开版本号为 0.2.1，内部构建号从 120 递增至 121。编译器、压缩库或签名变化会改变摘要。新构建需要重新验收。`macos/report.py` 仅用于复现归档的 1.2.0 实测报告。
+包及 SHA-256 校验文件输出到 `release/macos/`。`release.py` 核对启动器和插件的版本、压缩包内容、运行文件摘要、权限和译文条数。公开版本号为 0.2.1，内部构建号从 120 递增至 121。编译器、压缩库或签名变化会改变摘要。新构建需要重新验收。`macos/report.py` 仅用于复现归档的 1.2.0 实测报告，`macos/report_021.py` 用于 0.2.1。
 
 ### 在 Windows 上交叉编译托管插件
 
