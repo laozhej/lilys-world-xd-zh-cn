@@ -1,4 +1,4 @@
-param([string]$Mode='poc',[int]$Timeout=150)
+param([string]$Mode='poc',[int]$Timeout=150,[switch]$Windowed)
 $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $PSScriptRoot
 $test=Join-Path $root '.private\test\game'
@@ -52,7 +52,10 @@ if($Mode.StartsWith('layoutpages')){
     Copy-Item -LiteralPath "$root\qa\pages2.txt","$root\qa\pages4.txt" -Destination $checks -Force
 }
 Set-Content -LiteralPath "$checks\mode.txt" -Value $Mode -Encoding ascii
-$p=Start-Process -FilePath "$test\lily's world XD.exe" -WorkingDirectory $test -WindowStyle Hidden -ArgumentList "-batchmode -screen-fullscreen 0 -screen-width 1280 -screen-height 720 -silent-crashes -logFile checks\$Mode-player.log" -PassThru
+# -Windowed is only for real keyboard checks (qa/keys.ps1): batch mode has no window to receive keys.
+$batch=if($Windowed){''}else{'-batchmode '}
+$style=if($Windowed){'Normal'}else{'Hidden'}
+$p=Start-Process -FilePath "$test\lily's world XD.exe" -WorkingDirectory $test -WindowStyle $style -ArgumentList "$batch-screen-fullscreen 0 -screen-width 1280 -screen-height 720 -silent-crashes -logFile checks\$Mode-player.log" -PassThru
 "Test PID $($p.Id) $Mode"
 if (!$p.WaitForExit($Timeout*1000)){ throw 'Timeout. Check player log.' }
 "Exit $($p.ExitCode)"

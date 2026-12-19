@@ -8,8 +8,8 @@ $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $PSScriptRoot
 $manifest=Import-Csv -LiteralPath "$root\.private\baseline\files.csv"
 if($manifest.Count -ne 246){throw 'Unexpected baseline'}
-$record="$root\.private\installed-control-022.json"
-$result="$root\out\qa022\baseline-check.json"
+$record="$root\.private\installed-control-030.json"
+$result="$root\out\qa030\baseline-check.json"
 $saves=Join-Path ([Environment]::GetFolderPath('UserProfile')) "AppData\LocalLow\SonderingEmily\lily's world XD"
 $originals=[ordered]@{}
 foreach($file in $manifest){

@@ -1,4 +1,4 @@
-param([string[]]$Modes=@('proofShip2','proofplain2','layoutpagesShip2','layoutpagesShip4','layoutShipplain2','layoutShipplain4','layoutMore2','qaShip2','qaShip4','qaShip3','qaShip5','qaShip-en2','qaShip-en4','storeEnglish','pocShipRestart','pocShip','focusShip2','facesY2K','facesenglish','facesplain','feedback2','feedback4','feedbackplain2','feedbackplain4'))
+param([string[]]$Modes=@('proofShip2','proofplain2','layoutpagesShip2','layoutpagesShip4','layoutShipplain2','layoutShipplain4','layoutMore2','qaShip2','qaShip4','qaShip3','qaShip5','qaShip-en2','qaShip-en4','storeEnglish','pocShipRestart','pocShip','focusShip2','facesY2K','facesenglish','facesplain','feedback2','feedback4','feedbackplain2','feedbackplain4','keys2','keys4'))
 $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $PSScriptRoot
 $game=Join-Path $root '.private\test\game'

@@ -6,7 +6,7 @@ import hashlib,os,shutil,json,csv,re
 base=Path(__file__).resolve().parents[1]
 os.chdir(base)
 ck=base/'.private/test/game/checks'
-version='0.2.2'
+version='0.3.0'
 out=base/'evidence'/version
 shots=base/'release'/f'LilyCN-{version}-实机截图'
 out.mkdir(exist_ok=True,parents=True)
@@ -14,6 +14,8 @@ shots.mkdir(exist_ok=True,parents=True)
 modes=['qaShip3','focusShip2','qaShip2','qaShip4','qaShip5','qaShip-en2','qaShip-en4','pocShipRestart','pocShip','facesY2K','facesenglish','facesplain']
 modes+=['layoutShipplain2','layoutShipplain4','layoutpagesShip2','layoutpagesShip4','storeEnglish','layoutMore2']
 modes+=['proofShip2','proofplain2','feedback2','feedback4','feedbackplain2','feedbackplain4']
+# 0.3.0 in-game language keys: simulated key steps in two scenes, then real key messages.
+modes+=['keys2','keys4','keysreal2']
 def lines(p):return p.read_text(encoding='utf-8-sig',errors='replace').splitlines()
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 tested={n:digest(Path('out')/n) for n in ('LilyCN.dll','zh-CN.json')}
@@ -38,6 +40,17 @@ for mode in modes:
                   'task-notes-switch','handles-aligned','inbox-date-column','voice-title-0','voice-title-1',
                   'voice-switch-0','voice-switch-1','music-original','diary-title','date-zh-CN',
                   'date-en-US','date-fr-FR','date-now','date-en','faq-gap','member-email-again'}
+        assert required.issubset({x.split()[1] for x in assertions}), mode
+    if mode in ('keys2','keys4'):
+        required={'keys-listener','keys-boot-peek','keys-button-during-peek','keys-button-kept','keys-survives-load',
+                  'keys-peek','keys-peek-display','keys-switch-ignored-while-peeking','keys-release','keys-timing',
+                  'keys-switch-english','keys-switch-chinese','keys-focus-loss','keys-rapid','keys-rapid-switch',
+                  'page-peek','page-release'}
+        if mode=='keys2':required|={'chat-history-bubble','chat-peek','chat-release','chat-history-round-trip',
+                                    'chat-arrived-during-peek','seclink-peek','seclink-release'}
+        assert required.issubset({x.split()[1] for x in assertions}), mode
+    if mode=='keysreal2':
+        required={'real-listener','real-peek-down','real-peek-up','real-switch-en','real-switch-cn'}
         assert required.issubset({x.split()[1] for x in assertions}), mode
     assert any('PROBE END' in line for line in bep)
     fail=[x for x in bep+plain if re.search(r'^\[Error\s+:|^\[Fatal\s+:|^\w+Exception:|Failed to register command|was not found in the .*font asset|unable to add the character|Can not play a disabled audio|unhandled exception',x,re.I)]
@@ -71,7 +84,7 @@ report=lines(Path('out/installer-report.log'))
 assert version in report[0] and all(s.startswith('PASS ') for s in report[1:])
 assert any('Clean uninstall restored isolated baseline (246 file hashes)' in s for s in report)
 shutil.copyfile('out/installer-report.log',out/'installer-report.log')
-control=Path('out/qa022/baseline-check.json')
+control=Path('out/qa030/baseline-check.json')
 saved=json.loads(control.read_text(encoding='utf-8-sig'))
 assert saved['installedPatchUnchanged'] and saved['languageUnchanged'] and not saved['changedSaveFiles']
 assert saved['originalFiles']==246 and not saved['changedFiles']
@@ -148,6 +161,10 @@ for page in ['bin','archive','result','music','career']:snapshots.append('layout
 for shot in ['quizwarning','surgery','flavor-door','rage-5','past-2','past-4','visdev-0','learned-1','llfaq','business','job-0','paper-2']:
     snapshots.append('feedback2-'+shot)
 snapshots.append('feedback4-seraphine')
+for shot in ['cn','peek','switch-en','page-cn','page-peek','page-back','chat-cn','chat-peek','chat-back','seclink-cn','seclink-peek']:
+    snapshots.append('keys2-'+shot)
+for shot in ['page-cn','page-peek']:snapshots.append('keys4-'+shot)
+snapshots.append('keysreal2-real-peek')
 (out/'layout-audit.json').write_text(json.dumps(layout,ensure_ascii=False,indent=1),encoding='utf-8')
 preview=Path('tools/preview.html').read_text(encoding='utf-8').replace('1.2.0',version)
 (shots/'preview.html').write_text(preview,encoding='utf-8')

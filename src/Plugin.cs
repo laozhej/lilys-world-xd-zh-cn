@@ -39,7 +39,7 @@ namespace LilyCN
         public AnswerRow[] answers {get;set;}
     }
 
-    [BepInPlugin(Id, "Lily CN", "0.2.2")]
+    [BepInPlugin(Id, "Lily CN", "0.3.0")]
 #if !LILY_MAC
     [BepInProcess("lily's world XD.exe")]
 #endif
@@ -61,6 +61,7 @@ namespace LilyCN
     }
     // The player may destroy the BepInEx object before the splash loads. No frame
     // callbacks, coroutines, or other state depend on that object's lifetime.
+    // The language keys run on their own hidden object, recreated on scene load.
     internal static class Runtime
     {
         internal static ManualLogSource Log;
@@ -182,11 +183,31 @@ namespace LilyCN
         static void AfterButton(SetLanguage __instance)
         {
             if(!Ready || LocalizationManager.CurrentLanguage!=__instance._Language) return;
-            PlayerPrefs.SetString("I2 Language",__instance._Language);
-            PlayerPrefs.Save();
+            Remember(__instance._Language);
+            // Refresh runs from OnLocalizeEvent after I2 has rewritten its labels.
+            // Refreshing earlier picks fonts from the old text (see Apply).
             LocalizationManager.LocalizeAll(true);
-            Refresh();
             Log.LogInfo("SetLanguage applied: "+__instance._Language);
+        }
+        static void Remember(string language)
+        {
+            PlayerPrefs.SetString("I2 Language",language);
+            PlayerPrefs.Save();
+            LanguageKeys.Saved();
+        }
+        // The in-game keys use the same I2 call as the game's buttons. A peek
+        // passes remember=false, so I2 and PlayerPrefs keep the saved choice.
+        // I2 localizes on the next frame and then raises OnLocalizeEvent, which
+        // runs Refresh. Refreshing here instead would choose period fonts from
+        // the previous language's text (the browser title lost its pixel face).
+        internal static void Apply(string language,bool remember)
+        {
+            if(!Ready || source==null)return;
+            int i=source.GetLanguageIndex(language);
+            if(i<0)return;
+            LocalizationManager.SetLanguageAndCode(language,source.mLanguages[i].Code,remember,true);
+            if(remember)Remember(language);
+            Log.LogInfo($"Language key: {language} {(remember?"saved":LanguageKeys.Peeking?"peek":"restored")}");
         }
         static void Refresh()
         {
@@ -196,6 +217,7 @@ namespace LilyCN
             if(lang==lastLanguage)return;
             lastLanguage=lang;
             Safe("Yarn language",YarnBridge.Sync);
+            Safe("chat language",YarnBridge.Bubbles);
             Safe("display language",Display.Refresh);
         }
         internal static void Safe(string label,Action f)
@@ -206,6 +228,7 @@ namespace LilyCN
         {
             if(!Ready || !LocalizationManager.Sources.Contains(source)) Safe("I2",Initialize);
             if(!Ready)return;
+            Safe("language keys",LanguageKeys.Ensure);
             if(scene.buildIndex==1 || scene.buildIndex==5)
             {
                 foreach(var b in Components<SetLanguage>().Where(b=>b.gameObject.scene==scene))

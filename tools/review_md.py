@@ -141,13 +141,15 @@ def write_markdown(rows):
     lines = [
         "# lily’s world XD　英中翻译对照",
         '',
-        f"简体中文补丁 0.2.2　·　{len(rows):,} 条记录　·　**含完整剧情、谜题线索和结局剧透**",
+        f"简体中文补丁 0.3.0　·　{len(rows):,} 条记录　·　**含完整剧情、谜题线索和结局剧透**",
+        '',
+        '0.3.0 增加游戏内语言键（F7 切换，按住 F8 临时查看另一种语言），没有改动译文。下方的反馈条目和改译来自 0.2.2。',
         '',
         '先看[截图对应条目](#focus)，或从[目录](#contents)跳到具体界面。按 Ctrl+F 可以查原文、译文或编号。',
         '',
         '可在最后一栏填写建议，或直接发来编号和改法。例如 \x60i2:157 → 复习指南\x60。长对话按消息拆行，编号后的“第 3 行”可用于定位。修改本文档不会改动游戏。',
         '',
-        '<a id="focus"></a>', '', '## 玩家反馈对应条目', '',
+        '<a id="focus"></a>', '', '## 0.2.2 玩家反馈对应条目', '',
         '| 反馈 | 英文或界面 | 本版处理 | 对照位置 |', '|---|---|---|---|',
     ]
     def find(en):
@@ -171,8 +173,8 @@ def write_markdown(rows):
         assert all(k in index for k, label in links)
         lines.append(f'| {no} | {item} | {change} | '+ ' · '.join(link(k, label) for k, label in links) + ' |')
     lines.extend([
-        '', '### 本轮改译', '',
-        f'本轮修订了 {len(changes)} 条原有文案，另新增 {sum(bool(r["added"]) for r in rows)} 条。搜“改译”或“新增”可逐条核对。',
+        '', '### 0.2.2 改译', '',
+        f'0.2.2 修订了 {len(changes)} 条原有文案，另新增 {sum(bool(r["added"]) for r in rows)} 条。搜“改译”或“新增”可逐条核对。',
         '', '| 编号 | 英文 | 0.2.1 | 0.2.2 |', '|---|---|---|---|',
     ])
     for r in changes:
@@ -243,7 +245,7 @@ def export(rows):
     body = write_markdown(rows)
     # Regenerating a catalog must not destroy comments made in the reader's copy.
     source = Path('docs/英中对照.md')
-    target = Path('release/LilyCN-0.2.2-英中对照.md')
+    target = Path('release/LilyCN-0.3.0-英中对照.md')
     target.parent.mkdir(exist_ok=True)
     def signed(text):
         digest = hashlib.sha256(text.encode('utf-8')).hexdigest()

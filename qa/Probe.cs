@@ -174,6 +174,8 @@ public sealed partial class Probe : BaseUnityPlugin
             if(test.StartsWith("layout"))yield return Guard("layout",LayoutRoute(test[test.Length-1]-'0'));
             if(test.StartsWith("feedback"))yield return Guard("feedback",FeedbackRoute(test[test.Length-1]-'0'));
             if(test.StartsWith("focus"))yield return Guard("focus",Focus(test[test.Length-1]-'0'));
+            if(test.StartsWith("keysreal"))yield return Guard("realkeys",RealKeys(test[test.Length-1]-'0'));
+            else if(test.StartsWith("keys"))yield return Guard("keys",KeysRoute(test[test.Length-1]-'0'));
             if(test=="stockFaces"){
                 yield return Guard("stock",Explore(2));
                 var ok=All<Button>().FirstOrDefault(x=>x.name=="OKButton"&&x.isActiveAndEnabled && PathOf(x).Contains("OpeningCanvas"));

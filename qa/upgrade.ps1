@@ -3,12 +3,12 @@ $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $PSScriptRoot
 $qa=Join-Path $root '.private\installQA'
 $game=Join-Path $qa 'game'
-$snapshot=Join-Path $qa ('v022-'+[guid]::NewGuid().ToString('N'))
+$snapshot=Join-Path $qa ('v030-'+[guid]::NewGuid().ToString('N'))
 if((Get-Content -LiteralPath (Join-Path $game "lily's world XD_Data\app.info"))[0] -ne 'LilyCN_Test_02'){throw 'Use a fresh isolated QA copy'}
 $marker=Join-Path $game 'BepInEx\plugins\LilyCN\install.json'
 if(Test-Path -LiteralPath $marker){throw 'Not a fresh QA copy'}
 $log=Join-Path $root 'out\installer-report.log'
-$target='0.2.2'
+$target='0.3.0'
 Set-Content -LiteralPath $log -Value "Windows PowerShell 5.1   Lily CN $target   isolated Steam Windows Mono 2.0" -Encoding utf8
 function Write-LilyCheck([string]$msg){
     Add-Content -LiteralPath $log -Value "PASS $msg" -Encoding utf8
@@ -41,7 +41,7 @@ $initial=Get-LilyDirectoryState
 if($initial.Count -ne 246){throw 'Expected 246 stock files in isolated copy'}
 Invoke-LilyCase '1.1.0' 'Install'
 $firstBackup=(Get-Content -LiteralPath $marker -Raw | ConvertFrom-Json).backup
-foreach($prior in '1.1.0','1.2.0','1.2.1','1.2.2','0.2.1'){
+foreach($prior in '1.1.0','1.2.0','1.2.1','1.2.2','0.2.1','0.2.2'){
     if($prior -ne '1.1.0'){Invoke-LilyCase $prior 'Update'}
     Test-LilyPayload $prior
     Invoke-LilyCase $target 'Verify'
@@ -55,7 +55,7 @@ foreach($prior in '1.1.0','1.2.0','1.2.1','1.2.2','0.2.1'){
 }
 Invoke-LilyCase $target 'Update'
 if((Get-Content -LiteralPath $marker -Raw | ConvertFrom-Json).initialBackup -ne $firstBackup){throw 'Lost first backup'}
-Write-LilyCheck 'Five consecutive updates retained original backup'
+Write-LilyCheck 'Six consecutive updates retained original backup'
 Invoke-LilyCase $target 'Uninstall'
 Test-LilyState $initial 'Uninstall after consecutive updates'
 Invoke-LilyCase $target 'Install'

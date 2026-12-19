@@ -138,7 +138,7 @@ namespace LilySetup
             if(action==Operation.Uninstall || action==Operation.UndoUpdate)
                 return RemoveOrUndo(info,action,markerHash,progress,ct);
             bool update=action==Operation.Update;
-            if(update && !info.CanUpdate)throw new IOException("仅 0.1.1、0.2.0、0.2.1 和内测版 1.2.1、1.2.2 可直接升级。已是最新版时请校验安装。");
+            if(update && !info.CanUpdate)throw new IOException("仅 0.1.1、0.2.0、0.2.1、0.2.2 和内测版 1.2.1、1.2.2 可直接升级。已是最新版时请校验安装。");
             if(!update){
                 var pluginDir=Child(root,Plugins.TrimEnd('\\'));
                 if(Directory.Exists(pluginDir) && Directory.EnumerateFileSystemEntries(pluginDir).Any(p=>!Equal.Equals(Path.GetFileName(p),"plain-fonts.txt")))

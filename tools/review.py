@@ -17,7 +17,7 @@ edits=load('data/layout.json')
 previous_revisions=load('data/revisions.json')
 revisions021=load('data/revisions-0.2.1.json')
 revisions=load('data/revisions-0.2.2.json')
-version='0.2.2'
+version='0.3.0'
 # Rows that exist only since this version, shown as new rather than revised.
 added_rows=('ui:inspect_door','ui:inspect_window','ui:inspect_polaroid','context:faq_button')
 added_notes={'ui:inspect_door':'房间物品说明。原版通过模板读取文字，0.2.1 未接入中文。',

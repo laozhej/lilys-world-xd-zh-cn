@@ -2,17 +2,25 @@
 
 ## 版本编号
 
-原标 1.0.0、1.1.0、1.2.0 分别对应公开版 0.1.0、0.1.1、0.2.0。为保证旧安装记录与校验值仍有效，历史文件的文件名、DLL 及日志保留原标。1.2.1 和 1.2.2 为 0.2.1 校对时使用的内测编号。本版为 0.2.2，Windows 安装器可从 0.2.1 直接升级。安装器按已知插件摘要和实际发布顺序判断升级与回退，不能用版本号数值比较替代。
+原标 1.0.0、1.1.0、1.2.0 分别对应公开版 0.1.0、0.1.1、0.2.0。为保证旧安装记录与校验值仍有效，历史文件的文件名、DLL 及日志保留原标。1.2.1 和 1.2.2 为 0.2.1 校对时使用的内测编号。本版为 0.3.0，Windows 安装器可从 0.2.2 直接升级。安装器按已知插件摘要和实际发布顺序判断升级与回退，不能用版本号数值比较替代。
 
 ## 图形安装器
 
-`installer/` 包含 WPF 界面、Steam 和存档路径识别、备份、文件事务和许可说明。目标是 .NET Framework 4.7.2 和 Windows x64，按当前用户权限运行。安装器直接读取经过校验的内嵌资源，不需要外部 payload。游戏版本仍为 2.0，本次补丁版本为 0.2.2。
+`installer/` 包含 WPF 界面、Steam 和存档路径识别、备份、文件事务和许可说明。目标是 .NET Framework 4.7.2 和 Windows x64，按当前用户权限运行。安装器直接读取经过校验的内嵌资源，不需要外部 payload。游戏版本仍为 2.0，本次补丁版本为 0.3.0。
 
-先按下文构建插件及译文，并在本机准备 .NET Framework 4.7.2 参考程序集。运行 `python -X utf8 tools/setup.py`，生成 `out/setup/LilyCN-0.2.2-Setup.exe`。脚本核验运行文件与 `evidence/0.2.2/results.json` 中的六个 SHA-256，加入原版加载器 ZIP、说明和许可文件，生成像素图标并由 Roslyn 编译。构建安装器不需要联网。
+先按下文构建插件及译文，并在本机准备 .NET Framework 4.7.2 参考程序集。运行 `python -X utf8 tools/setup.py`，生成 `out/setup/LilyCN-0.3.0-Setup.exe`。脚本核验运行文件与 `evidence/0.3.0/results.json` 中的六个 SHA-256，加入原版加载器 ZIP、说明和许可文件，生成像素图标并由 Roslyn 编译。构建安装器不需要联网。
 
 安装器可接受 `--game`、`--saves`、`--backup` 或 `--action` 设置初始窗口。可选 CMD 快捷方式传入操作名，实际写操作始终需要在窗口中确认。自动识别读取 Steam 注册表、libraryfolders.vdf、appmanifest_3195580.acf、常用游戏库和 LocalAppDataLow。不会搜索整个磁盘。版本校验使用 EXE 和主程序集摘要。游戏目录、默认存档目录、手选 .es3 与备份均使用本地绝对路径。
 
-回归入口为 `qa/installer/test.ps1`。需要 246 文件原始基线、原标 1.1.0、1.2.0、内测版 1.2.1、1.2.2 和 0.2.1 的命令行安装包、可用的图形桌面、已安装 0.2.1 的本机安装以及默认 Saves 路径。`LILY_GAME` 指向该安装，只做识别和只读校验。安装、撤销和卸载仅针对工作区模拟目录和完整副本。小型模拟目录复用相同的游戏 EXE、app.info 和主程序集，不启动游戏。测试执行后的 SHA-256 及检查名保存在 `evidence/0.2.2/setup-tests.json`。重新运行 `python -X utf8 tools/package.py` 时必须与已验收的安装器摘要匹配。只需构建维护用的旧版脚本和散装文件时使用 `--stage`。
+回归入口为 `qa/installer/test.ps1`。需要 246 文件原始基线、原标 1.1.0、1.2.0、内测版 1.2.1、1.2.2、0.2.1 和 0.2.2 的命令行安装包、可用的图形桌面、已安装 0.2.2 的本机安装以及默认 Saves 路径。`LILY_GAME` 指向该安装，只做识别和只读校验。安装、撤销和卸载仅针对工作区模拟目录和完整副本。小型模拟目录复用相同的游戏 EXE、app.info 和主程序集，不启动游戏。测试执行后的 SHA-256 及检查名保存在 `evidence/0.3.0/setup-tests.json`。重新运行 `python -X utf8 tools/package.py` 时必须与已验收的安装器摘要匹配。只需构建维护用的旧版脚本和散装文件时使用 `--stage`。
+
+## 0.3.0 游戏内语言键
+
+- `src/LanguageKeys.cs` 在补丁就绪后挂一个隐藏的常驻对象（HideAndDontSave，每次场景加载时检查并重建），每帧读取旧版输入系统。F7 切换并保存语言，按住 F8 临时显示另一种语言，松开、失去焦点或对象销毁时恢复。按住 F8 时 F7 不生效；若此时点了开始界面的语言按钮，按钮的选择成为新的保存值，松开后不再撤回。游戏自己读取 F1（DebugConsole）、F9 和 F10（主场景里的 CodeAuditorOverlay），F2–F8 未被占用。F 键不产生 `Input.inputString` 字符，所以不会进入输入框或谜题答案。DebugConsole 的解锁动画用 `Input.anyKeyDown` 跳过，按 F7/F8 同样会跳过。
+- 切换走 `Runtime.Apply`，与游戏语言按钮一样调用 `LocalizationManager.SetLanguageAndCode`。临时显示传 `RememberLanguage=false`，不写 PlayerPrefs，退出游戏时不需要恢复。`Refresh` 只由 I2 的 `OnLocalizeEvent` 触发：I2 下一帧改写完自己的文字后才选点阵、手写等装饰字体。之前语言按钮在 I2 改写前就刷新，浏览器标题“浏览器”往返一次后会丢失点阵字；这个时序问题在开始界面看不出来，游戏内切换才暴露。
+- `YarnBridge.Bubbles` 在语言变化时重画已送达的聊天气泡和待选回复。气泡上的 `ChatMessageData` 保存行 ID，游戏自己从存档恢复聊天记录时也用它。插件按运行时送达（去掉角色名）和存档恢复（只去掉 Me:/Them:）两种格式、两种语言生成候选文字，只替换与其中之一完全相同的气泡。玩家答案、提示和被改写过的文字保持不变。`ChatMessage.text` 不改，所以存档里的聊天记录保持送达时的文字。聊天行都没有变量替换。Steam 好友聊天用 `ChatDialogueView`，不保存行 ID，不在此列。
+- 0.3.0 未改译文，`zh-CN.json` 和三套字体与 0.2.2 逐字节相同，只有 `LilyCN.dll` 变化。`tools/review.py` 仍以 `data/revisions-0.2.2.json` 为改译来源，对照表标为 0.3.0，开头注明未改译文，改译和反馈条目注明来自 0.2.2。没有另建空的 `revisions-0.3.0.json`。
+- 安装器按插件摘要 `8e5f63eb…` 识别 0.2.2，可直接升级。`qa/upgrade.ps1` 依次从 1.1.0、1.2.0、1.2.1、1.2.2、0.2.1、0.2.2 升级并撤销，`qa/installer/test.ps1` 新增 `upgrade022`。
 
 ## 0.2.2 玩家反馈修订
 
@@ -44,7 +52,7 @@
 
 ## 文件定位
 
-- `src/Plugin.cs` 负责 I2、语言按钮、启动偏好、TMP 字体、控制台语言判断。首场景前原始插件挂载对象可能被 Unity 销毁，生命周期由静态事件和 Harmony 回调维持。
+- `src/Plugin.cs` 负责 I2、语言按钮、启动偏好、TMP 字体、控制台语言判断。首场景前原始插件挂载对象可能被 Unity 销毁，生命周期由静态事件和 Harmony 回调维持。游戏内语言键另用 `src/LanguageKeys.cs` 自己创建的隐藏对象。
 - `src/PeriodFonts.cs` 按实际字体家族、对象路径和语言选择点阵、手写或装饰字体。只在指定标签上为原版西文字体配对中文回退，不向全局回退列表插入装饰字体。已有配对的网页克隆共用同一个字体资源。原版使用 Noto 的语言按钮直接采用点阵字。
 - `src/YarnBridge.cs` 按项目与行 ID 增加运行时简中表。仅在查表时将实际项目名中空格去掉，以匹配交接表 `PhoneChatProgram`。英文用原 provider 的 en-US 与 baseLocalization。缺行回退英文。未修改编译程序、元数据、变量、选项 ID 或原始 .yarn 文件。
 - `src/Subtitles.cs` 处理场景、语音信箱及六类代码字幕。场景记录以类别、场景、path ID 分组。Unity 运行时没有直接给出序列化 path ID，插件按同场景、条数、逐行时间和英文 SHA-256 找唯一匹配对象。代码字幕以类名、时间和英文摘要绑定，VoiceNotePlayer 读取三套数组，另五类读取 AudioClip 字典。VoicePlayIris 单音轨的空第二轨登记增加边界检查。
@@ -117,6 +125,11 @@ python -X utf8 tools\package.py --stage
 .\qa\run.ps1 -Mode pocShipRestart
 .\qa\run.ps1 -Mode pocShip
 .\qa\run.ps1 -Mode focusShip2
+.\qa\run.ps1 -Mode keys2
+.\qa\run.ps1 -Mode keys4
+.\qa\keys.ps1
 ```
+
+`keys2`、`keys4` 暂停按键监听，用 `LanguageKeys.Step` 逐帧模拟按键，比较按住 F8 前后每个可见文字的内容、字体、实际字号和文本框。`keys2` 另测手机聊天气泡和待选回复。批处理模式没有窗口，收不到键盘，所以 `qa/keys.ps1` 用 `run.ps1 -Windowed` 以窗口方式启动副本，向游戏窗口投递 F7、F8 的按键消息。投递消息不占用桌面键盘，但游戏窗口会在屏幕上出现约一分钟。整站扫描 `feedbackpagesscan2/4` 需要 `-Timeout 600`，`regression.ps1` 不传这个参数，要单独运行。
 
 验收会调用 Unity UI 事件、按索引进入场景、切换游戏内部网页状态并播放媒体，自动退出。每次先归档上次的测试存档，以免重置菜单重定向影响其他用例。语言偏好跨进程保留。测试结果写到副本的 `checks` 子目录。请检查 `*-assert.log`、`*-bep.log`、`*-player.log` 和 PNG，特别注意 `FAIL`、`Exception`、`PROBE END` 以及是否真实渲染。独立安装和回滚另用一份隔离副本，安装后通过 `qa/smoke.ps1` 只加载正式插件。原版对照用例使用 `stockEn`，不加载正式插件。`qa/poc.py` 是最初 5 条试验用的历史数据生成脚本，不能用于正式构建。

@@ -25,7 +25,7 @@ PAGES = [
 
 
 def build(checks, dest, report):
-    versions = {'proofShip2':'0.2.2','proofPrevious2':'1.2.0','proofplain2':'0.2.2'}
+    versions = {'proofShip2':'0.3.0','proofPrevious2':'1.2.0','proofplain2':'0.3.0'}
     meta = {}
     dest.mkdir(parents=True,exist_ok=True)
     for mode, version in versions.items():

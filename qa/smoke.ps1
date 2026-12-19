@@ -20,6 +20,6 @@ if(!$p.WaitForExit(12000)){throw 'Close failed'}
 "Smoke exit $($p.ExitCode)"
 Copy-Item -LiteralPath "$test\BepInEx\LogOutput.log" -Destination "$test\..\release-test.log" -Force
 Get-Content "$test\..\release-test.log" -Tail 12
-if(!(Select-String -LiteralPath "$test\..\release-test.log" -SimpleMatch 'Loading [Lily CN 0.2.2]' -Quiet)){throw 'Expected Lily CN 0.2.2'}
+if(!(Select-String -LiteralPath "$test\..\release-test.log" -SimpleMatch 'Loading [Lily CN 0.3.0]' -Quiet)){throw 'Expected Lily CN 0.3.0'}
 Select-String -Path "$test\..\smoke.log" -Pattern 'Exception:|not found in the|Error  :|Failed to register'
 if($p.ExitCode -ne 0 -or !(Select-String -Path "$test\..\release-test.log" -Pattern 'scene=1 language=' -Quiet)){throw 'Smoke did not reach menu'}
