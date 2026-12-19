@@ -169,6 +169,23 @@ for r in read('data/dynamic.csv'):
     c['ui'][r['id']]={'en':r['en'],'zh':r['zh'],'scope':r['scope']}
 stats['dynamic']=len(c['ui'])-stats['ui']-stats['hints']
 require(not unverified,('unknown layout edits',unverified))
+# Extra Chinese words accepted by typed puzzles. Chat keys must be words from
+# the game's own SetCorrectAnswers/StripForCorrectAnswers lists.
+yarn_lists={'chat':set(),'strip':set()}
+for n in (4411,4412,4413,4414):
+    program=bytes.fromhex(json.loads((src/f'yarnproject_{n}.json').read_text(encoding='utf-8'))['compiledYarnProgram']).decode('utf-8','replace')
+    for cmd,words in re.findall(r'(SetCorrectAnswers|StripForCorrectAnswers) "([^"]*)"',program):
+        yarn_lists['chat' if cmd=='SetCorrectAnswers' else 'strip'].update(w.strip().lower() for w in words.split(',') if w.strip())
+c['answers']=[]
+answer_ids=set()
+for r in read('data/answers.csv'):
+    aliases=[a.strip() for a in r['zh'].split('|') if a.strip()]
+    require(r['id'] not in answer_ids and r['scope'] in ('chat','strip','login','help') and r['en'].strip() and aliases,('answer',r['id']))
+    require(all(re.search(r'\w',a) and '[' not in a and ',' not in a for a in aliases),('answer alias',r['id']))
+    if r['scope'] in yarn_lists:require(r['en'].strip().lower() in yarn_lists[r['scope']],('answer not in game list',r['id']))
+    answer_ids.add(r['id'])
+    c['answers'].append({'scope':r['scope'],'en':r['en'].strip(),'zh':aliases})
+stats['answers']=len(c['answers'])
 def strings(o):
     if isinstance(o,str):yield o
     elif isinstance(o,list):

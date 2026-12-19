@@ -4,7 +4,7 @@
     "english": 303,
     "unchanged": 77
   },
-  "contexts": 10,
+  "contexts": 11,
   "yarn": {
     "SeclinkChat": 199,
     "SteamChatProject": 8,
@@ -39,15 +39,16 @@
     "final": 15
   },
   "tmp_bound": 4426,
-  "ui": 168,
+  "ui": 171,
   "hints": 9,
   "dynamic": 7,
-  "warm_chars": 1972,
+  "answers": 34,
+  "warm_chars": 1982,
   "checks": {
-    "reviewed_breaks_removed": 106,
+    "reviewed_breaks_removed": 105,
     "rich_tags": 4980,
-    "linebreaks": 1726,
+    "linebreaks": 1727,
     "protected": 86
   },
-  "json_sha256": "23bcd86f3f930b3f2dffaced126b3b6275510aa2a1e7eb92b610873dafb3c421"
+  "json_sha256": "4ee2a6b89b02c4cfc65858532a37a93ff4b654a0789412981497b5226631154d"
 }

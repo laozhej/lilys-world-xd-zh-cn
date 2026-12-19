@@ -195,9 +195,10 @@ if($Action -in @('Update','UndoUpdate')){
             '49BB0B7069755606E0063BC20E91F68DD5DCDD7E4C2ADCE018069EE58E958CE7' # 0.2.0 (original label 1.2.0)
             '7BCB91B2186E62327B848B1435566D6F4C938C1AEFFB135545C5E395932A7F91' # 1.2.1
             'E9F2EBF5ACDCA6902599F0EBDC72AF9BD01E29BBD40A7D4330BD10CB80FF3B05' # 1.2.2
+            '824F7F2C8619E926BD5E850F51C041E9FA7F58AC3631F523244262BFD11BCCF0' # 0.2.1
         )
         if((Get-LilyHash "$root\$dest\LilyCN.dll") -notin $supported){
-            throw '仅支持从未改动的 0.1.1（原标 1.1.0）、0.2.0（原标 1.2.0）或内测版 1.2.1、1.2.2 更新到 0.2.1。请检查安装版本。'
+            throw '仅支持从未改动的 0.1.1（原标 1.1.0）、0.2.0（原标 1.2.0）、0.2.1 或内测版 1.2.1、1.2.2 更新到 0.2.2。请检查安装版本。'
         }
         $bundle=Get-Content -LiteralPath "$pkg\hashes.json" -Encoding UTF8 -Raw | ConvertFrom-Json
     }
@@ -218,7 +219,7 @@ if($Action -in @('Update','UndoUpdate')){
         $record[0].sha=$hash
     }
     if(!$undo){
-        $snap=Join-Path $BackupRoot ((Get-Date -Format 'yyyyMMdd-HHmmss-')+[Guid]::NewGuid().ToString('N').Substring(0,8)+'-before-0.2.1')
+        $snap=Join-Path $BackupRoot ((Get-Date -Format 'yyyyMMdd-HHmmss-')+[Guid]::NewGuid().ToString('N').Substring(0,8)+'-before-0.2.2')
         Write-Host "正在备份并核验当前游戏、补丁、存档及偏好到 $snap"
         [void][IO.Directory]::CreateDirectory($snap)
         Write-LilySnapshot $snap
@@ -264,7 +265,7 @@ if($Action -in @('Update','UndoUpdate')){
         if((Get-LilyHash $f) -eq $c.before){Remove-Item -LiteralPath $f}
     }
     if($undo){Write-Host "已撤销升级，恢复旧版补丁。备份仍保留在 $backup"}
-    else{Write-Host "已更新至 0.2.1。原安装备份保留，升级前快照为 $snap"}
+    else{Write-Host "已更新至 0.2.2。原安装备份保留，升级前快照为 $snap"}
     return
 }
 $keepLoader=$false

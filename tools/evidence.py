@@ -6,14 +6,14 @@ import hashlib,os,shutil,json,csv,re
 base=Path(__file__).resolve().parents[1]
 os.chdir(base)
 ck=base/'.private/test/game/checks'
-version='0.2.1'
+version='0.2.2'
 out=base/'evidence'/version
 shots=base/'release'/f'LilyCN-{version}-实机截图'
 out.mkdir(exist_ok=True,parents=True)
 shots.mkdir(exist_ok=True,parents=True)
 modes=['qaShip3','focusShip2','qaShip2','qaShip4','qaShip5','qaShip-en2','qaShip-en4','pocShipRestart','pocShip','facesY2K','facesenglish','facesplain']
 modes+=['layoutShipplain2','layoutShipplain4','layoutpagesShip2','layoutpagesShip4','storeEnglish','layoutMore2']
-modes+=['proofShip2','proofplain2']
+modes+=['proofShip2','proofplain2','feedback2','feedback4','feedbackplain2','feedbackplain4']
 def lines(p):return p.read_text(encoding='utf-8-sig',errors='replace').splitlines()
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 tested={n:digest(Path('out')/n) for n in ('LilyCN.dll','zh-CN.json')}
@@ -71,7 +71,7 @@ report=lines(Path('out/installer-report.log'))
 assert version in report[0] and all(s.startswith('PASS ') for s in report[1:])
 assert any('Clean uninstall restored isolated baseline (246 file hashes)' in s for s in report)
 shutil.copyfile('out/installer-report.log',out/'installer-report.log')
-control=Path('out/qa021/baseline-check.json')
+control=Path('out/qa022/baseline-check.json')
 saved=json.loads(control.read_text(encoding='utf-8-sig'))
 assert saved['installedPatchUnchanged'] and saved['languageUnchanged'] and not saved['changedSaveFiles']
 assert saved['originalFiles']==246 and not saved['changedFiles']
@@ -144,6 +144,10 @@ for page,phrases in samples.items():
     snapshots.append(key)
 (out/'revision-layout.json').write_text(json.dumps(dict(profiles=profiles,pages=samples),ensure_ascii=False,indent=2),encoding='utf-8')
 for page in ['bin','archive','result','music','career']:snapshots.append('layoutMore2-'+page)
+# 0.2.2 player report: the same pages and popups after the fix.
+for shot in ['quizwarning','surgery','flavor-door','rage-5','past-2','past-4','visdev-0','learned-1','llfaq','business','job-0','paper-2']:
+    snapshots.append('feedback2-'+shot)
+snapshots.append('feedback4-seraphine')
 (out/'layout-audit.json').write_text(json.dumps(layout,ensure_ascii=False,indent=1),encoding='utf-8')
 preview=Path('tools/preview.html').read_text(encoding='utf-8').replace('1.2.0',version)
 (shots/'preview.html').write_text(preview,encoding='utf-8')

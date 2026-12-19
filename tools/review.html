@@ -82,7 +82,7 @@ footer{padding:14px 2px}
 </style>
 <main>
 <header>
-<div><h1><small><svg viewBox="0 0 13 11" aria-hidden="true"><path fill="currentColor" d="M1 1h1V0h3v1h1v1h1V1h1V0h3v1h1v1h1v3h-1v1h-1v1h-1v1H9v1H8v1H7v1H6v-1H5V9H4V8H3V7H2V6H1V5H0V2h1Z"/></svg>lily's world XD　/　Lily CN 0.2.1</small>英中对照与校对</h1>
+<div><h1><small><svg viewBox="0 0 13 11" aria-hidden="true"><path fill="currentColor" d="M1 1h1V0h3v1h1v1h1V1h1V0h3v1h1v1h1v3h-1v1h-1v1h-1v1H9v1H8v1H7v1H6v-1H5V9H4V8H3V7H2V6H1V5H0V2h1Z"/></svg>lily's world XD　/　Lily CN 0.2.2</small>英中对照与校对</h1>
 <p class="notice">含完整剧情与谜题剧透。按来源逐条对照，同一句可能用于多个场景。英文栏为空时，左列显示词条键。</p></div>
 <div class="actions"><button id="marked">已标记 0</button><button class="primary" id="export">导出反馈</button></div>
 </header>
@@ -123,7 +123,7 @@ document.querySelectorAll('.shotModes button').forEach((b,i,bs)=>b.onclick=()=>{
 const el=(tag,cls,text)=>{const e=document.createElement(tag);e.className=cls||'';if(text!=null)e.textContent=text;return e};
 const strip=v=>v.replace(/<\/?(?:b|i|s|u|align|size|color|font|link|mark|line-height|cspace|voffset|alpha|indent|nobr)(?:=[^<>]*)?>|\[\/?color(?:=[^\]]*)?\]|\*\*/gi,'');
 const view=s=>{s=$('raw').checked?s:strip(s);s=s.replace(/\u200b/g,'〔零宽空格〕');return $('whitespace').checked?s.replace(/\r\n|\n|\r/g,m=>m==='\r'?'␍\n':'↵\n').replace(/\t/g,'⇥ '):s};
-const storage='LilyCN:review:0.2.1';let notes=Object.create(null),page=1,filtered=[],term='',size=35;
+const storage='LilyCN:review:0.2.2';let notes=Object.create(null),page=1,filtered=[],term='',size=35;
 function warn(){$('saved').textContent='浏览器未允许保存，请在关闭此页之前导出反馈。'}
 try{const m=JSON.parse(localStorage.getItem(storage)||'{}');for(const r of data)if(m[r.id] && typeof m[r.id].note==='string')notes[r.id]=m[r.id]}catch{warn()}
 function counts(){
@@ -178,10 +178,10 @@ function appendRow(r){
  details.addEventListener('toggle',()=>{
   if(!details.open || details.children.length>1)return;
   if(r.note)details.append(el('p','note',r.note));
-  if(r.old)details.append(el('div','detailsLabel','内测版 1.2.1 中文'),el('p','raw',r.old));
+  if(r.old)details.append(el('div','detailsLabel','0.2.1 中文'),el('p','raw',r.old));
   const pair=el('div','rawPair');
   for(const k of ['en','zh']){
-   const sub=el('div');sub.append(el('div','detailsLabel',k==='zh'?'0.2.1 中文':r.mode==='英文栏为空'?'备用词条键':'英文原文'),el('p','raw',r[k]));pair.append(sub)
+   const sub=el('div');sub.append(el('div','detailsLabel',k==='zh'?'0.2.2 中文':r.mode==='英文栏为空'?'备用词条键':'英文原文'),el('p','raw',r[k]));pair.append(sub)
   }
   details.append(pair,el('div','detailsLabel','来源文件'),el('p','raw',r.file+'  '+r.id));
   if(r.term && r.en!==r.term)details.append(el('p','raw','I2 词条　'+r.term));
@@ -214,7 +214,7 @@ $('export').onclick=()=>{
  for(const r of data){const n=notes[r.id];if(n)csv.push([r.id,r.group,r.location,r.en,r.zh,n.note,n.star?'是':'否'])}
  const esc=s=>'"'+(/^\s*[=+@-]/.test(s)?"'":"")+s.replace(/"/g,'""')+'"';
  const url=URL.createObjectURL(new Blob(['\uFEFF',csv.map(row=>row.map(esc).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8;'}));
- const a=el('a');a.href=url;a.download='LilyCN-0.2.1-校对反馈.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000)
+ const a=el('a');a.href=url;a.download='LilyCN-0.2.2-校对反馈.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000)
 };
 render();
 </script></html>

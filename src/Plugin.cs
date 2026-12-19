@@ -36,9 +36,10 @@ namespace LilyCN
         public Dictionary<string,string> keys {get;set;}
         public Dictionary<string,UiRow> ui {get;set;}
         public ContextRow[] contexts {get;set;}
+        public AnswerRow[] answers {get;set;}
     }
 
-    [BepInPlugin(Id, "Lily CN", "0.2.1")]
+    [BepInPlugin(Id, "Lily CN", "0.2.2")]
 #if !LILY_MAC
     [BepInProcess("lily's world XD.exe")]
 #endif
@@ -115,6 +116,7 @@ namespace LilyCN
                 YarnBridge.Hook();
                 Subtitles.Hook();
                 Display.Hook();
+                Safe("answers",Answers.Hook);
                 LocalizationManager.OnLocalizeEvent+=Refresh;
                 SceneManager.sceneLoaded+=Scene;
                 Log.LogInfo($"Catalog I2={Data.i2.Count} Yarn={Data.yarn.Values.Sum(x=>x.Count)} subtitles={Data.subs.Values.Sum(x=>x.Length)} TMP paths={Data.keys.Count} UI={Data.ui.Count}");

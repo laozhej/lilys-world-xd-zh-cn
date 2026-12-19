@@ -9,3 +9,4 @@ music_secret,音乐播放器 · 第七首歌名,/MusicPlayerParent/Content/Songs
 music_selected,音乐播放器 · 正在播放,/MusicPlayerParent/Content/SelectedSongText,Secret,Secret,
 restart_title,电脑设置 · 重启标题,/FakeSettingsParent/White/Restart/Restarttitle,Restart,重启,
 restart_button,电脑设置 · 重启按钮,/FakeSettingsParent/White/Restart/restartbutton/Text (TMP),Restart,重启,
+faq_button,重新生活博客 · 左侧导航按钮,/LeftPanel/FAQButton/Text (TMP),FAQ,问答,

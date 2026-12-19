@@ -137,7 +137,9 @@ namespace LilyCN
         }
         static void Flavor(ref string text)
         {
-            if(Runtime.IsCN && text!=null && ui.TryGetValue(text,out string translated))text=translated;
+            if(!Runtime.IsCN || text==null)return;
+            // Some templates end with a stray line break; the box shows the text as is.
+            if(ui.TryGetValue(text,out string translated) || ui.TryGetValue(text.Trim(),out translated))text=translated;
         }
         static void Journal(ref JournalController.LilyMessage m)
         {

@@ -2,17 +2,27 @@
 
 ## 版本编号
 
-原标 1.0.0、1.1.0、1.2.0 分别对应公开版 0.1.0、0.1.1、0.2.0。为保证旧安装记录与校验值仍有效，历史文件的文件名、DLL 及日志保留原标。1.2.1 和 1.2.2 为本次校对使用的内测编号。本版统一使用 0.2.1。安装器按已知插件摘要和实际发布顺序判断升级与回退，不能用版本号数值比较替代。
+原标 1.0.0、1.1.0、1.2.0 分别对应公开版 0.1.0、0.1.1、0.2.0。为保证旧安装记录与校验值仍有效，历史文件的文件名、DLL 及日志保留原标。1.2.1 和 1.2.2 为 0.2.1 校对时使用的内测编号。本版为 0.2.2，Windows 安装器可从 0.2.1 直接升级。安装器按已知插件摘要和实际发布顺序判断升级与回退，不能用版本号数值比较替代。
 
 ## 图形安装器
 
-`installer/` 包含 WPF 界面、Steam 和存档路径识别、备份、文件事务和许可说明。目标是 .NET Framework 4.7.2 和 Windows x64，按当前用户权限运行。安装器直接读取经过校验的内嵌资源，不需要外部 payload。游戏版本仍为 2.0，本次补丁版本为 0.2.1。
+`installer/` 包含 WPF 界面、Steam 和存档路径识别、备份、文件事务和许可说明。目标是 .NET Framework 4.7.2 和 Windows x64，按当前用户权限运行。安装器直接读取经过校验的内嵌资源，不需要外部 payload。游戏版本仍为 2.0，本次补丁版本为 0.2.2。
 
-先按下文构建插件及译文，并在本机准备 .NET Framework 4.7.2 参考程序集。运行 `python -X utf8 tools/setup.py`，生成 `out/setup/LilyCN-0.2.1-Setup.exe`。脚本核验运行文件与 `evidence/0.2.1/results.json` 中的六个 SHA-256，加入原版加载器 ZIP、说明和许可文件，生成像素图标并由 Roslyn 编译。构建安装器不需要联网。
+先按下文构建插件及译文，并在本机准备 .NET Framework 4.7.2 参考程序集。运行 `python -X utf8 tools/setup.py`，生成 `out/setup/LilyCN-0.2.2-Setup.exe`。脚本核验运行文件与 `evidence/0.2.2/results.json` 中的六个 SHA-256，加入原版加载器 ZIP、说明和许可文件，生成像素图标并由 Roslyn 编译。构建安装器不需要联网。
 
 安装器可接受 `--game`、`--saves`、`--backup` 或 `--action` 设置初始窗口。可选 CMD 快捷方式传入操作名，实际写操作始终需要在窗口中确认。自动识别读取 Steam 注册表、libraryfolders.vdf、appmanifest_3195580.acf、常用游戏库和 LocalAppDataLow。不会搜索整个磁盘。版本校验使用 EXE 和主程序集摘要。游戏目录、默认存档目录、手选 .es3 与备份均使用本地绝对路径。
 
-回归入口为 `qa/installer/test.ps1`。需要 246 文件原始基线、原标 1.1.0、1.2.0 和内测版 1.2.1、1.2.2 的命令行安装包、可用的图形桌面、已安装 0.2.0（原标 1.2.0）的本机安装以及默认 Saves 路径。`LILY_GAME` 指向该安装，只做识别和只读校验。安装、撤销和卸载仅针对工作区模拟目录和完整副本。小型模拟目录复用相同的游戏 EXE、app.info 和主程序集，不启动游戏。测试执行后的 SHA-256 及检查名保存在 `evidence/0.2.1/setup-tests.json`。重新运行 `python -X utf8 tools/package.py` 时必须与已验收的安装器摘要匹配。只需构建维护用的旧版脚本和散装文件时使用 `--stage`。
+回归入口为 `qa/installer/test.ps1`。需要 246 文件原始基线、原标 1.1.0、1.2.0、内测版 1.2.1、1.2.2 和 0.2.1 的命令行安装包、可用的图形桌面、已安装 0.2.1 的本机安装以及默认 Saves 路径。`LILY_GAME` 指向该安装，只做识别和只读校验。安装、撤销和卸载仅针对工作区模拟目录和完整副本。小型模拟目录复用相同的游戏 EXE、app.info 和主程序集，不启动游戏。测试执行后的 SHA-256 及检查名保存在 `evidence/0.2.2/setup-tests.json`。重新运行 `python -X utf8 tools/package.py` 时必须与已验收的安装器摘要匹配。只需构建维护用的旧版脚本和散装文件时使用 `--stage`。
+
+## 0.2.2 玩家反馈修订
+
+- `src/Answers.cs` 处理需要键入的谜题。原有英文答案全部照旧有效，判定只放宽、不收紧。聊天判定沿用游戏的整词规则，但把汉字当作词边界，并把全角字母数字和中文句号、顿号折成半角后比较，所以“答案是ohio吧”和“Ｏｈｉｏ”都能命中。纯英文输入的结果与原版逐字相同。
+- `data/answers.csv` 列出额外接受的中文说法，`tools/catalog.py` 写入 `zh-CN.json` 的 answers。scope 为 chat 的词在 `SetCorrectAnswers` 时并入关键词。strip 的词命中后按表中英文拼写写回 `$stripCorrectAnswer`，因为剧本按英文原词分支。login 用于网页密码、Lily 的挚友测试、开始界面密码和“你是怎么找到这台电脑的”。help 让“帮助”“提示”等等同于 help。catalog 会核对 chat 与 strip 的英文词确实出现在游戏剧本的答案表里。
+- 网页登录在原比较失败后再比一次：忽略空格和标点、折半角，并把“1968年4月8日”式日期转成月/日/年。“E.Tan”“e tan”“ＥＴＡＮ”因此等同于原表的 etan。
+- 房间物品说明由 FlavorTextBox 读取场景模板的原文，0.2.1 漏了门、窗和拍立得三条。`data/ui.csv` 新增这三条，匹配时也试去掉首尾空白的原文。
+- `src/LabelLayout.cs` 为玩家截图中的网页和弹窗增加规则。中文行高取自后备字体，比原版英文行高，固定大小的文本框会向下溢出。规则只在中文下启用自动缩放，必要时加底边距，让正文停在下一张图片、分隔线、计数栏或标题上方。`Above()` 按图形实际位置量出这段距离，推文与职责列表不写死坐标。
+- `qa/Feedback.cs` 提供 feedback2、feedback4 两种验收模式（名称含 plain 时由 regression.ps1 改用普通字体）：直接调用游戏的判定函数核对答案、点开三处物品说明、逐屏截取反馈网页，并报告文字与文字、图片或所在面板的重叠。名称含 scan 的模式（如 feedbackpagesscan2）遍历场景内全部网页，先中文后英文各测一遍，只看中文独有的重叠。`qa/run.ps1` 新增 `-Timeout`，遍历时用 600 秒。
+- 本轮修订见 `data/revisions-0.2.2.json`，`tools/review.py` 把 0.2.1 的修订改作历史说明。
 
 ## 0.2.1 排版与校对
 
@@ -24,10 +34,10 @@
 - `data/display.csv` 收录游戏两段控制台内置文字和插件显示规则示例，用于校对。两段控制台命令来自游戏程序集，`src/Plugin.cs` 在播放前修正中文命令中的两个域名。只修改 CSV 不会改变控制台显示。运行 `python -X utf8 tools/review.py` 可核对目录、邮箱、全角成对符号、变量及标签，生成 `out/review.json` 和自带六张实机图的英中对照 HTML。附带的 evidence 已含全部六张图。
 - `tools/review_book.mjs` 读同一份 JSON，需 Node.js 与 @oai/artifact-tool。工作目录为项目根目录。Excel 表仅用于筛选和填写意见，长文分段共用编号，原始富文本以 HTML 详情为准。不得直接把校对表写回游戏。
 
-### 0.2.1 验收顺序
+### 验收顺序
 
-1. 先按下文构建译文和插件，检查新字是否需要重建字体子集，再用 `./tools/build.ps1 -TestProbe` 编译验收插件。运行 `python -X utf8 tools/package.py --stage` 暂存脚本和安装文件。正式游戏已安装 0.2.0（原标 1.2.0）时，用 `./qa/installed.ps1 -Phase Before -Game $env:LILY_GAME` 记录游戏、补丁、存档和语言偏好的摘要。测试期间保持正式游戏关闭。
-2. 备好隔离副本后运行 `./qa/regression.ps1`。每次启动记录实际加载的六个文件摘要。proofShip2 和 proofplain2 覆盖设置、警告、任务栏、联系人、日期、收件箱、录音和会员页。活动组件测量实际网格，非活动组件使用独立复制的文字样式。
+1. 先按下文构建译文和插件，检查新字是否需要重建字体子集，再用 `./tools/build.ps1 -TestProbe` 编译验收插件。运行 `python -X utf8 tools/package.py --stage` 暂存脚本和安装文件。正式游戏已安装上一版时，用 `./qa/installed.ps1 -Phase Before -Game $env:LILY_GAME` 记录游戏、补丁、存档和语言偏好的摘要。测试期间保持正式游戏关闭。
+2. 备好隔离副本后运行 `./qa/regression.ps1`。默认清单已含 feedback2、feedback4，以及在普通字体下运行的 feedbackplain2、feedbackplain4。每次启动记录实际加载的六个文件摘要。proofShip2 和 proofplain2 覆盖设置、警告、任务栏、联系人、日期、收件箱、录音和会员页。活动组件测量实际网格，非活动组件使用独立复制的文字样式。
 3. 另用 `./qa/run.ps1 -Mode proofPrevious2` 加载校验过的 1.2.0 文件，取得相同位置的基准截图。旧版不满足新检查的地方不计入新版通过数。保留 layoutBefore 对应的 1.1.0 历史桌面。
 4. 在 `.private/installQA/game` 另备 246 个文件的隔离副本，运行 `./qa/upgrade.ps1` 测试脚本升级、撤销、独立启动和卸载。用 `./qa/installed.ps1 -Phase After -Game $env:LILY_GAME` 复核正式游戏，运行 `python -X utf8 tools/evidence.py` 汇总。
 5. 运行 `./qa/installer/test.ps1`。通过后再次执行 After 核对，重新汇总证据，再依次运行 `python -X utf8 tools/review.py` 和 `python -X utf8 tools/package.py`。前者会优先嵌入本版截图，后者会比对通过 GUI 验收的 EXE 摘要。

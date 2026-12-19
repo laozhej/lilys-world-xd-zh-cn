@@ -15,7 +15,15 @@ def clean(s):
     return re.sub(r'</?(?:b|i|s|u|align|size|color|font|link|mark|line-height|cspace|voffset|alpha|indent|nobr)(?:=[^<>]*)?>|\[/?color(?:=[^\]]*)?\]','',s,flags=re.I).replace('**','')
 edits=load('data/layout.json')
 previous_revisions=load('data/revisions.json')
-revisions=load('data/revisions-0.2.1.json')
+revisions021=load('data/revisions-0.2.1.json')
+revisions=load('data/revisions-0.2.2.json')
+version='0.2.2'
+# Rows that exist only since this version, shown as new rather than revised.
+added_rows=('ui:inspect_door','ui:inspect_window','ui:inspect_polaroid','context:faq_button')
+added_notes={'ui:inspect_door':'房间物品说明。原版通过模板读取文字，0.2.1 未接入中文。',
+    'ui:inspect_window':'房间物品说明。原文末尾多一个换行，按去掉首尾空白后的原文匹配。',
+    'ui:inspect_polaroid':'房间物品说明。原版通过模板读取文字，0.2.1 未接入中文。',
+    'context:faq_button':'左侧导航按钮放不下四个字，会压到图标。按钮用“问答”，页面标题仍为“常见问题”。'}
 cat=load('out/zh-CN.json')
 i2=rows('data/i2.csv')
 source=rows('out/coverage.csv')
@@ -97,6 +105,8 @@ for file in ['tmp_0','tmp_450','tmp_820','extra','i2','ui','dynamic','hints','ya
         change=edits.get(k,{})
         revision=revisions.get(k,{})
         if revision:notes.append(revision['note']+'。')
+        elif k in added_notes:notes.append(added_notes[k])
+        elif k in revisions021:notes.append('0.2.1 校对修订，'+revisions021[k]['note']+'。')
         elif k in previous_revisions:notes.append('内测版 1.2.1 调整，'+previous_revisions[k]['note']+'。')
         elif change:notes.append('0.2.0 排版调整，'+change['note']+'。')
         if name!='display':
@@ -109,10 +119,11 @@ for file in ['tmp_0','tmp_450','tmp_820','extra','i2','ui','dynamic','hints','ya
         where=[x['key']+' '+x['path'] for x in refs]
         entry=dict(id=k,group='桌面图标' if location=='桌面图标' else names[name],location=location,mode=mode,
             en=e,zh=z,file=file+'.csv',note=' '.join(notes),refs=where,old=revision.get('previous',''),
-            added=k in ('context:restart_title','context:restart_button'),
+            added=k in added_rows,
             removed=len(change.get('remove',[])),term=r.get('term',''))
         pairs.append(entry)
-assert len(pairs)==len({v['id'] for v in pairs})==3027+len(context_rows)
+assert len(pairs)==len({v['id'] for v in pairs})==3030+len(context_rows)
+assert all(k in {v['id'] for v in pairs} for k in added_rows)
 assert set(revisions)=={v['id'] for v in pairs if v['old'] and v['old']!=v['zh']}
 assert sum(v['removed'] for v in pairs)==load('out/coverage.json')['checks']['reviewed_breaks_removed']
 first=['tmp:72','tmp:66','tmp:1018']
@@ -124,12 +135,12 @@ Path('out/review.json').write_text(data,encoding='utf-8')
 export_markdown(pairs)
 template=Path('tools/review.html')
 if template.exists():
-    target=Path('release/LilyCN-0.2.1-英中对照.html')
+    target=Path(f'release/LilyCN-{version}-英中对照.html')
     target.parent.mkdir(exist_ok=True)
     html=template.read_text(encoding='utf-8')
     assert html.count('__LILY_ROWS__')==1
     pictures={}
-    shots=Path('release/LilyCN-0.2.1-实机截图')
+    shots=Path(f'release/LilyCN-{version}-实机截图')
     if not (shots/'layoutpagesShip4-english.png').exists():shots=Path('evidence')
     for scene in ('2','4'):
         pictures[scene]=[base64.b64encode((shots/(p+scene+'-'+k+'.png')).read_bytes()).decode('ascii')

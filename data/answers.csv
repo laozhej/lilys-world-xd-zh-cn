@@ -1,0 +1,35 @@
+﻿id,scope,en,zh,note
+chat.mom,chat,mom,妈妈|母亲|老妈|她妈|家长,Lily 为什么搬家；Mei Han 是谁
+chat.radiant,chat,radiant,光明之路|光明之道,Lily 为什么搬家
+chat.cult,chat,cult,邪教|教派|膜拜团体,Lily 为什么搬家
+chat.therapist,chat,therapist,心理治疗师|治疗师|心理医生|心理咨询,Lily 为什么搬家
+chat.commune,chat,commune,公社,Lily 为什么搬家
+chat.religion,chat,religion,宗教|信教,Lily 为什么搬家
+chat.retreat,chat,retreat,静修,Lily 为什么搬家
+chat.email,chat,email,邮箱|邮件|电邮|电子邮件|邮址,联系 Melanie 的方式
+chat.parent,chat,parent,家长|父母|韩太太|韩女士|韩阿姨,可疑的心理治疗师
+chat.ohio,chat,ohio,俄亥俄,计算器显示的地名
+chat.liposuction,chat,liposuction,吸脂|抽脂,登录诊所后看到的文件
+chat.aftercare,chat,aftercare,术后护理|护理须知,登录诊所后看到的文件
+chat.postop,chat,post-op,术后|手术后|注意事项|须知,登录诊所后看到的文件
+chat.evelyn,chat,evelyn,伊芙琳|伊夫林|伊芙林|艾芙琳|伊夫琳,E. Tan 的全名
+chat.calabasas,chat,calabasas,卡拉巴萨斯|卡拉巴萨|卡拉巴沙斯,静修营所在城市
+chat.blacklight,chat,black light,紫外线灯|紫外灯|紫外线|紫光灯|黑光灯|黑光|验钞灯|UV灯,秘密文件夹里的线索
+strip.number,strip,number,数字|号码,博客里的怪字符
+strip.code,strip,code,密码|代码|编码|暗号,博客里的怪字符
+strip.symbol,strip,symbol,符号,博客里的怪字符
+strip.ohio,strip,ohio,俄亥俄,博客里的怪字符
+strip.calculator,strip,calculator,计算器,照片洞眼拼出的词
+strip.april8,strip,April 8,4月8日|4月8号|四月八日|四月八号,时间胶囊里的出生日期
+strip.maze,strip,maze,迷宫,秘密文件夹里的线索
+strip.teleportation,strip,teleportation,瞬间移动|瞬移|瞬间转移|心灵传送|传送,秘密文件夹里的线索
+strip.diet,strip,diet,饮食|节食|食谱,秘密文件夹里的线索
+strip.exercise,strip,exercise,运动|锻炼|健身,秘密文件夹里的线索
+login.kiterunner,login,the kite runner,追风筝的人,复习指南密码：Lily 最喜欢的书
+login.teleportation,login,teleportation,瞬间移动|瞬移|瞬间转移|心灵传送|传送,秘密文件夹密码：Lily 想要的超能力
+login.spoonbuddy,login,spoon buddy,勺子搭档|勺子伙伴,Lily 的挚友测试第 1 题
+login.dancingqueen,login,dancing queen,舞会皇后|舞后|跳舞皇后,Lily 的挚友测试第 2 题
+login.cat,login,cat,猫|猫咪|小猫|喵,Lily 的挚友测试第 3 题；开始界面的密码
+login.trash,login,trash,垃圾|废品,你是怎么找到这台笔记本电脑的
+login.commune,login,four three five two one,四三五二一,公社知识测验
+help,help,help,帮助|提示|求助|帮忙|帮帮我|救命,向 Iris 要提示

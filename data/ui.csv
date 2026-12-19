@@ -179,3 +179,6 @@ display_native_1080,AspectRatioEnforcer.resolutionDropdown,1080p (Native),1080p�
 display_native_1440,AspectRatioEnforcer.resolutionDropdown,1440p (Native),1440p（原生）
 display_native_1800,AspectRatioEnforcer.resolutionDropdown,1800p (Native),1800p（原生）
 display_native_2160,AspectRatioEnforcer.resolutionDropdown,2160p (4K) (Native),2160p (4K)（原生）
+inspect_door,FlavorTextTrigger_UI.localizedTemplate,You're not ready to leave.,你还没准备好离开。
+inspect_window,FlavorTextTrigger_UI.localizedTemplate,You need to stay inside.,你必须待在屋里。
+inspect_polaroid,FlavorTextTrigger_UI.localizedTemplate,Smile!,笑一个！

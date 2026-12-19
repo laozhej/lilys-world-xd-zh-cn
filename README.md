@@ -1,20 +1,20 @@
-# lily's world XD 简体中文补丁 0.2.1
+# lily's world XD 简体中文补丁 0.2.2
 
-这是 [lily's world XD](https://store.steampowered.com/app/3195580/) 的非官方简体中文补丁。它为游戏菜单、桌面、聊天与剧情对话、日记、游戏内网页和影音字幕提供中文显示，支持中英切换。图形安装器能自动识别游戏和存档位置，并提供备份、校验、升级和卸载功能。
+这是 [lily's world XD](https://store.steampowered.com/app/3195580/) 的非官方简体中文补丁。它为游戏菜单、桌面、聊天与剧情对话、日记、游戏内网页和影音字幕提供中文显示，支持中英切换。需要打字作答的谜题仍以英文答案为准，同时识别常见的中文说法。图形安装器能自动识别游戏和存档位置，并提供备份、校验、升级和卸载功能。
 
-**[Windows 安装器](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.2.1/LilyCN-0.2.1-Setup.exe)** · **[macOS 安装包](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.2.1/LilyCN-0.2.1-macOS.zip)** · [更新说明与校验值](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/tag/v0.2.1)
+**[Windows 安装器](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.2.2/LilyCN-0.2.2-Setup.exe)** · **[macOS 安装包（0.2.1）](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.2.1/LilyCN-0.2.1-macOS.zip)** · [更新说明与校验值](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/tag/v0.2.2)
 
 请先通过 [Steam](https://store.steampowered.com/app/3195580/) 安装原版游戏。仓库不含游戏本体。源码、测试截图和校对资料含剧情与谜题剧透。
 
 ![汉化后的主桌面，图标下方使用单行中文名称](evidence/layoutpagesShip2-desktop.png)
 
-**macOS 版**使用独立的 `Lily CN.app` 启动游戏，保持 Steam 已登录即可。请看 [Mac 版使用和验证范围](macos/README.md)。本版已在 Apple Silicon Mac 上用发布包实测游戏内中文显示，Intel Mac 未实测。以下安装和卸载步骤适用于 Windows。
+**macOS 版**使用独立的 `Lily CN.app` 启动游戏，保持 Steam 已登录即可。请看 [Mac 版使用和验证范围](macos/README.md)。Mac 版目前仍为 0.2.1，已在 Apple Silicon Mac 上用发布包实测游戏内中文显示，Intel Mac 未实测。0.2.2 的修订尚未在 Mac 上构建和实测。以下安装和卸载步骤适用于 Windows。
 
 Windows 安装器适用于 Steam Windows x64 版 2.0，Unity 2022.3.62f2 Mono。运行包可离线安装，不需要 Python 或 .NET SDK。请保留原版游戏，通过 Steam 正常启动。
 
 ## 双击安装
 
-1. 退出游戏，双击 `LilyCN-0.2.1-Setup.exe`。单个 EXE 已包含所需文件。使用 `LilyCN-0.2.1.zip` 时请先解压，再运行其中同名 EXE。
+1. 退出游戏，双击 `LilyCN-0.2.2-Setup.exe`。单个 EXE 已包含所需文件。使用 `LilyCN-0.2.2.zip` 时请先解压，再运行其中同名 EXE。
 2. 检查自动识别出的游戏目录和存档目录。未找到时点击相应的“浏览…”，或将游戏 EXE、存档文件夹或 .es3 存档拖入对应输入框。若有多个候选，请选择正在使用的那一份。
 3. 确认备份位置，预留至少 4 GB，其他模组较多时需要更多空间。点击“安装补丁”或“更新补丁”，核对路径并确认。备份期间可以取消。写入文件时请勿强制关闭。
 4. 等待安装完成，通过 Steam 启动游戏。已保存英语时，可在开始菜单左下角点击 Chinese 切换到中文。
@@ -34,12 +34,33 @@ Windows 安装器会识别旧版。升级时保留存档与语言选项，退出
 
 | 公开版 | 旧包标注 | Windows 升级方式 |
 |---|---|---|
-| [0.1.0](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/tag/v0.1.0) | 1.0.0 | 先卸载旧补丁，再安装 0.2.1 |
+| [0.1.0](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/tag/v0.1.0) | 1.0.0 | 先卸载旧补丁，再安装 0.2.2 |
 | [0.1.1](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/tag/v0.1.1) | 1.1.0 | 点击“更新补丁” |
 | [0.2.0](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/tag/v0.2.0) | 1.2.0 | 点击“更新补丁” |
-| [0.2.1](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/tag/v0.2.1) | 当前版 | 已安装时可点击“校验安装” |
+| [0.2.1](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/tag/v0.2.1) | 0.2.1 | 点击“更新补丁” |
+| [0.2.2](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/tag/v0.2.2) | 当前版 | 已安装时可点击“校验安装” |
 
-原先的三个发布页已改用上述编号，旧附件保留原名与校验值。使用内测版 1.2.1 或 1.2.2 的用户也能直接升级至 0.2.1。
+原先的三个发布页已改用上述编号，旧附件保留原名与校验值。使用内测版 1.2.1 或 1.2.2 的用户也能直接升级至 0.2.2。
+
+## 0.2.2 玩家反馈修订
+
+根据玩家反馈修正谜题输入、三处未翻译的文字和网页排版。
+
+### 谜题输入
+
+- 需要打字作答的谜题仍以英文答案为准，原有英文答案全部有效。补丁另外识别常见的中文说法，例如回复 Iris 时写“吸脂”“卡拉巴萨斯”“紫外线灯”，或在 Lily 的挚友测试中填“猫”“勺子搭档”。完整列表见 [data/answers.csv](data/answers.csv)。
+- 全角字母数字、中文标点和多余空格不再导致答错。人物查询输入 E.Tan、E Tan 或 ＥＴａｎ 都能找到 E. Tan。诊所和 SecLink 登录也接受“1968年4月8日”“2003年3月25日”式的日期。
+- 聊天中汉字紧挨英文答案时也能识别，例如“答案是ohio”。输入“帮助”或“提示”与 help 相同。
+- 线索补出英文原词：术后须知标题为“吸脂（Liposuction）术后注意事项”，公司页和招聘页保留 Calabasas，Lily 的博文补出 spoon buddies。Iris 的求助提示末尾注明用英文关键词回答。
+
+### 未翻译的文字
+
+- 房间里门、窗户和拍立得的说明（You're not ready to leave.、You need to stay inside.、Smile!）现在显示中文。
+
+### 排版
+
+- 玩家截图中的 9 处重叠已修正：Iris 电子报的《谈谈愤怒》《我的过去》、作品集的“视觉开发”标题、5star 帖子《加入光明之路后，我学到了什么》、“这就是光明之路”弹窗、重新生活博客的左侧按钮、Holistic Living 企业信息和 Seraphine 页面的职责列表。正文只在中文下按原文框自动缩小，英语排版不变。左侧“常见问题”按钮改为“问答”，页面标题不变。
+- 另用整站扫描对比中英文，修正推文与转发栏、视频说明与点赞栏、浦东驻留计划、静修营日程、Life After Cults、会话终止提示和 Palster 个人资料按钮等处的重叠。“走出邪教 / 重拾健康”恢复为两行。
 
 ## 0.2.1 校对修订
 
@@ -64,9 +85,9 @@ Windows 安装器会识别旧版。升级时保留存档与语言选项，退出
 
 ## 英中校对（含剧透）
 
-运行 `python -X utf8 tools/review.py` 可从已构建的译文生成本地英中对照表，共 3,037 条记录。开头按截图列出对应条目，长聊天按消息拆开。可在“校对意见”栏填写建议，反馈时请保留编号。
+运行 `python -X utf8 tools/review.py` 可从已构建的译文生成本地英中对照表，共 3,041 条记录。开头按玩家反馈列出对应条目，长聊天按消息拆开。可在“校对意见”栏填写建议，反馈时请保留编号。
 
-本地构建的 `release/LilyCN-0.2.1-英中对照.html` 支持搜索英中词句、筛选本版改动和标记问题。点击“改动与出处”查看旧译、原始标签和出现位置。填写意见后可用“导出反馈”保留 CSV。浏览器本地保存可能受隐私模式或文件路径影响。以上文档不会自动改写游戏。
+本地构建的 `release/LilyCN-0.2.2-英中对照.html` 支持搜索英中词句、筛选本版改动和标记问题。点击“改动与出处”查看旧译、原始标签和出现位置。填写意见后可用“导出反馈”保留 CSV。浏览器本地保存可能受隐私模式或文件路径影响。以上文档不会自动改写游戏。
 
 旧版 [HTML](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.2.0/LilyCN-1.2.0-Review.html) 和 [Excel 校对表](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.2.0/LilyCN-1.2.0-Review.xlsx) 仅对应 0.2.0（原标 1.2.0）。
 
@@ -79,9 +100,9 @@ Windows 安装器会识别旧版。升级时保留存档与语言选项，退出
 
 ## 怎么确认
 
-- 打开 `BepInEx\LogOutput.log`，检查 `Loading [Lily CN 0.2.1]`、`I2 text=352/352` 和 `missing=0`。主场景加载后可看到各 Yarn 项目、字幕和场景编号。
+- 打开 `BepInEx\LogOutput.log`，检查 `Loading [Lily CN 0.2.2]`、`I2 text=352/352` 和 `missing=0`。主场景加载后可看到各 Yarn 项目、字幕和场景编号。
 - 开始界面应显示“直播模式设置”。点开设置和直播模式说明，检查文字与按钮有无重叠。来回切换后退出，重开检查是否记住选择。
-- 聊天中的名字、用户名、链接、歌曲、谜题字母和数字可能保留英文。需要键入答案时沿用游戏的英文关键词和原密码格式。输入 `help` 的提示已翻译。
+- 聊天中的名字、用户名、链接、歌曲、谜题字母和数字可能保留英文。需要键入答案时以游戏的英文关键词和原密码格式为准，常见的中文说法也能识别。输入 `help` 或“帮助”可以向 Iris 求助，提示已翻译。
 - 已显示的存档历史、玩家输入和图像内烘焙文字可能仍保留原文。已有档建议先另存，不要为切换语言重置进度。实测范围、发现的问题和未覆盖部分见[测试记录](docs/TESTS.md)。
 
 ## 卸载和恢复
@@ -111,4 +132,4 @@ Windows 安装器会识别旧版。升级时保留存档与语言选项，退出
 
 安装器内置 BepInEx 5.4.23.6、插件、译文、三套字体子集和许可文本。遇到兼容的现有加载器会沿用。插件安装位置为 `BepInEx\plugins\LilyCN`。原始游戏程序集、场景和素材均不写回。点击“说明与许可”可查看使用说明和授权文本。
 
-`LilyCN-0.2.1-source.zip` 是单独的维护包，含源码、安装器工程、译文数据、校验工具及测试记录。本版测试摘要见 `evidence/0.2.1/`，Mac 实测摘要见 `macos/evidence/0.2.1/`。新版截图单独放在 `release/LilyCN-0.2.1-实机截图/`，打开 `index.html` 可以逐项对照。维护包与校对文档含大量剧情和谜题剧透，仅供本地交接，请勿公开上传。
+`LilyCN-0.2.2-source.zip` 是单独的维护包，含源码、安装器工程、译文数据、校验工具及测试记录。本版测试摘要见 `evidence/0.2.2/`，Mac 版 0.2.1 的实测摘要见 `macos/evidence/0.2.1/`。新版截图单独放在 `release/LilyCN-0.2.2-实机截图/`，打开 `index.html` 可以逐项对照。维护包与校对文档含大量剧情和谜题剧透，仅供本地交接，请勿公开上传。

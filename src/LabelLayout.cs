@@ -39,6 +39,24 @@ namespace LilyCN
             target=new Vector4(half.x+offset.x,half.y-offset.y,half.x-offset.x,half.y+offset.y);
             align=TextAlignmentOptions.Center;
         }
+        // Bottom margin that keeps the text above an element drawn inside the
+        // lower part of its box, such as a tweet's counters or the next heading.
+        static float Above(TMP_Text t,Transform obstacle,float pad)
+        {
+            if(!obstacle)return 0;
+            var r=t.rectTransform;
+            float top=float.MinValue;
+            var c=new Vector3[4];
+            foreach(var g in obstacle.GetComponentsInChildren<Graphic>(true))
+            {
+                if(!g.gameObject.activeSelf || g==t)continue;
+                g.rectTransform.GetWorldCorners(c);
+                foreach(var p in c)top=Math.Max(top,r.InverseTransformPoint(p).y);
+            }
+            var box=r.rect;
+            if(top==float.MinValue || top<=box.yMin || top>=box.yMax-8)return 0;
+            return top+pad-box.yMin;
+        }
         internal static LabelLayout For(TMP_Text t,string path)
         {
             bool Ends(string tail)=>path.EndsWith(tail,StringComparison.Ordinal);
@@ -154,7 +172,13 @@ namespace LilyCN
                 t.rectTransform.rect.height>25 && t.transform.childCount>0)return Fit(24,20);
             if(Ends("/UpgigHome/white/CATCHphrase"))return Fit(45,35);
             if(Ends("/OffWhite/GameObject/Intro") && path.Contains("/IrisPortfolio/"))return Fit(44,35,false,true);
-            if(Ends("/IrisPortfolio/About/Intro"))return Fit(32,26,false);
+            if(Ends("/IrisPortfolio/About/Intro"))
+            {
+                // CJK glyphs rise above the Latin cap height into the heading.
+                var d=Fit(32,26,false);
+                d.target.y+=8;
+                return d;
+            }
             if(Ends("/TherapyHome/WhiteBg/GreenBG/Text (TMP)"))
             {
                 var d=Fit(30,24);
@@ -163,7 +187,12 @@ namespace LilyCN
             }
             if(path.Contains("/5StarReddit/") && Ends("/GameObject/Description") &&
                 (path.Contains("/5StarVent/Post")||path.Contains("/5StarRadiantPath/Post")))return Fit(16,13,false);
-            if(path.Contains("/MoreAboutAlexPanel/") && t.name=="AboutAlexDesc")return Fit(23,17,false);
+            if(path.Contains("/MoreAboutAlexPanel/") && t.name=="AboutAlexDesc")
+            {
+                var d=Fit(23,17,false);
+                d.target.y+=6;
+                return d;
+            }
             if(path.Contains("/IrisY2kBlog/") && path.Contains("/PinkPanel/") &&
                 (t.name=="Text (TMP)" || t.name=="Text (TMP) (1)"))return Fit(26,18,false);
             if(Ends("/GreyBanner/InternetHistoryText"))return Fit(34,28,true,true);
@@ -185,6 +214,90 @@ namespace LilyCN
             if(Ends("/PostOne/GameObject/Title") && path.Contains("/5StarVent/"))return Fit(27,22);
             if(Ends("/RealMinigameParent/Mingame7.5/Description") || Ends("/Mingame7.5/Comment") ||
                 Ends("/Mingame7.5/A few comments/Comment (1)"))return Fit(24,18);
+            // 0.2.2 player reports. Chinese paragraphs are taller than the English
+            // ones these fixed boxes were sized for. Where a box reaches under the
+            // next picture or divider, the bottom margin stops the text above it.
+            if(path.Contains("/IrisNewsletter") && path.Contains("/PostText/PostTExt"))
+            {
+                var d=Fit(20,16,false);
+                if(path.Contains("/PostTwo/") && t.name=="PostTExt (1)")d.target.w+=176;
+                if(path.Contains("/PostTwo/") && t.name=="PostTExt (2)")d.target.w+=182;
+                return d;
+            }
+            if(Ends("/IrisPortfolio/VisDev/ScrollParentNew Variant/NewScroll View/Viewport/Content/OffWhite/text"))
+            {
+                var d=Fit(35,26,false);
+                d.target.w+=31;
+                return d;
+            }
+            if(path.Contains("/5StarReddit/5StarRadiantPath") && Ends("/GameObject/Post/PostText"))return Fit(17,14,false);
+            if(Ends("/BusinessEntitySearch/HolisticLiving/Cream/Information"))return Fit(23,18,false);
+            if(Ends("/QuizWarning Parent/BeigeBG/Inside/Title"))return Fit(36,30);
+            if(Ends("/QuizWarning Parent/BeigeBG/Inside/Description"))
+            {
+                var d=Fit(25,21,false);
+                d.target.y+=10;
+                return d;
+            }
+            if(Ends("/Dutiestitle/desc (1)") && t.transform.parent && t.transform.parent.parent)
+            {
+                // Auto-sizing measures line boxes, which reach below the drawn
+                // glyphs. Letting the box overlap the heading's box by a few units
+                // still leaves the glyphs clear of the heading text.
+                float clear=Above(t,t.transform.parent.parent.Find("historytitle"),-9);
+                if(clear>0)
+                {
+                    var d=Fit(t.fontSize,14,false);
+                    d.target.w+=clear;
+                    return d;
+                }
+            }
+            // Tweets and video captions: keep the text clear of the counters row.
+            if(path.Contains("/Websitecontainer/Flutter/") && t.transform.parent &&
+               (t.name=="TweetText" || t.name=="Text" && t.transform.parent.name.Contains("Tweet")))
+            {
+                // A few units of overlap with the counters row box stay clear of the
+                // drawn icons. Shrinking every two-line tweet to avoid them looks worse.
+                float clear=Above(t,t.transform.parent.Find("Icons"),-3);
+                if(clear>0)
+                {
+                    float cap=t.enableAutoSizing?t.fontSizeMax:t.fontSize;
+                    var d=Fit(cap,Math.Max(13,cap-2),false);
+                    d.target.w+=clear;
+                    return d;
+                }
+            }
+            if(path.Contains("/TikTok/Loopster/") && (Ends("/Header/bio") || t.name=="Caption"))return Fit(20,15,false);
+            if(path.Contains("/IrisPortfolio/Pudong/") && Ends("/GameObject/Headers/Text (TMP)"))return Fit(36,28,false);
+            // Both schedule columns share one size so the two days line up.
+            if(path.Contains("/RetreatSchedule/RadiantPathtitle/desc"))return Fit(15.5f,15.5f,false);
+            if(Ends("/White/pink/cult desc"))return Fit(25,20,false);
+            // CJK glyphs reach lower than Latin ones on these single headings.
+            if((path.Contains("/CultLilyLogin/Panel/") || path.Contains("/WhitmoreLogin/Panel/")) && t.name.StartsWith("Text (TMP)",StringComparison.Ordinal))
+            {
+                var d=t.name=="Text (TMP) (1)"?Fit(40,34):Fit(25,21);
+                if(t.name=="Text (TMP) (1)")d.target.w+=8;else d.target.y+=6;
+                return d;
+            }
+            if(path.Contains("Palster") && Ends("/Profile button/Text (TMP)"))
+            {
+                var d=Fit(21,16,true,true);
+                d.target.x+=10;d.target.z+=4;
+                return d;
+            }
+            if(Ends("/About/Plaid/Text (TMP) (1)") && path.Contains("/IrisY2kBlog/"))return Fit(34,30,true,true);
+            if(Ends("/GameObject/Content/The Radiant Retreat"))
+            {
+                var d=Fit(36,32);
+                d.target.w+=8;
+                return d;
+            }
+            if(path.Contains("/TikTok/Loopster/") && Ends("/Black/Comments/Text (TMP)"))
+            {
+                var d=Fit(26,22);
+                d.target.w+=6;
+                return d;
+            }
             return null;
         }
         internal void Apply(TMP_Text t,bool chinese)

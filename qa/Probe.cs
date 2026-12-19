@@ -111,7 +111,7 @@ public sealed partial class Probe : BaseUnityPlugin
         }
         var cam=All<Canvas>().Where(c=>c.isActiveAndEnabled && c.isRootCanvas && c.worldCamera).Select(c=>c.worldCamera).FirstOrDefault()??Camera.main;
         if(cam==null){Logger.LogWarning("No camera");yield break;}
-        int width=test.StartsWith("proof")?2560:1280,height=width*9/16;
+        int width=test.StartsWith("proof")||test.StartsWith("feedback")?2560:1280,height=width*9/16;
         var target=RenderTexture.GetTemporary(width,height,24,RenderTextureFormat.ARGB32);
         var old=cam.targetTexture;
         cam.targetTexture=target;
@@ -172,6 +172,7 @@ public sealed partial class Probe : BaseUnityPlugin
             if(test.StartsWith("faces"))yield return Guard("fonts",FontRoute());
             if(test.StartsWith("proof"))yield return Guard("proof",ProofRoute());
             if(test.StartsWith("layout"))yield return Guard("layout",LayoutRoute(test[test.Length-1]-'0'));
+            if(test.StartsWith("feedback"))yield return Guard("feedback",FeedbackRoute(test[test.Length-1]-'0'));
             if(test.StartsWith("focus"))yield return Guard("focus",Focus(test[test.Length-1]-'0'));
             if(test=="stockFaces"){
                 yield return Guard("stock",Explore(2));

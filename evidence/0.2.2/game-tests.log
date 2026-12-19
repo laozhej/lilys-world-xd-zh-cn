@@ -1,0 +1,1100 @@
+﻿[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=qaShip3 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] PASS multi-atlas chars=1982 missing=0 textures=3 resources=14
+[Info   :Private QA] PASS I2 checked=352 code=zh-CN
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] TMP scene=3 processors=17 mapped-now=11
+[Info   :   Lily CN] scene=3 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] PASS scene-3 FinalScene
+[Info   :Private QA] Audit level3 cn=True 
+[Info   :Private QA] PASS credits 制作人员
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=focusShip2 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Keeping existing Yarn handler: wait
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn project=SteamChatProject inserted=8/8
+[Info   :   Lily CN] Yarn project=Phone Chat Program inserted=460/460
+[Info   :   Lily CN] Yarn project=AlexSeclink inserted=72/72
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :   Lily CN] Subtitles scene=2 video=109 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=2 processors=3645 mapped-now=2259
+[Info   :   Lily CN] scene=2 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] Audio settings: binding only assigned sliders
+[Info   :Private QA] PASS scene-2 Game
+[Info   :Private QA] Audit level2 cn=True direct=1394 unchanged=949
+[Info   :Private QA] PASS dial-error 无法识别该号码，请重试。
+[Info   :Private QA] PASS voicemail *电话回铃音*
+[Info   :Private QA] PASS vm-speech time=5.184 您好，这里是 Hope Therapy Center
+[Info   :   Lily CN] Subtitles VoiceNotePlayer filled=8/8
+[Info   :   Lily CN] Subtitles VoiceNotePlayer filled=8/8
+[Info   :   Lily CN] Subtitles VoiceNotePlayer filled=8/8
+[Info   :   Lily CN] Subtitles VoiceNotePlayer filled=8/8
+[Info   :Private QA] PASS voice-note-rows 8
+[Info   :Private QA] PASS audio-playing-VoiceNotePlayer time=0.41 text=嘿，Melanie，还好吗？
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=qaShip2 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] PASS multi-atlas chars=1982 missing=0 textures=3 resources=14
+[Info   :Private QA] PASS I2 checked=352 code=zh-CN
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Keeping existing Yarn handler: wait
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn project=SteamChatProject inserted=8/8
+[Info   :   Lily CN] Yarn project=Phone Chat Program inserted=460/460
+[Info   :   Lily CN] Yarn project=AlexSeclink inserted=72/72
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :   Lily CN] Subtitles scene=2 video=109 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=2 processors=3645 mapped-now=2259
+[Info   :   Lily CN] scene=2 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] Audio settings: binding only assigned sliders
+[Info   :Private QA] PASS scene-2 Game
+[Info   :Private QA] Audit level2 cn=True direct=1394 unchanged=949
+[Info   :Private QA] PASS Yarn-parse parsed=739 total=739
+[Info   :Private QA] PASS Yarn-lookup zh=True checked=739 wrong=0
+[Info   :   Lily CN] Keeping existing Yarn handler: showTypingIndicator
+[Info   :   Lily CN] Keeping existing Yarn handler: hideTypingIndicator
+[Info   :Private QA] PASS history-language 2003年12月15日|irislovesdogs: 嘿，干嘛呢？|lilypad89: 在看《追风筝的人》（the kite runner）:) 好好好好
+[Info   :Private QA] PASS PhoneChat-option 你知道这是谁的账号吗？
+[Info   :Private QA] Phone actual True irislovesdogs: 这种事你也拿来开玩笑？
+[Info   :Private QA] PASS PhoneChat-auto count=1 active=1
+[Info   :Private QA] PASS SecLink-bubble Alex: 嗨，Iris 让我来这个聊天室。你在吗？
+[Info   :Private QA] PASS video-cue final angry 嗨，Seraphine。
+[Info   :Private QA] PASS video-cue P6030250 *含糊的说话声*
+[Info   :Private QA] PASS video-cue iris tiktok 3 我最好的朋友在 2004 年失踪了。
+[Info   :Private QA] PASS video-cue junebug final video (1) “你居然给邪教打广告，我没法再支持你了。”
+[Info   :Private QA] PASS video-cue tiktok 1 我们 16 岁那年，我最好的朋友失踪了。
+[Info   :Private QA] PASS video-cue tiktok 2 有人去世了，大家都会来劝你节哀，
+[Info   :Private QA] PASS video-cue RadiantPathEditedTestimonial 嗨，我是 Kyle。
+[Info   :Private QA] PASS video-rows rows=109 players=7
+[Info   :Private QA] PASS video-playing time=0.33 text=嗨，Seraphine。
+[Info   :Private QA] PASS calculator-math 3
+[Info   :Private QA] PASS calculator-puzzle 俄亥俄州（Ohio）
+[Info   :   Lily CN] Skipped unassigned track buttons: 6
+[Info   :   Lily CN] Subtitles AudioPlayer filled=58/58
+[Info   :Private QA] PASS tracks-AudioPlayer 58/58
+[Info   :Private QA] PASS audio-playing-AudioPlayer time=0.17 text=[Lily] 嗯，就录在这儿吧。
+[Info   :   Lily CN] Skipped unassigned track buttons: 6
+[Info   :   Lily CN] Subtitles VoicePlay filled=44/44
+[Info   :Private QA] PASS tracks-VoicePlay 44/44
+[Info   :Private QA] PASS audio-playing-VoicePlay time=0.17 text=[Iris] 嘿，最近有啥新鲜的？
+[Info   :   Lily CN] Subtitles MeditationPlayer filled=7/7
+[Info   :Private QA] PASS tracks-MeditationPlayer 7/7
+[Info   :Private QA] PASS audio-playing-MeditationPlayer time=0.19 text=(Simon) 在录吗？
+[Info   :   Lily CN] Skipped unassigned track buttons: 6
+[Info   :   Lily CN] Subtitles VoicePlayIris filled=8/8
+[Info   :Private QA] PASS tracks-VoicePlayIris 8/8
+[Info   :Private QA] PASS audio-playing-VoicePlayIris time=0.17 text=我叫 Iris Wang。
+[Info   :   Lily CN] Subtitles VoiceNotePlayer filled=8/8
+[Info   :   Lily CN] Subtitles VoiceNotePlayer filled=8/8
+[Info   :   Lily CN] Subtitles VoiceNotePlayer filled=8/8
+[Info   :   Lily CN] Subtitles VoiceNotePlayer filled=8/8
+[Info   :Private QA] PASS voice-note-rows 8
+[Info   :Private QA] PASS audio-playing-VoiceNotePlayer time=0.41 text=嘿，Melanie，还好吗？
+[Info   :Private QA] PASS console-hack 
+[Info   :Private QA] PASS console-interrupted 
+[Info   :Private QA] PASS dial-error 无法识别该号码，请重试。
+[Info   :Private QA] PASS voicemail *电话回铃音*
+[Info   :Private QA] PASS vm-speech time=5.184 您好，这里是 Hope Therapy Center
+[Info   :Private QA] Visible Palster page: AlexPalster
+[Info   :Private QA] PASS Palster 一辈子都是 Emo 小孩 :3||<3 Fall Out Boy……知道这是什么的，你很酷哦 ;)||想组个乐队！！！来看看我的博客 alexneverslee
+[Info   :Private QA] PASS invitation-private 
+[Info   :Private QA] PASS invitation-name 
+[Info   :Private QA] Audit prefabs prefab=131 unchanged=20
+[Info   :Private QA] PASS restart-FakeSettingsParent 
+[Info   :Private QA] PASS restart-Quiz 
+[Info   :Private QA] PASS dynamic-format 得分：123
+[Info   :Private QA] PASS dynamic-format <s>拿上颜料。</s>
+[Info   :Private QA] PASS dynamic-format 1234p（原生）
+[Info   :Private QA] PASS dynamic-format <b>操作系统：</b> Windows|<b>本次时长：</b> 02:03:04|<b>本地时间：</b> 11:12||<b>状态：</b> 在线|<b>
+[Info   :Private QA] PASS flavor-typing 这是一幅画。
+[Info   :Private QA] PASS journal-typing 我
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=qaShip4 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] PASS multi-atlas chars=1982 missing=0 textures=3 resources=14
+[Info   :Private QA] PASS I2 checked=352 code=zh-CN
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn providers=2 locale=zh-CN
+[Info   :   Lily CN] Subtitles scene=4 video=123 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=4 processors=2913 mapped-now=1914
+[Info   :   Lily CN] scene=4 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] PASS scene-4 GameDuplicate
+[Info   :Private QA] Audit level4 cn=True direct=1373 unchanged=758
+[Info   :Private QA] PASS Yarn-parse parsed=199 total=199
+[Info   :Private QA] PASS Yarn-lookup zh=True checked=199 wrong=0
+[Info   :Private QA] PASS SecLink-bubble Alex: 嗨，Iris 让我来这个聊天室。你在吗？
+[Info   :Private QA] PASS video-cue final vo no music 1 compressed Lily，最后一次看着
+[Info   :Private QA] PASS video-cue RadiantPathEditedTestimonial 嗨，我是 Kyle。
+[Info   :Private QA] PASS video-cue tiktok 2 有人去世了，大家都会来劝你节哀，
+[Info   :Private QA] PASS video-cue junebug final video (1) “你居然给邪教打广告，我没法再支持你了。”
+[Info   :Private QA] PASS video-cue tiktok 1 我们 16 岁那年，我最好的朋友失踪了。
+[Info   :Private QA] PASS video-cue iris tiktok 3 我最好的朋友在 2004 年失踪了。
+[Info   :Private QA] PASS video-rows rows=123 players=6
+[Info   :Private QA] PASS video-playing time=0.40 text=Lily，最后一次看着
+[Info   :   Lily CN] Subtitles VoicePlayerThree filled=27/27
+[Info   :Private QA] PASS tracks-VoicePlayerThree 27/27
+[Info   :Private QA] PASS audio-playing-VoicePlayerThree time=0.17 text=*哼唱声*
+[Info   :Private QA] PASS dial-error 无法识别该号码，请重试。
+[Info   :Private QA] PASS voicemail *电话回铃音*
+[Info   :Private QA] PASS vm-speech time=5.184 您好，这里是 Hope Therapy Center
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=qaShip5 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] PASS multi-atlas chars=1982 missing=0 textures=3 resources=14
+[Info   :Private QA] PASS I2 checked=352 code=zh-CN
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] TMP scene=5 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=5 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] PASS scene-5 ResetMenu
+[Info   :Private QA] Audit level5 cn=True direct=10 unchanged=4
+[Info   :   Lily CN] SetLanguage applied: English (United States)
+[Info   :Private QA] PASS language-hit English (United States)
+[Info   :   Lily CN] SetLanguage applied: Chinese (Simplified)
+[Info   :Private QA] PASS language-hit Chinese (Simplified)
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=qaShip-en2 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :   Lily CN] SetLanguage applied: English (United States)
+[Info   :Private QA] PASS language-hit English (United States)
+[Info   :Private QA] PASS multi-atlas chars=1982 missing=0 textures=3 resources=14
+[Info   :Private QA] PASS I2 checked=352 code=zh-CN
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Keeping existing Yarn handler: wait
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn project=SteamChatProject inserted=8/8
+[Info   :   Lily CN] Yarn project=Phone Chat Program inserted=460/460
+[Info   :   Lily CN] Yarn project=AlexSeclink inserted=72/72
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :   Lily CN] Subtitles scene=2 video=109 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=2 processors=3645 mapped-now=0
+[Info   :   Lily CN] scene=2 language=English (United States) code=en-US
+[Info   :   Lily CN] Audio settings: binding only assigned sliders
+[Info   :Private QA] PASS scene-2 Game
+[Info   :Private QA] Audit level2 cn=False direct=1394 unchanged=949
+[Info   :Private QA] PASS Yarn-parse parsed=739 total=739
+[Info   :Private QA] PASS Yarn-lookup zh=False checked=739 wrong=0
+[Info   :   Lily CN] Keeping existing Yarn handler: showTypingIndicator
+[Info   :   Lily CN] Keeping existing Yarn handler: hideTypingIndicator
+[Info   :Private QA] PASS history-language DECEMBER 15, 2003|irislovesdogs: yo wassup?|lilypad89: reading the kite runner
+[Info   :Private QA] PASS PhoneChat-option Do you know whose account this is?
+[Info   :Private QA] Phone actual True irislovesdogs: Is this some sick joke?
+[Info   :Private QA] PASS PhoneChat-auto count=1 active=1
+[Info   :Private QA] PASS SecLink-bubble Alex: Hey, Iris told me to join this chat. Are you there?
+[Info   :Private QA] PASS video-cue final angry hey Seraphine
+[Info   :Private QA] PASS video-cue P6030250 *mumbling*
+[Info   :Private QA] PASS video-cue iris tiktok 3 my best friend went missing in 2004
+[Info   :Private QA] PASS video-cue junebug final video (1) can't support you anymore for promoting a literal cult
+[Info   :Private QA] PASS video-cue tiktok 1 my best friend disappeared when we were 16
+[Info   :Private QA] PASS video-cue tiktok 2 when someone dies, people express their condolences
+[Info   :Private QA] PASS video-cue RadiantPathEditedTestimonial hi my name is Kyle
+[Info   :Private QA] PASS video-rows rows=109 players=7
+[Info   :Private QA] PASS video-playing time=0.37 text=hey Seraphine
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=qaShip-en4 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=English (United States) saved=English (United States)
+[Info   :   Lily CN] scene=0 language=English (United States) code=en-US
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=0
+[Info   :   Lily CN] scene=1 language=English (United States) code=en-US
+[Info   :Private QA] Audit level1 cn=False direct=9 unchanged=4
+[Info   :Private QA] boot lang=English (United States) pref=English (United States) buttons=2
+[Info   :Private QA] PASS multi-atlas chars=1982 missing=0 textures=3 resources=14
+[Info   :Private QA] PASS I2 checked=352 code=zh-CN
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn providers=2 locale=en-US
+[Info   :   Lily CN] Subtitles scene=4 video=123 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=4 processors=2913 mapped-now=0
+[Info   :   Lily CN] scene=4 language=English (United States) code=en-US
+[Info   :Private QA] PASS scene-4 GameDuplicate
+[Info   :Private QA] Audit level4 cn=False direct=1373 unchanged=758
+[Info   :Private QA] PASS Yarn-parse parsed=199 total=199
+[Info   :Private QA] PASS Yarn-lookup zh=False checked=199 wrong=0
+[Info   :Private QA] PASS SecLink-bubble Alex: Hey, Iris told me to join this chat. Are you there?
+[Info   :Private QA] PASS video-cue final vo no music 1 compressed Lily, how did you feel
+[Info   :Private QA] PASS video-cue RadiantPathEditedTestimonial hi my name is Kyle
+[Info   :Private QA] PASS video-cue tiktok 2 when someone dies, people express their condolences
+[Info   :Private QA] PASS video-cue junebug final video (1) can't support you anymore for promoting a literal cult
+[Info   :Private QA] PASS video-cue tiktok 1 my best friend disappeared when we were 16
+[Info   :Private QA] PASS video-cue iris tiktok 3 my best friend went missing in 2004
+[Info   :Private QA] PASS video-rows rows=123 players=6
+[Info   :Private QA] PASS video-playing time=0.40 text=Lily, how did you feel
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=pocShipRestart isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=English (United States) saved=English (United States)
+[Info   :   Lily CN] scene=0 language=English (United States) code=en-US
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=0
+[Info   :   Lily CN] scene=1 language=English (United States) code=en-US
+[Info   :Private QA] Audit level1 cn=False direct=9 unchanged=4
+[Info   :Private QA] boot lang=English (United States) pref=English (United States) buttons=2
+[Info   :Private QA] PASS settings-hit 
+[Info   :Private QA] PASS disclaimer-hit 
+[Info   :   Lily CN] SetLanguage applied: English (United States)
+[Info   :Private QA] PASS language-hit English (United States)
+[Info   :   Lily CN] SetLanguage applied: Chinese (Simplified)
+[Info   :Private QA] PASS language-hit Chinese (Simplified)
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=pocShip isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] PASS settings-hit 
+[Info   :Private QA] PASS disclaimer-hit 
+[Info   :   Lily CN] SetLanguage applied: English (United States)
+[Info   :Private QA] PASS language-hit English (United States)
+[Info   :   Lily CN] SetLanguage applied: Chinese (Simplified)
+[Info   :Private QA] PASS language-hit Chinese (Simplified)
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=facesY2K isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] TypeAudit menu latin=0 latinWrong=0 replacements=0 LilyCN Pixel SDF:12
+[Info   :Private QA] PASS glyph-integrity-menu latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS visible-menu Pixel Han=12
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Keeping existing Yarn handler: wait
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn project=SteamChatProject inserted=8/8
+[Info   :   Lily CN] Yarn project=Phone Chat Program inserted=460/460
+[Info   :   Lily CN] Yarn project=AlexSeclink inserted=72/72
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :   Lily CN] Subtitles scene=2 video=109 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=2 processors=3645 mapped-now=2259
+[Info   :   Lily CN] scene=2 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] Audio settings: binding only assigned sliders
+[Info   :Private QA] PASS scene-2 Game
+[Info   :Private QA] Audit level2 cn=True direct=1394 unchanged=949
+[Info   :Private QA] TypeAudit desktop latin=0 latinWrong=0 replacements=0 LilyCN Pixel SDF:36
+[Info   :Private QA] PASS glyph-integrity-desktop latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS visible-desktop Pixel Han=36
+[Info   :Private QA] TypeAudit maze latin=0 latinWrong=0 replacements=0 LilyCN Pixel SDF:71
+[Info   :Private QA] PASS glyph-integrity-maze latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS visible-maze Pixel Han=71
+[Info   :Private QA] TypeAudit blog latin=7 latinWrong=0 replacements=0 LilyCN Ink SDF:73 LilyCN NotoSansSC SDF:16 LilyCN Pixel SDF:36
+[Info   :Private QA] PASS glyph-integrity-blog latin=7 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS visible-blog Ink Han=73
+[Info   :Private QA] TypeAudit posts latin=39 latinWrong=0 replacements=0 LilyCN Ink SDF:210 LilyCN NotoSansSC SDF:46 LilyCN Pop SDF:6 LilyCN Pixel SDF:36
+[Info   :Private QA] PASS glyph-integrity-posts latin=39 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS visible-posts Ink Han=210
+[Info   :Private QA] PASS post-title LilyCN Ink SDF:210 LilyCN NotoSansSC SDF:46 LilyCN Pop SDF:6 LilyCN Pixel SDF:36
+[Info   :   Lily CN] Ignoring unbound QuizManager on AmIUgly/Horoscopes
+[Info   :Private QA] TypeAudit stars latin=0 latinWrong=0 replacements=0 LilyCN Pop SDF:40 LilyCN NotoSansSC SDF:16 LilyCN Pixel SDF:36
+[Info   :Private QA] PASS glyph-integrity-stars latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS visible-stars Pop Han=40
+[Info   :Private QA] PASS logo EmilysCandy-Regular SDF
+[Info   :Private QA] TypeAudit dress latin=0 latinWrong=0 replacements=0 LilyCN Pop SDF:2 LilyCN NotoSansSC SDF:20 LilyCN Pixel SDF:36
+[Info   :Private QA] PASS glyph-integrity-dress latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS visible-dress Pop Han=2
+[Info   :Private QA] PASS face-Pixel direct=1972/1982 native-missing=伊韩芙琳皇译姨沙钞喵 fallback-missing=0
+[Info   :Private QA] PASS face-Ink direct=1972/1982 native-missing=伊韩芙琳皇译姨沙钞喵 fallback-missing=0
+[Info   :Private QA] PASS face-Pop direct=1971/1982 native-missing=瘆伊韩芙琳皇译姨沙钞喵 fallback-missing=0
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=facesenglish isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :   Lily CN] SetLanguage applied: English (United States)
+[Info   :Private QA] PASS language-hit English (United States)
+[Info   :Private QA] TypeAudit menu latin=0 latinWrong=0 replacements=0 
+[Info   :Private QA] PASS glyph-integrity-menu latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS original-style-menu accent-labels=0
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Keeping existing Yarn handler: wait
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn project=SteamChatProject inserted=8/8
+[Info   :   Lily CN] Yarn project=Phone Chat Program inserted=460/460
+[Info   :   Lily CN] Yarn project=AlexSeclink inserted=72/72
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :   Lily CN] Subtitles scene=2 video=109 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=2 processors=3645 mapped-now=0
+[Info   :   Lily CN] scene=2 language=English (United States) code=en-US
+[Info   :   Lily CN] Audio settings: binding only assigned sliders
+[Info   :Private QA] PASS scene-2 Game
+[Info   :Private QA] Audit level2 cn=False direct=1394 unchanged=949
+[Info   :Private QA] TypeAudit desktop latin=0 latinWrong=0 replacements=0 
+[Info   :Private QA] PASS glyph-integrity-desktop latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS original-style-desktop accent-labels=0
+[Info   :Private QA] TypeAudit maze latin=0 latinWrong=0 replacements=0 
+[Info   :Private QA] PASS glyph-integrity-maze latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS original-style-maze accent-labels=0
+[Info   :Private QA] TypeAudit blog latin=0 latinWrong=0 replacements=0 
+[Info   :Private QA] PASS glyph-integrity-blog latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS original-style-blog accent-labels=0
+[Info   :Private QA] PASS english-original-link TheGirlNextDoor-Regular SDF
+[Info   :Private QA] TypeAudit posts latin=0 latinWrong=0 replacements=0 
+[Info   :Private QA] PASS glyph-integrity-posts latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS original-style-posts accent-labels=0
+[Info   :   Lily CN] Ignoring unbound QuizManager on AmIUgly/Horoscopes
+[Info   :Private QA] TypeAudit stars latin=0 latinWrong=0 replacements=0 
+[Info   :Private QA] PASS glyph-integrity-stars latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS original-style-stars accent-labels=0
+[Info   :Private QA] TypeAudit dress latin=0 latinWrong=0 replacements=0 
+[Info   :Private QA] PASS glyph-integrity-dress latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS original-style-dress accent-labels=0
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=facesplain isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography: plain Noto mode
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=English (United States) saved=English (United States)
+[Info   :   Lily CN] scene=0 language=English (United States) code=en-US
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=0
+[Info   :   Lily CN] scene=1 language=English (United States) code=en-US
+[Info   :Private QA] Audit level1 cn=False direct=9 unchanged=4
+[Info   :Private QA] boot lang=English (United States) pref=English (United States) buttons=2
+[Info   :   Lily CN] SetLanguage applied: Chinese (Simplified)
+[Info   :Private QA] PASS language-hit Chinese (Simplified)
+[Info   :Private QA] TypeAudit menu latin=0 latinWrong=0 replacements=0 LilyCN NotoSansSC SDF:12
+[Info   :Private QA] PASS glyph-integrity-menu latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS original-style-menu accent-labels=0
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Keeping existing Yarn handler: wait
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn project=SteamChatProject inserted=8/8
+[Info   :   Lily CN] Yarn project=Phone Chat Program inserted=460/460
+[Info   :   Lily CN] Yarn project=AlexSeclink inserted=72/72
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :   Lily CN] Subtitles scene=2 video=109 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=2 processors=3645 mapped-now=2259
+[Info   :   Lily CN] scene=2 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] Audio settings: binding only assigned sliders
+[Info   :Private QA] PASS scene-2 Game
+[Info   :Private QA] Audit level2 cn=True direct=1394 unchanged=949
+[Info   :Private QA] TypeAudit desktop latin=0 latinWrong=0 replacements=0 LilyCN NotoSansSC SDF:36
+[Info   :Private QA] PASS glyph-integrity-desktop latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS original-style-desktop accent-labels=0
+[Info   :Private QA] TypeAudit maze latin=0 latinWrong=0 replacements=0 LilyCN NotoSansSC SDF:71
+[Info   :Private QA] PASS glyph-integrity-maze latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS original-style-maze accent-labels=0
+[Info   :Private QA] TypeAudit blog latin=0 latinWrong=0 replacements=0 LilyCN NotoSansSC SDF:125
+[Info   :Private QA] PASS glyph-integrity-blog latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS original-style-blog accent-labels=0
+[Info   :Private QA] TypeAudit posts latin=0 latinWrong=0 replacements=0 LilyCN NotoSansSC SDF:298
+[Info   :Private QA] PASS glyph-integrity-posts latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS original-style-posts accent-labels=0
+[Info   :   Lily CN] Ignoring unbound QuizManager on AmIUgly/Horoscopes
+[Info   :Private QA] TypeAudit stars latin=0 latinWrong=0 replacements=0 LilyCN NotoSansSC SDF:92
+[Info   :Private QA] PASS glyph-integrity-stars latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS original-style-stars accent-labels=0
+[Info   :Private QA] TypeAudit dress latin=0 latinWrong=0 replacements=0 LilyCN NotoSansSC SDF:58
+[Info   :Private QA] PASS glyph-integrity-dress latin=0 substituted=0 replacements=0 nested=0
+[Info   :Private QA] PASS original-style-dress accent-labels=0
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=layoutShipplain2 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography: plain Noto mode
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Keeping existing Yarn handler: wait
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn project=SteamChatProject inserted=8/8
+[Info   :   Lily CN] Yarn project=Phone Chat Program inserted=460/460
+[Info   :   Lily CN] Yarn project=AlexSeclink inserted=72/72
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :   Lily CN] Subtitles scene=2 video=109 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=2 processors=3645 mapped-now=2259
+[Info   :   Lily CN] scene=2 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] Audio settings: binding only assigned sliders
+[Info   :Private QA] PASS scene-2 Game
+[Info   :Private QA] Audit level2 cn=True direct=1394 unchanged=949
+[Info   :Private QA] PASS icon-count count=16 max-dx=1.73
+[Info   :Private QA] PASS labels-single checked=139 errors=0 
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS desktop-english restored=16
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS desktop-roundtrip checked=16
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=layoutShipplain4 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography: plain Noto mode
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn providers=2 locale=zh-CN
+[Info   :   Lily CN] Subtitles scene=4 video=123 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=4 processors=2913 mapped-now=1914
+[Info   :   Lily CN] scene=4 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] PASS scene-4 GameDuplicate
+[Info   :Private QA] Audit level4 cn=True direct=1373 unchanged=758
+[Info   :Private QA] PASS icon-count count=8 max-dx=0.68
+[Info   :Private QA] PASS labels-single checked=158 errors=0 
+[Info   :   Lily CN] Yarn providers=2 locale=en-US
+[Info   :Private QA] PASS desktop-english restored=8
+[Info   :   Lily CN] Yarn providers=2 locale=zh-CN
+[Info   :Private QA] PASS desktop-roundtrip checked=8
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=layoutpagesShip2 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Keeping existing Yarn handler: wait
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn project=SteamChatProject inserted=8/8
+[Info   :   Lily CN] Yarn project=Phone Chat Program inserted=460/460
+[Info   :   Lily CN] Yarn project=AlexSeclink inserted=72/72
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :   Lily CN] Subtitles scene=2 video=109 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=2 processors=3645 mapped-now=2259
+[Info   :   Lily CN] scene=2 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] Audio settings: binding only assigned sliders
+[Info   :Private QA] PASS scene-2 Game
+[Info   :Private QA] Audit level2 cn=True direct=1394 unchanged=949
+[Info   :Private QA] PASS icon-count count=16 max-dx=1.04
+[Info   :Private QA] PASS labels-single checked=139 errors=0 
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS desktop-english restored=16
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS desktop-roundtrip checked=16
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=layoutpagesShip4 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn providers=2 locale=zh-CN
+[Info   :   Lily CN] Subtitles scene=4 video=123 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=4 processors=2913 mapped-now=1914
+[Info   :   Lily CN] scene=4 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] PASS scene-4 GameDuplicate
+[Info   :Private QA] Audit level4 cn=True direct=1373 unchanged=758
+[Info   :Private QA] PASS icon-count count=8 max-dx=1.04
+[Info   :Private QA] PASS labels-single checked=158 errors=0 
+[Info   :   Lily CN] Yarn providers=2 locale=en-US
+[Info   :Private QA] PASS desktop-english restored=8
+[Info   :   Lily CN] Yarn providers=2 locale=zh-CN
+[Info   :Private QA] PASS desktop-roundtrip checked=8
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=storeEnglish isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=English (United States) saved=English (United States)
+[Info   :   Lily CN] scene=0 language=English (United States) code=en-US
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=0
+[Info   :   Lily CN] scene=1 language=English (United States) code=en-US
+[Info   :Private QA] Audit level1 cn=False direct=9 unchanged=4
+[Info   :Private QA] boot lang=English (United States) pref=English (United States) buttons=2
+[Info   :   Lily CN] SetLanguage applied: English (United States)
+[Info   :Private QA] PASS language-hit English (United States)
+[Info   :Private QA] PASS saved-en 
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=layoutMore2 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Keeping existing Yarn handler: wait
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn project=SteamChatProject inserted=8/8
+[Info   :   Lily CN] Yarn project=Phone Chat Program inserted=460/460
+[Info   :   Lily CN] Yarn project=AlexSeclink inserted=72/72
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :   Lily CN] Subtitles scene=2 video=109 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=2 processors=3645 mapped-now=2259
+[Info   :   Lily CN] scene=2 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] Audio settings: binding only assigned sliders
+[Info   :Private QA] PASS scene-2 Game
+[Info   :Private QA] Audit level2 cn=True direct=1394 unchanged=949
+[Info   :Private QA] PASS bin 
+[Info   :Private QA] PASS result-panel 
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=proofShip2 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] PASS settings-open 
+[Info   :Private QA] PASS settings-inside lines=2 bottom=-16.8 lower=-35.6
+[Info   :Private QA] PASS settings-expand 
+[Info   :Private QA] PASS settings-readable 
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Keeping existing Yarn handler: wait
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn project=SteamChatProject inserted=8/8
+[Info   :   Lily CN] Yarn project=Phone Chat Program inserted=460/460
+[Info   :   Lily CN] Yarn project=AlexSeclink inserted=72/72
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :   Lily CN] Subtitles scene=2 video=109 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=2 processors=3645 mapped-now=2259
+[Info   :   Lily CN] scene=2 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] Audio settings: binding only assigned sliders
+[Info   :Private QA] PASS scene-2 Game
+[Info   :Private QA] Audit level2 cn=True direct=1394 unchanged=949
+[Info   :Private QA] PASS warning-paragraphs lines=8 left-spread=0.00 size=25.0
+[Info   :Private QA] PASS title-StudyGuideButton 复习指南 / 复习指南
+[Info   :Private QA] PASS task-StudyGuideButton 复习指南
+[Info   :Private QA] PASS title-NotesButton 便笺 / 便笺.txt
+[Info   :Private QA] PASS task-NotesButton 便笺
+[Info   :Private QA] PASS task-other-documents 记事本
+[Info   :Private QA] PASS task-notes-again 便笺
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS task-notes-en 
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS task-notes-switch 
+[Info   :Private QA] PASS email-app 
+[Info   :Private QA] PASS handles-count 
+[Info   :Private QA] PASS handle-alexfob4eva font=SourceCodePro-Regular SDF size=24.0 start=-96.00
+[Info   :Private QA] PASS handle-irislovesdogs font=SourceCodePro-Regular SDF size=24.0 start=-96.00
+[Info   :Private QA] PASS handle-scorpiobby45 font=SourceCodePro-Regular SDF size=24.0 start=-96.00
+[Info   :Private QA] PASS handles-aligned 
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS handles-en 
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS handles-switch 
+[Info   :Private QA] PASS inbox-rows 7
+[Info   :Private QA] PASS inbox-AlexDateButton font=SourceCodePro-SemiBold SDF size=25.0 lines=3 start=238.0 date=03/03/2004
+[Info   :Private QA] PASS inbox-PalsterButton font=SourceCodePro-SemiBold SDF size=25.0 lines=3 start=238.0 date=01/03/2004
+[Info   :Private QA] PASS inbox-ListentoSongbutton font=SourceCodePro-SemiBold SDF size=25.0 lines=3 start=238.0 date=04/27/2004
+[Info   :Private QA] PASS inbox-IrisWorriedButton font=SourceCodePro-SemiBold SDF size=25.0 lines=3 start=238.0 date=06/10/2004
+[Info   :Private QA] PASS inbox-Chainmailbutton font=SourceCodePro-SemiBold SDF size=25.0 lines=3 start=238.0 date=04/19/2004
+[Info   :Private QA] PASS inbox-Hang2NiteButton font=SourceCodePro-SemiBold SDF size=25.0 lines=3 start=238.0 date=12/01/2003
+[Info   :Private QA] PASS inbox-ImMovingButton font=SourceCodePro-SemiBold SDF size=25.0 lines=3 start=238.0 date=05/10/2004
+[Info   :Private QA] PASS inbox-date-column visible=7
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS inbox-en 
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS voice-controls 2
+[Info   :   Lily CN] Skipped unassigned track buttons: 6
+[Info   :   Lily CN] Subtitles VoicePlay filled=44/44
+[Info   :Private QA] PASS voice-title-0 Iris，这段我要删了！ / Iris，这段我要删了！ Canvases/VoicePlayerCanvas/VoicePlayerParent/Content/SelectedSongText
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS voice-en-0 
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS voice-switch-0 
+[Info   :Private QA] PASS voice-title-1 新年愿望！！ / 新年愿望！！ Canvases/VoicePlayerCanvas/VoicePlayerParent/Content/SelectedSongText
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS voice-en-1 
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS voice-switch-1 
+[Info   :Private QA] PASS music-clue Secret
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS music-original SourceCodePro-Regular SDF / SourceCodePro-Regular SDF
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS music-back 
+[Info   :Private QA] PASS diary-controls 2
+[Info   :   Lily CN] Skipped unassigned track buttons: 6
+[Info   :   Lily CN] Subtitles AudioPlayer filled=58/58
+[Info   :Private QA] PASS diary-title 录音 1 / 录音 1 Canvases/SecretDiaryCanvas/ActualSecretDiaryParent/Content/SelectedSongText
+[Info   :Private QA] PASS diary-title 录音 2 / 录音 2 Canvases/SecretDiaryCanvas/ActualSecretDiaryParent/Content/SelectedSongText
+[Info   :   Lily CN] Keeping existing Yarn handler: showTypingIndicator
+[Info   :   Lily CN] Keeping existing Yarn handler: hideTypingIndicator
+[Info   :Private QA] PASS date-zh-CN 2026年12月18日
+[Info   :Private QA] PASS date-en-US 2026年12月18日
+[Info   :Private QA] PASS date-fr-FR 2026年12月18日
+[Info   :Private QA] PASS date-single-digits 
+[Info   :Private QA] PASS date-now 2026年12月19日
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS date-en 
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS faq-gap gap=26.3 size=20.0
+[Info   :Private QA] PASS member-email 邮箱
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS member-email-en 
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS member-email-again 
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=proofplain2 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography: plain Noto mode
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] PASS settings-open 
+[Info   :Private QA] PASS settings-inside lines=2 bottom=-16.8 lower=-35.6
+[Info   :Private QA] PASS settings-expand 
+[Info   :Private QA] PASS settings-readable 
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Keeping existing Yarn handler: wait
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn project=SteamChatProject inserted=8/8
+[Info   :   Lily CN] Yarn project=Phone Chat Program inserted=460/460
+[Info   :   Lily CN] Yarn project=AlexSeclink inserted=72/72
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :   Lily CN] Subtitles scene=2 video=109 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=2 processors=3645 mapped-now=2259
+[Info   :   Lily CN] scene=2 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] Audio settings: binding only assigned sliders
+[Info   :Private QA] PASS scene-2 Game
+[Info   :Private QA] Audit level2 cn=True direct=1394 unchanged=949
+[Info   :Private QA] PASS warning-paragraphs lines=8 left-spread=0.00 size=25.0
+[Info   :Private QA] PASS title-StudyGuideButton 复习指南 / 复习指南
+[Info   :Private QA] PASS task-StudyGuideButton 复习指南
+[Info   :Private QA] PASS title-NotesButton 便笺 / 便笺.txt
+[Info   :Private QA] PASS task-NotesButton 便笺
+[Info   :Private QA] PASS task-other-documents 记事本
+[Info   :Private QA] PASS task-notes-again 便笺
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS task-notes-en 
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS task-notes-switch 
+[Info   :Private QA] PASS email-app 
+[Info   :Private QA] PASS handles-count 
+[Info   :Private QA] PASS handle-alexfob4eva font=SourceCodePro-Regular SDF size=24.0 start=-96.00
+[Info   :Private QA] PASS handle-irislovesdogs font=SourceCodePro-Regular SDF size=24.0 start=-96.00
+[Info   :Private QA] PASS handle-scorpiobby45 font=SourceCodePro-Regular SDF size=24.0 start=-96.00
+[Info   :Private QA] PASS handles-aligned 
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS handles-en 
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS handles-switch 
+[Info   :Private QA] PASS inbox-rows 7
+[Info   :Private QA] PASS inbox-AlexDateButton font=SourceCodePro-SemiBold SDF size=25.0 lines=3 start=238.0 date=03/03/2004
+[Info   :Private QA] PASS inbox-PalsterButton font=SourceCodePro-SemiBold SDF size=25.0 lines=3 start=238.0 date=01/03/2004
+[Info   :Private QA] PASS inbox-ListentoSongbutton font=SourceCodePro-SemiBold SDF size=25.0 lines=3 start=238.0 date=04/27/2004
+[Info   :Private QA] PASS inbox-IrisWorriedButton font=SourceCodePro-SemiBold SDF size=25.0 lines=3 start=238.0 date=06/10/2004
+[Info   :Private QA] PASS inbox-Chainmailbutton font=SourceCodePro-SemiBold SDF size=25.0 lines=3 start=238.0 date=04/19/2004
+[Info   :Private QA] PASS inbox-Hang2NiteButton font=SourceCodePro-SemiBold SDF size=25.0 lines=3 start=238.0 date=12/01/2003
+[Info   :Private QA] PASS inbox-ImMovingButton font=SourceCodePro-SemiBold SDF size=25.0 lines=3 start=238.0 date=05/10/2004
+[Info   :Private QA] PASS inbox-date-column visible=7
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS inbox-en 
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS voice-controls 2
+[Info   :   Lily CN] Skipped unassigned track buttons: 6
+[Info   :   Lily CN] Subtitles VoicePlay filled=44/44
+[Info   :Private QA] PASS voice-title-0 Iris，这段我要删了！ / Iris，这段我要删了！ Canvases/VoicePlayerCanvas/VoicePlayerParent/Content/SelectedSongText
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS voice-en-0 
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS voice-switch-0 
+[Info   :Private QA] PASS voice-title-1 新年愿望！！ / 新年愿望！！ Canvases/VoicePlayerCanvas/VoicePlayerParent/Content/SelectedSongText
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS voice-en-1 
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS voice-switch-1 
+[Info   :Private QA] PASS music-clue Secret
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS music-original SourceCodePro-Regular SDF / SourceCodePro-Regular SDF
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS music-back 
+[Info   :Private QA] PASS diary-controls 2
+[Info   :   Lily CN] Skipped unassigned track buttons: 6
+[Info   :   Lily CN] Subtitles AudioPlayer filled=58/58
+[Info   :Private QA] PASS diary-title 录音 1 / 录音 1 Canvases/SecretDiaryCanvas/ActualSecretDiaryParent/Content/SelectedSongText
+[Info   :Private QA] PASS diary-title 录音 2 / 录音 2 Canvases/SecretDiaryCanvas/ActualSecretDiaryParent/Content/SelectedSongText
+[Info   :   Lily CN] Keeping existing Yarn handler: showTypingIndicator
+[Info   :   Lily CN] Keeping existing Yarn handler: hideTypingIndicator
+[Info   :Private QA] PASS date-zh-CN 2026年12月18日
+[Info   :Private QA] PASS date-en-US 2026年12月18日
+[Info   :Private QA] PASS date-fr-FR 2026年12月18日
+[Info   :Private QA] PASS date-single-digits 
+[Info   :Private QA] PASS date-now 2026年12月19日
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS date-en 
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS faq-gap gap=26.3 size=20.0
+[Info   :Private QA] PASS member-email 邮箱
+[Info   :   Lily CN] Yarn providers=4 locale=en-US
+[Info   :Private QA] PASS member-email-en 
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :Private QA] PASS member-email-again 
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=feedback2 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] PASS start-screen cat
+[Info   :Private QA] PASS start-cat 
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Keeping existing Yarn handler: wait
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn project=SteamChatProject inserted=8/8
+[Info   :   Lily CN] Yarn project=Phone Chat Program inserted=460/460
+[Info   :   Lily CN] Yarn project=AlexSeclink inserted=72/72
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :   Lily CN] Subtitles scene=2 video=109 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=2 processors=3645 mapped-now=2259
+[Info   :   Lily CN] scene=2 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] Audio settings: binding only assigned sliders
+[Info   :Private QA] PASS scene-2 Game
+[Info   :Private QA] Audit level2 cn=True direct=1394 unchanged=949
+[Info   :Private QA] PASS word-ascii 
+[Info   :Private QA] PASS word-cjk 
+[Info   :Private QA] PASS phone-helper 
+[Info   :Private QA] PASS keywords-lipo liposuction,aftercare,post-operative,instructions,post-op,post op,postop,lipo,吸脂,抽脂,术后护理,护理须知,术后,手术后,注意事项,须知
+[Info   :Private QA] PASS keywords-city calabasas,卡拉巴萨斯,卡拉巴萨,卡拉巴沙斯
+[Info   :Private QA] PASS keywords-unchanged melanielove19
+[Info   :Private QA] PASS strip-calculator 
+[Info   :Private QA] PASS strip-english 
+[Info   :Private QA] PASS strip-date 
+[Info   :Private QA] PASS strip-secret 
+[Info   :Private QA] PASS strip-none 
+[Info   :Private QA] PASS chat-input 
+[Info   :Private QA] PASS help-alias 
+[Info   :Private QA] PASS login-original 
+[Info   :Private QA] PASS login-punctuation 
+[Info   :Private QA] PASS login-chinese 
+[Info   :Private QA] PASS login-dates 
+[Info   :Private QA] PASS login-wrong 
+[Info   :Private QA] PASS login-user 
+[Info   :Private QA] PASS quiz-answers 
+[Info   :Private QA] PASS recovery 
+[Info   :Private QA] PASS flavor-triggers found=4
+[Info   :Private QA] PASS flavor-Doortext 你还没准备好离开。
+[Info   :Private QA] PASS flavor-outsidetext 你必须待在屋里。
+[Info   :Private QA] PASS flavor-Polaroidtext 笑一个！
+[Info   :Private QA] PASS flavor-LampFlavortext 灯泡该换了。
+[Info   :Private QA] PASS layout-quizwarning found=0 
+[Info   :Private QA] PASS layout-surgery found=1 
+[Info   :Private QA] PASS page-rage iriswangmailer.com/notes-on-rage
+[Info   :Private QA] PASS layout-rage found=0 
+[Info   :Private QA] PASS page-past iriswangmailer.com/my-past
+[Info   :Private QA] PASS layout-past found=0 
+[Info   :Private QA] PASS page-visdev iriswang.com/vis-dev
+[Info   :Private QA] PASS layout-visdev found=0 
+[Info   :Private QA] PASS page-learned 5star.com/b/radiantpath/what-ive-learned
+[Info   :Private QA] PASS layout-learned found=0 
+[Info   :Private QA] PASS page-llfaq livelaughloveagain.com/faq
+[Info   :Private QA] PASS layout-llfaq found=1 
+[Info   :Private QA] PASS page-business bizsearchonline.com/holistic-living/status
+[Info   :Private QA] PASS layout-business found=0 
+[Info   :Private QA] PASS page-company upgig.com/company/holisticliving
+[Info   :Private QA] PASS layout-company found=0 
+[Info   :Private QA] PASS page-job upgig.com/jobs/holisticliving/retreat-coordinator
+[Info   :Private QA] PASS layout-job found=1 
+[Info   :Private QA] PASS page-paper calabasaschronicle.com
+[Info   :Private QA] PASS layout-paper found=0 
+[Info   :Private QA] PASS page-about theradiantpath.com/about
+[Info   :Private QA] PASS layout-about found=0 
+[Info   :Private QA] PASS laptop-box 
+[Info   :Private QA] PASS laptop-answers 
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=feedback4 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn providers=2 locale=zh-CN
+[Info   :   Lily CN] Subtitles scene=4 video=123 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=4 processors=2913 mapped-now=1914
+[Info   :   Lily CN] scene=4 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] PASS scene-4 GameDuplicate
+[Info   :Private QA] Audit level4 cn=True direct=1373 unchanged=758
+[Info   :Private QA] PASS page-seraphine theradiantpath.com/lilyhan/seraphine
+[Info   :Private QA] PASS layout-seraphine found=0 
+[Info   :Private QA] PASS page-bff lilybfftest.com
+[Info   :Private QA] PASS layout-bff found=0 
+[Info   :Private QA] PASS page-business bizsearchonline.com/holistic-living/status
+[Info   :Private QA] PASS layout-business found=0 
+[Info   :Private QA] PASS page-past iriswangmailer.com/my-past
+[Info   :Private QA] PASS layout-past found=0 
+[Info   :Private QA] PASS page-llfaq livelaughloveagain.com/faq
+[Info   :Private QA] PASS layout-llfaq found=1 
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=feedbackplain2 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography: plain Noto mode
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] PASS start-screen cat
+[Info   :Private QA] PASS start-cat 
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Keeping existing Yarn handler: wait
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn project=SteamChatProject inserted=8/8
+[Info   :   Lily CN] Yarn project=Phone Chat Program inserted=460/460
+[Info   :   Lily CN] Yarn project=AlexSeclink inserted=72/72
+[Info   :   Lily CN] Yarn providers=4 locale=zh-CN
+[Info   :   Lily CN] Subtitles scene=2 video=109 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=2 processors=3645 mapped-now=2259
+[Info   :   Lily CN] scene=2 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] Audio settings: binding only assigned sliders
+[Info   :Private QA] PASS scene-2 Game
+[Info   :Private QA] Audit level2 cn=True direct=1394 unchanged=949
+[Info   :Private QA] PASS word-ascii 
+[Info   :Private QA] PASS word-cjk 
+[Info   :Private QA] PASS phone-helper 
+[Info   :Private QA] PASS keywords-lipo liposuction,aftercare,post-operative,instructions,post-op,post op,postop,lipo,吸脂,抽脂,术后护理,护理须知,术后,手术后,注意事项,须知
+[Info   :Private QA] PASS keywords-city calabasas,卡拉巴萨斯,卡拉巴萨,卡拉巴沙斯
+[Info   :Private QA] PASS keywords-unchanged melanielove19
+[Info   :Private QA] PASS strip-calculator 
+[Info   :Private QA] PASS strip-english 
+[Info   :Private QA] PASS strip-date 
+[Info   :Private QA] PASS strip-secret 
+[Info   :Private QA] PASS strip-none 
+[Info   :Private QA] PASS chat-input 
+[Info   :Private QA] PASS help-alias 
+[Info   :Private QA] PASS login-original 
+[Info   :Private QA] PASS login-punctuation 
+[Info   :Private QA] PASS login-chinese 
+[Info   :Private QA] PASS login-dates 
+[Info   :Private QA] PASS login-wrong 
+[Info   :Private QA] PASS login-user 
+[Info   :Private QA] PASS quiz-answers 
+[Info   :Private QA] PASS recovery 
+[Info   :Private QA] PASS flavor-triggers found=4
+[Info   :Private QA] PASS flavor-Doortext 你还没准备好离开。
+[Info   :Private QA] PASS flavor-outsidetext 你必须待在屋里。
+[Info   :Private QA] PASS flavor-Polaroidtext 笑一个！
+[Info   :Private QA] PASS flavor-LampFlavortext 灯泡该换了。
+[Info   :Private QA] PASS layout-quizwarning found=0 
+[Info   :Private QA] PASS layout-surgery found=1 
+[Info   :Private QA] PASS page-rage iriswangmailer.com/notes-on-rage
+[Info   :Private QA] PASS layout-rage found=0 
+[Info   :Private QA] PASS page-past iriswangmailer.com/my-past
+[Info   :Private QA] PASS layout-past found=0 
+[Info   :Private QA] PASS page-visdev iriswang.com/vis-dev
+[Info   :Private QA] PASS layout-visdev found=0 
+[Info   :Private QA] PASS page-learned 5star.com/b/radiantpath/what-ive-learned
+[Info   :Private QA] PASS layout-learned found=0 
+[Info   :Private QA] PASS page-llfaq livelaughloveagain.com/faq
+[Info   :Private QA] PASS layout-llfaq found=1 
+[Info   :Private QA] PASS page-business bizsearchonline.com/holistic-living/status
+[Info   :Private QA] PASS layout-business found=0 
+[Info   :Private QA] PASS page-company upgig.com/company/holisticliving
+[Info   :Private QA] PASS layout-company found=0 
+[Info   :Private QA] PASS page-job upgig.com/jobs/holisticliving/retreat-coordinator
+[Info   :Private QA] PASS layout-job found=1 
+[Info   :Private QA] PASS page-paper calabasaschronicle.com
+[Info   :Private QA] PASS layout-paper found=0 
+[Info   :Private QA] PASS page-about theradiantpath.com/about
+[Info   :Private QA] PASS layout-about found=0 
+[Info   :Private QA] PASS laptop-box 
+[Info   :Private QA] PASS laptop-answers 
+[Info   :Private QA] PROBE END
+
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Info   :Private QA] mode=feedbackplain4 isolated=LilyCN_Test_02 version=2.0 unity=2022.3.62f2
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography: plain Noto mode
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=Chinese (Simplified)
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] Audit level1 cn=True direct=9 unchanged=4
+[Info   :Private QA] boot lang=Chinese (Simplified) pref=Chinese (Simplified) buttons=2
+[Info   :Private QA] PASS private-settings 
+[Info   :   Lily CN] Yarn project=SeclinkChat inserted=199/199
+[Info   :   Lily CN] Yarn providers=2 locale=zh-CN
+[Info   :   Lily CN] Subtitles scene=4 video=123 voicemail=9 null-fonts-filled=1
+[Info   :   Lily CN] TMP scene=4 processors=2913 mapped-now=1914
+[Info   :   Lily CN] scene=4 language=Chinese (Simplified) code=zh-CN
+[Info   :Private QA] PASS scene-4 GameDuplicate
+[Info   :Private QA] Audit level4 cn=True direct=1373 unchanged=758
+[Info   :Private QA] PASS page-seraphine theradiantpath.com/lilyhan/seraphine
+[Info   :Private QA] PASS layout-seraphine found=0 
+[Info   :Private QA] PASS page-bff lilybfftest.com
+[Info   :Private QA] PASS layout-bff found=0 
+[Info   :Private QA] PASS page-business bizsearchonline.com/holistic-living/status
+[Info   :Private QA] PASS layout-business found=0 
+[Info   :Private QA] PASS page-past iriswangmailer.com/my-past
+[Info   :Private QA] PASS layout-past found=0 
+[Info   :Private QA] PASS page-llfaq livelaughloveagain.com/faq
+[Info   :Private QA] PASS layout-llfaq found=1 
+[Info   :Private QA] PROBE END

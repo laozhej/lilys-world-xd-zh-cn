@@ -42,7 +42,7 @@ tested=json.loads((Path('evidence')/version/'results.json').read_text(encoding='
 if hashes!=tested['sha256']:raise RuntimeError('Tested files do not match the payload')
 exe=build_setup()
 verified=json.loads((Path('evidence')/version/'setup-tests.json').read_text(encoding='utf-8-sig'))
-if digest(exe)!=verified['sha256'] or set(verified['checks'])!={'ui','find','ops','launch','full','upgrade','upgrade120','upgrade121','upgrade122','chain','failure'}:
+if digest(exe)!=verified['sha256'] or set(verified['checks'])!={'ui','find','ops','launch','full','upgrade','upgrade120','upgrade121','upgrade122','upgrade021','chain','failure'}:
     raise RuntimeError('Build failed to match the tested GUI. Run qa/installer/test.ps1 before packaging.')
 copy(exe,run)
 copy(exe,dest)
@@ -69,13 +69,13 @@ if mac.exists():
     public.append(mac)
 (run/'SHA256SUMS.txt').write_text(''.join(digest(p)+'  '+p.name+'\n' for p in public),encoding='ascii',newline='\n')
 sources=dest/('LilyCN-'+version+'-source')
-inputs=['README.md','out/coverage.json','out/coverage.csv','data/revisions.json',f'data/revisions-{version}.json']
-for report_version in ('1.2.1','1.2.2',version):
+inputs=['README.md','out/coverage.json','out/coverage.csv','data/revisions.json','data/revisions-0.2.1.json',f'data/revisions-{version}.json']
+for report_version in ('1.2.1','1.2.2','0.2.1',version):
     for pattern in ('*.json','*.log'):
         inputs.extend(str(p) for p in (Path('evidence')/report_version).glob(pattern))
 for pattern in ['installer/*.cs','installer/*.xaml','installer/*.manifest','installer/*.txt','qa/installer/*.cs','qa/installer/*.ps1']:
     inputs.extend(str(p) for p in Path('.').glob(pattern))
-for pattern in ['src/*.cs','qa/*.cs','qa/*.py','qa/*.ps1','qa/pages*.txt','tools/*.mjs','data/layout.json','tools/*.ps1','tools/*.py','tools/*.html','data/*.csv','docs/*.md','docs/*.txt','faces/*.ttf','faces/*.txt','faces/*.json','evidence/*.log','evidence/*.json','evidence/*.png','evidence/*.html']:
+for pattern in ['src/*.cs','qa/*.cs','qa/*.py','qa/*.ps1','qa/pages*.txt','qa/feedback*.txt','tools/*.mjs','data/layout.json','tools/*.ps1','tools/*.py','tools/*.html','data/*.csv','docs/*.md','docs/*.txt','faces/*.ttf','faces/*.txt','faces/*.json','evidence/*.log','evidence/*.json','evidence/*.png','evidence/*.html']:
     inputs.extend(str(p) for p in Path('.').glob(pattern))
 for pattern in ['*.py','*.sh','*.ps1','*.txt','*.md','launcher/*.swift','launcher/Info.plist',
                 'artwork/*.swift','src/*.cs','licenses/*.txt','data/*.csv','data/*.json',

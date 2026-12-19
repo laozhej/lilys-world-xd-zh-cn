@@ -1,0 +1,50 @@
+{
+  "previous_version": "0.2.1",
+  "version": "0.2.2",
+  "original_ids": 3037,
+  "revised_ids": 15,
+  "unchanged_ids": 3022,
+  "changes": {
+    "extra": 1,
+    "hints": 7,
+    "tmp": 7
+  },
+  "revised": [
+    "extra:52",
+    "hints:Hint.2",
+    "hints:Hint.3",
+    "hints:Hint.4",
+    "hints:Hint.5",
+    "hints:Hint.6",
+    "hints:Hint.7",
+    "hints:Hint.8",
+    "tmp:145",
+    "tmp:218",
+    "tmp:328",
+    "tmp:393",
+    "tmp:397",
+    "tmp:571",
+    "tmp:831"
+  ],
+  "added_ids": [
+    "ui:inspect_door",
+    "ui:inspect_polaroid",
+    "ui:inspect_window",
+    "context:faq_button"
+  ],
+  "final_ids": 3041,
+  "review_rows": 3041,
+  "source_text_changes": 0,
+  "subtitle_timing_changes": 0,
+  "answer_aliases": {
+    "rows": 34,
+    "aliases": 102,
+    "scopes": {
+      "chat": 16,
+      "strip": 10,
+      "login": 7,
+      "help": 1
+    }
+  },
+  "markdown_sha256": "fed4a8bc3fd5faad51b2fdd8a5f2ba45020ed97bb46c3416a0811ae45311a55a"
+}
