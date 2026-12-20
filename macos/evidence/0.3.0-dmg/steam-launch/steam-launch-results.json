@@ -1,0 +1,82 @@
+{
+  "steps": [
+    {
+      "id": "S01",
+      "name": "baseline with Steam closed",
+      "ok": true,
+      "detail": "accounts=1 launch options={'<steam-account>': ''} saves=None"
+    },
+    {
+      "id": "S02",
+      "name": "install from the DMG into the real game folder",
+      "ok": true,
+      "detail": "已安装 Lily CN 0.3.0：29 个文件。"
+    },
+    {
+      "id": "S03",
+      "name": "installer writes the run_bepinex.sh launch option into Steam (Steam closed, backup kept)",
+      "ok": true,
+      "detail": "已为 1 个 Steam 账户写入启动选项（原文件已备份）。现在可以打开 Steam 启动游戏。 | {'<steam-account>': '\"~/Library/Application Support/Steam/steamapps/common/lily\\'s world XD/run_bepinex.sh\" %command%'}"
+    },
+    {
+      "id": "S04",
+      "name": "Steam starts",
+      "ok": true,
+      "detail": "steam_osx pids [55202]"
+    },
+    {
+      "id": "S05",
+      "name": "Steam launches the game through the launch option (doorstop in the game's environment)",
+      "ok": true,
+      "detail": "{\"started\": true, \"seconds_to_start\": 4, \"doorstop_in_env\": true, \"process\": \"56076 55202 00:03 ~/Library/Application Support/Steam/steamapps/common/lily's world XD/lily's world XD.app/Contents/MacOS/lily's world XD\", \"alive_after_settle\": true, \"steam_log\": [\"[2026-12-20 12:01:16] ExecuteSteamURL: \\\"steam://open/steam://rungameid/3195580\\\"\", \"[2026-12-20 12:01:16] ExecuteSteamURL: \\\"steam://rungameid/3195580\\\"\", \"[2026-12-20 12:01:16] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to RunningInstallScript with \\\"\\\"\", \"[2026-12-20 12:01:16] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to SynchronizingCloud with \\\"\\\"\", \"[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to SynchronizingStats with \\\"\\\"\", \"[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to ShowInterstitials with \\\"\\\"\", \"[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp waiting for user response to ShowInterstitials \\\"\\\"\", \"[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp continues with user response \\\"ShowInterstitials\\\"\", \"[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to SiteLicenseSeatCheckout with \\\"\\\"\", \"[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to DelayLaunch with \\\"\\\"\", \"[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to CreatingProcess with \\\"\\\"\", \"[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp waiting for user response to CreatingProcess \\\"\\\"\", \"[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp continues with user response \\\"CreatingProcess\\\"\", \"[2026-12-20 12:01:17] ~/Library/Application Support/Steam/steamapps/common/lily's world XD/run_bepinex.sh\\\\0~/Library/Application Support/Steam/steamapps/common/lily's world XD/lily's world XD.app\\\\0\""
+    },
+    {
+      "id": "S06",
+      "name": "Lily CN 0.3.0 loads in the Steam-launched game and the start scene is Chinese",
+      "ok": true,
+      "detail": "[Message: Preloader] BepInEx 6.0.0-be.793 - lily's world XD (12/17/2026 2:45:39 PM)\n[Info   :   BepInEx] Loading [Lily CN 0.3.0]\n[Info   :   Lily CN] Mac build 27263652 verified 8/8 in 2438 ms\n[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 \n[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=\n[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN\n[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN"
+    },
+    {
+      "id": "S07",
+      "name": "Steam quits",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "S08",
+      "name": "uninstall removes the patch and restores the original launch option",
+      "ok": true,
+      "detail": "已卸载 Lily CN 0.3.0，删除 29 个文件。\n已恢复 Steam 账户 <steam-account> 的启动选项。 | {'<steam-account>': ''}"
+    },
+    {
+      "id": "S09",
+      "name": "game folder identical to the baseline; signature valid; 8 guard files unchanged",
+      "ok": true,
+      "detail": "[] guard 8/8, codesign valid"
+    },
+    {
+      "id": "S10",
+      "name": "after uninstall Steam starts the original game without the loader",
+      "ok": true,
+      "detail": "{\"started\": true, \"seconds_to_start\": 2, \"doorstop_in_env\": false, \"process\": \"57657     1 00:01 ~/Library/Application Support/Steam/steamapps/common/lily's world XD/lily's world XD.app/Contents/MacOS/lily's world XD\", \"alive_after_settle\": true, \"steam_log\": [\"[2026-12-20 12:02:38] ExecuteSteamURL: \\\"steam://open/steam://rungameid/3195580\\\"\", \"[2026-12-20 12:02:38] ExecuteSteamURL: \\\"steam://rungameid/3195580\\\"\", \"[2026-12-20 12:02:38] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to RunningInstallScript with \\\"\\\"\", \"[2026-12-20 12:02:38] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to SynchronizingCloud with \\\"\\\"\", \"[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to SynchronizingStats with \\\"\\\"\", \"[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to ShowInterstitials with \\\"\\\"\", \"[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp waiting for user response to ShowInterstitials \\\"\\\"\", \"[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp continues with user response \\\"ShowInterstitials\\\"\", \"[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to SiteLicenseSeatCheckout with \\\"\\\"\", \"[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to DelayLaunch with \\\"\\\"\", \"[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to CreatingProcess with \\\"\\\"\", \"[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp waiting for user response to CreatingProcess \\\"\\\"\", \"[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp continues with user response \\\"CreatingProcess\\\"\", \"[2026-12-20 12:02:39] Game process added : AppID 3195580 \\\"'~/Library/Application Support/Steam/steamapps/common/lily'\\\\''s world XD/lily'\\\\''s world XD.app'\\\", ProcID 57657, IP 0.0.0.0:0\", \"[2026-12-20 12:02:3"
+    },
+    {
+      "id": "S11",
+      "name": "Steam quits again (back to the closed baseline)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "S12",
+      "name": "game preferences restored to the baseline (Unity screen keys written by the runs)",
+      "ok": true,
+      "detail": "changed by runs=True"
+    },
+    {
+      "id": "S13",
+      "name": "report: saves and Steam Cloud state after the runs (kept, not deleted)",
+      "ok": true,
+      "detail": "saves before=None after=None; remotecache changed=False"
+    }
+  ]
+}

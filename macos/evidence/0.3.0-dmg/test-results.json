@@ -1,0 +1,238 @@
+{
+  "passed": 38,
+  "total": 38,
+  "results": [
+    {
+      "id": "T01",
+      "name": "payload manifest and Runtime.zip verify",
+      "ok": true,
+      "detail": "payload ok: Lily CN 0.3.0, 29 files, Runtime.zip c1e6bbb85c5ac9c0594d1efad83f0a129f38cedd11c193758ddbbf937e298b22"
+    },
+    {
+      "id": "T02",
+      "name": "finds the game in a second Steam library via libraryfolders.vdf",
+      "ok": true,
+      "detail": "{\n  \"buildOK\" : true,\n  \"canInstall\" : true,\n  \"checks\" : [\n    {\n      \"detail\" : \"\\/tmp\\/lilycn-t9\\/lib2\\/steamapps\\/common\\/lily's world XD\",\n      \"label\" : \"游戏位置\",\n      \"state\" : \"ok\"\n    },\n    {\n      \"detail\" : \"Build 27263652\",\n      \"label\" : \"Steam 版本\",\n      \"state\" : \"ok\"\n    },\n    {\n      \"detail\" : \"8\\/8 个关键文件与 Build 27263652 一致\",\n      \"label\" : \"游戏文件\",\n      \"state\" : \"ok\"\n    },\n    {\n      \"detail\" : \"原版签名完好（codesign --verify --deep --strict）\",\n      \"label\" : \"应用签名\",\n      \"state\" : \"ok\"\n    },\n    {\n      \"detail\" : \"未安装\",\n      \"label\" : \"已安装\",\n      \"state\" : \"info\"\n  "
+    },
+    {
+      "id": "T03",
+      "name": "reads both fake Steam accounts' launch options",
+      "ok": true,
+      "detail": "{\"10001\": \"\", \"10002\": \"-windowed\"}"
+    },
+    {
+      "id": "T04",
+      "name": "hash mismatch blocks install and writes nothing",
+      "ok": true,
+      "detail": "ERROR: 游戏版本不匹配（level5），请等待补丁适配。未做任何改动。"
+    },
+    {
+      "id": "T05",
+      "name": "test-only override is refused outside test mode",
+      "ok": true,
+      "detail": "refused: test-only flag (needs LILYCN_INSTALLER_TEST=1)"
+    },
+    {
+      "id": "T06",
+      "name": "folder without the game app is rejected with a clear message",
+      "ok": true,
+      "detail": "ERROR: 所选文件夹里没有 lily's world XD.app。请选择 Steam 的游戏文件夹或其中的 .app。"
+    },
+    {
+      "id": "T07",
+      "name": "another app with the same name is rejected",
+      "ok": true,
+      "detail": "ERROR: 所选 .app 不是 Steam 版 lily's world XD。"
+    },
+    {
+      "id": "T08",
+      "name": "dry run lists the files and changes nothing",
+      "ok": true,
+      "detail": "将写入 29 个文件（新建 29，替换 0），新建 4 个文件夹：\n  .doorstop_version\n  BepInEx/core/0Harmony.dll\n  BepInEx/core/AssetRipper.Primitives.dll\n  BepInEx/core/BepInEx.Core.dll\n  BepInEx/core/BepInEx.Core.xml\n  BepInEx/core/BepInEx.Preloader.Core.dll\n  BepInEx/core/BepInEx.Preloader.Core.xml\n  BepInEx/core/BepInEx.Unity.Common.dll\n  BepInEx/core/BepInEx.Unity.Common.xml\n  BepInEx/core/BepInEx.Unity.Mono.Preloader.dll\n  BepInEx/core/BepInEx.Unity.Mono.Preloader.xml\n  BepInEx/core/BepInEx.Unity.Mono.dll\n  BepInEx/core/BepInEx.Unity.Mono.xml\n  BepInEx/core/Mono.Cecil.Mdb.dll\n  BepInEx/core/Mono.Cecil.Pdb.dll\n  BepInE"
+    },
+    {
+      "id": "T09",
+      "name": "install writes all 29 payload files with matching SHA-256",
+      "ok": true,
+      "detail": "已安装 Lily CN 0.3.0：29 个文件。"
+    },
+    {
+      "id": "T10",
+      "name": "run_bepinex.sh and libdoorstop.dylib are executable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "T11",
+      "name": "game .app signature and 8 guard files unchanged after install",
+      "ok": true,
+      "detail": "guard 8/8, codesign valid"
+    },
+    {
+      "id": "T12",
+      "name": "install record written, no journal or staging left",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "T13",
+      "name": "nothing outside the payload and record was created",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "T14",
+      "name": "second install is a verified no-op",
+      "ok": true,
+      "detail": "Lily CN 0.3.0 已安装，文件校验通过，无需改动。"
+    },
+    {
+      "id": "T15",
+      "name": "status reports the installed version as intact",
+      "ok": true,
+      "detail": "{\n  \"buildOK\" : true,\n  \"canInstall\" : true,\n  \"checks\" : [\n    {\n      \"detail\" : \"\\/tmp\\/lilycn-t9\\/lib-fresh\\/steamapps\\/common\\/lily's world XD\",\n      \"label\" : \"游戏位置\",\n      \"state\" : \"ok\"\n    },\n    {\n      \"detail\" : \"Build 27263652\",\n      \"label\" : \"Steam 版本\",\n      \"state\" : \"ok\"\n    },\n "
+    },
+    {
+      "id": "T16",
+      "name": "uninstall returns a fresh install to the exact pre-install tree",
+      "ok": true,
+      "detail": "已卸载 Lily CN 0.3.0，删除 29 个文件。"
+    },
+    {
+      "id": "T17",
+      "name": "signature and guard files still valid after uninstall",
+      "ok": true,
+      "detail": "guard 8/8, codesign valid"
+    },
+    {
+      "id": "T18",
+      "name": "repeated uninstall is safe",
+      "ok": true,
+      "detail": "未安装 Lily CN，无需卸载。"
+    },
+    {
+      "id": "T19",
+      "name": "existing BepInEx config and other plugins are kept; replaced file is backed up",
+      "ok": true,
+      "detail": "已安装 Lily CN 0.3.0：29 个文件，原有 1 个文件已备份到 /tmp/lilycn-t9/support/backups/20261220-115855-23D52B。"
+    },
+    {
+      "id": "T20",
+      "name": "uninstall restores the foreign file and leaves other mods untouched",
+      "ok": true,
+      "detail": "已卸载 Lily CN 0.3.0，删除 29 个文件。"
+    },
+    {
+      "id": "T21",
+      "name": "a write failure mid-install rolls back to the pre-install tree",
+      "ok": true,
+      "detail": "ERROR: 安装失败，已恢复到安装前状态。原因：测试：模拟第 11 个文件写入失败"
+    },
+    {
+      "id": "T22",
+      "name": "a crash leaves a journal; status flags it and install is blocked",
+      "ok": true,
+      "detail": "ERROR: 上次安装未完成，请先恢复到安装前状态。"
+    },
+    {
+      "id": "T23",
+      "name": "recover restores the pre-install tree after a crash",
+      "ok": true,
+      "detail": "recovered"
+    },
+    {
+      "id": "T24",
+      "name": "installer log records the failure, the crash and the recovery",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "T25",
+      "name": "update from 0.2.9-test repairs files and keeps a snapshot",
+      "ok": true,
+      "detail": "已安装 Lily CN 0.3.0：29 个文件，原有 29 个文件已备份到 /tmp/lilycn-t9/support/backups/20261220-115905-4B43C2。"
+    },
+    {
+      "id": "T26",
+      "name": "rollback returns to the previous install (including its damaged file)",
+      "ok": true,
+      "detail": "已回滚到 Lily CN 0.2.9-test。"
+    },
+    {
+      "id": "T27",
+      "name": "second rollback returns to the pre-install tree",
+      "ok": true,
+      "detail": "已回滚到安装前状态。"
+    },
+    {
+      "id": "T28",
+      "name": "launch options are never written while Steam runs",
+      "ok": true,
+      "detail": "ERROR: Steam 正在运行。请先完全退出 Steam（Steam › 退出 Steam），再自动设置启动选项。"
+    },
+    {
+      "id": "T29",
+      "name": "an existing non-empty launch option needs explicit replacement",
+      "ok": true,
+      "detail": "ERROR: Steam 账户 10002 已有启动选项“-windowed”。确认替换后才会改动。"
+    },
+    {
+      "id": "T30",
+      "name": "dry run of the launch-option write changes nothing",
+      "ok": true,
+      "detail": "预演：将为 2 个 Steam 账户写入 \"/tmp/lilycn-t9/lib-launch/steamapps/common/lily's world XD/run_bepinex.sh\" %command%"
+    },
+    {
+      "id": "T31",
+      "name": "both accounts get the full, quoted run_bepinex.sh path; other apps' settings untouched",
+      "ok": true,
+      "detail": "已为 2 个 Steam 账户写入启动选项（原文件已备份）。现在可以打开 Steam 启动游戏。"
+    },
+    {
+      "id": "T32",
+      "name": "original localconfig.vdf files were backed up",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "T33",
+      "name": "uninstall restores both accounts' original launch options byte for byte",
+      "ok": true,
+      "detail": "已卸载 Lily CN 0.3.0，删除 29 个文件。\n已恢复 Steam 账户 10001 的启动选项。\n已恢复 Steam 账户 10002 的启动选项。"
+    },
+    {
+      "id": "T38",
+      "name": "a relative ./run_bepinex.sh value is migrated to the full path without asking, and restored on uninstall",
+      "ok": true,
+      "detail": "已为 2 个 Steam 账户写入启动选项（原文件已备份）。现在可以打开 Steam 启动游戏。 | 已卸载 Lily CN 0.3.0，删除 29 个文件。\n已恢复 Steam 账户 10001 的启动选项。\n已恢复 Steam 账户 10002 的启动选项。"
+    },
+    {
+      "id": "T34",
+      "name": "a manually copied LilyCN folder is neither overwritten nor deleted",
+      "ok": true,
+      "detail": "ERROR: 发现不是本安装器写入的 BepInEx/plugins/LilyCN，未做改动。请先手动移走它。 | ERROR: 这些 Lily CN 文件不是本安装器写入的，未做改动。"
+    },
+    {
+      "id": "T35",
+      "name": "install refuses while the game is running",
+      "ok": true,
+      "detail": "ERROR: 游戏正在运行，请先退出游戏再安装。"
+    },
+    {
+      "id": "T37",
+      "name": "UI pages render: detect, confirm, done, status, uninstall confirm, removed, mismatch, not found",
+      "ok": true,
+      "detail": "['01-detect.png', '02-confirm-install.png', '03-done-launch-options.png', '04-status.png', '05-confirm-uninstall.png', '06-uninstalled.png', '07-version-mismatch.png', '08-not-found.png']"
+    },
+    {
+      "id": "T36",
+      "name": "the real Steam install was not modified by the test run",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "manifest": {
+    "patchVersion": "0.3.0",
+    "payload": "c1e6bbb85c5ac9c0594d1efad83f0a129f38cedd11c193758ddbbf937e298b22"
+  }
+}

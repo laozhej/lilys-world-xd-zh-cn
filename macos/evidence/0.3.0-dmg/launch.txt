@@ -1,0 +1,11 @@
+opened: /tmp/lilycn-launch/安装 Lily CN 中文补丁.app
+running: pid 54954 after 6 s
+54954   00:06 /private/tmp/lilycn-launch/安装 Lily CN 中文补丁.app/Contents/MacOS/LilyCNInstaller
+status as the window sees it:
+[ok] 游戏位置: ~/Library/Application Support/Steam/steamapps/common/lily's world XD
+[ok] Steam 版本: Build 27263652
+[ok] 游戏文件: 8/8 个关键文件与 Build 27263652 一致
+[ok] 应用签名: 原版签名完好（codesign --verify --deep --strict）
+[info] 已安装: 未安装
+[warn] 启动选项: Steam 账户 <steam-account>：未设置
+quit cleanly

@@ -1,0 +1,28 @@
+[Message: Preloader] BepInEx 6.0.0-be.793 - lily's world XD (12/17/2026 2:45:39 PM)
+[Message: Preloader] Built from commit dbc82f05b8ea34833de5b6a723eb60dd8398e0b1
+[Info   :   BepInEx] System platform: macOS Unknown (kernel 27.3.0.0) 64-bit ARM64
+[Info   :   BepInEx] Process bitness: 64-bit (x64)
+[Info   : Preloader] Running under Unity 2022.3.62f2
+[Info   : Preloader] CLR runtime version: 4.0.30319.42000
+[Info   : Preloader] Supports SRE: True
+[Message: Preloader] Preloader started
+[Info   :AssemblyPatcher] Loaded 1 patcher type from [BepInEx.Unity.Mono.Preloader 6.0.0.0]
+[Info   : Preloader] 1 patcher plugin loaded
+[Info   : Preloader] 187 assemblies discovered
+[Message:AssemblyPatcher] Executing 1 patch(es)
+[Message: Preloader] Preloader finished
+[Message:   BepInEx] Chainloader initialized
+[Info   :   BepInEx] 1 plugin to load
+[Info   :   BepInEx] Loading [Lily CN 0.3.0]
+[Info   :   Lily CN] Mac build 27263652 verified 8/8 in 2438 ms
+[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6
+[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187
+[Message:   BepInEx] Chainloader startup complete
+[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 
+[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37
+[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19
+[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14
+[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=
+[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN
+[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16
+[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN

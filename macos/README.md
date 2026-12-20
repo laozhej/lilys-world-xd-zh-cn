@@ -15,6 +15,20 @@
 
 启动器采用本地临时签名，未使用 Developer ID，也未做 Apple 公证。下载后的安全提示可能因系统和文件来源而异。请核对分发来源和压缩包摘要，不要关闭系统安全保护。启动器包含 arm64 和 x86_64，Intel 实机未经验证。
 
+## 0.3.0 DMG 安装器（可发布候选，未签名，未发布）
+
+`LilyCN-0.3.0-macOS-unsigned.dmg` 内含中文安装器“安装 Lily CN 中文补丁”。它把 BepInEx 6.0.0-be.793 和 Lily CN 0.3.0 Mac 插件装进 Steam 游戏目录，与 `lily's world XD.app` 同级，再由 Steam 启动选项加载。启动选项必须写成带引号的完整路径 `"<游戏目录>/run_bepinex.sh" %command%`，因为 Mac 版 Steam 不按游戏目录解析 `./run_bepinex.sh`。安装器会生成并复制这一行，也可以在 Steam 退出时自动写入。安装器提供状态、卸载和回滚，不改动 `.app` 及其签名。它与上面的启动器是两种形态，请勿混用。源码、构建和测试见 [packaging/](packaging/README.md)，报告见 [T9_dmg_packaging.md](packaging/T9_dmg_packaging.md)。
+
+2026-12-20 在 macOS 27.3、Apple Silicon 上构建，安装器构建号 131。实测结果：
+
+- 自动化测试 38 项全部通过，测试对象是本机 Steam 版的 APFS 克隆。
+- 真实游戏目录的安装、冒烟启动、卸载循环，10 项全部通过。
+- 经真实 Steam 启动选项启动，13 项全部通过。Steam 通过 `run_bepinex.sh` 启动游戏，日志确认 `Loading [Lily CN 0.3.0]`、`verified 8/8`、`I2 text=352/352`，1,982 个预热字形无缺失，开始页为简体中文。卸载后 Steam 直接启动原版。
+- 游戏目录、签名和偏好设置均恢复原状。
+- 本游戏的 Steam Cloud 只同步 Windows。
+- 安装器为 ad-hoc 签名，未公证，Gatekeeper 会拦截下载副本。
+
+记录见 [evidence/0.3.0-dmg](evidence/0.3.0-dmg/)。
 ## 0.2.1 构建与核验
 
 [下载 macOS 安装包](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.2.1/LilyCN-0.2.1-macOS.zip) · [校验值](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.2.1/LilyCN-0.2.1-macOS.sha256) · [构建记录](evidence/package-0.2.1.json)

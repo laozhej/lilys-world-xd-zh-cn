@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "product": "Lily CN",
+  "patchVersion": "0.3.0",
+  "dataSchema": 1,
+  "game": {
+    "appId": "3195580",
+    "buildid": "27263652",
+    "bundleId": "com.SonderingEmily.lily-s-world-XD"
+  },
+  "guardHashes": {
+    "Managed/Assembly-CSharp.dll": "a0d6049c5e456435df8ae3cfe2ccc9a924868675cbefa4ba41e61690a841b957",
+    "level1": "5adcd41790d2ce91a40cc0489a983b2b4eb17380fb4575beee7d3b4ff7d6066e",
+    "level2": "29438ab1a46cb345091bd42466fafdfc705494b70a54e336a9bce3d15d7b339c",
+    "level3": "8ce162f7e460ef06ee4f999ad16eed856075dbf53a4f2a93c0b0235749147198",
+    "level4": "1c890b24c52cefd0b3a6ea1fb524332449c912df9786697ea76ab2290b76474e",
+    "level5": "fcf691af3e14be92ca2ebd19c0be8bdeef9274f6e09b1fb47bbf957f6ebbedac",
+    "resources.assets": "d6e54151bf0f170ebe5d603f038367d06a1ff7f33b6ab460e593f28bb4097ec6",
+    "sharedassets2.assets": "ff229513d72f0114ec690eb42a9eda23ce6e701c16f7a7b1fa980d4758de7978"
+  },
+  "payload": "c1e6bbb85c5ac9c0594d1efad83f0a129f38cedd11c193758ddbbf937e298b22",
+  "dataFiles": {
+    ".doorstop_version": "aab86e1db7618ee7d82b374862d73b7494e0267fa201410012a775de66f5eaba",
+    "BepInEx/core/0Harmony.dll": "9710c782b13742fa23b9fc2c3608263ba6f1d08ef1342898fc26a8f539d3f247",
+    "BepInEx/core/AssetRipper.Primitives.dll": "80d06dca66453b0fc8aa0ee001d817d076e8e1cb71347e78d22fceae25f3f48f",
+    "BepInEx/core/BepInEx.Core.dll": "913d8ca61674cc0ec16acdfd193245c9220c14b2ea08974f232d74e726a8480f",
+    "BepInEx/core/BepInEx.Core.xml": "6093581edd3f53f496d0ebdc1505199b3c88e7c8a965d506cf4305bc1173862a",
+    "BepInEx/core/BepInEx.Preloader.Core.dll": "1d4f5eb020d73eed8dd88c170a93c879d4f52881e088d9a3318e323ebb8c3be5",
+    "BepInEx/core/BepInEx.Preloader.Core.xml": "0111f3cb06eaf458f924c02d4bdb0c190e14b1d185908fb445fe47e19e18c201",
+    "BepInEx/core/BepInEx.Unity.Common.dll": "ad36fb198f15532328f6a82be88dfc4ab6eb50d405798cdce9821249701bb5c1",
+    "BepInEx/core/BepInEx.Unity.Common.xml": "d3164c64d07fffbd4e5a28dd4a7201d4971bf15f5d471fc919d4707009fc9114",
+    "BepInEx/core/BepInEx.Unity.Mono.Preloader.dll": "63faa874071b1d1fa6aad54f0474520aedc65aceac9d7e8b5c99142a03200655",
+    "BepInEx/core/BepInEx.Unity.Mono.Preloader.xml": "f4e5cf80a35cedde1c8c1cd5e6a9cce212150a81c54b6c108b3df26613863304",
+    "BepInEx/core/BepInEx.Unity.Mono.dll": "80bb337ac9e2c84950459a6114ea4c69b7faf1c1f49b37a855aed81741f3dfc4",
+    "BepInEx/core/BepInEx.Unity.Mono.xml": "4aef7cd5fa416809df0ec0ad4c9c5fa1a1ddb5d9ed67ab76f168441221a887c8",
+    "BepInEx/core/Mono.Cecil.Mdb.dll": "5896d1898f616701fff18f3b2c71e6b844d2390ef9f41e1c5fccce8cb27c698e",
+    "BepInEx/core/Mono.Cecil.Pdb.dll": "174db44a067f58561510af746f3caeb032037762c57a31c8d9ee32db25174984",
+    "BepInEx/core/Mono.Cecil.Rocks.dll": "54ac539fb5ddc8b44c0e9acd0fcb7324f89d1a072edf8ebc1b06dd691e3d3927",
+    "BepInEx/core/Mono.Cecil.dll": "7ae470288fff4a402899c254d0a76cefef55877f5c54f96e83c797cc5bb6e2f6",
+    "BepInEx/core/MonoMod.RuntimeDetour.dll": "6120a4a1fa3287b149f408eeac04c017c6453e8fd69dbc5d12f1489c087385ab",
+    "BepInEx/core/MonoMod.Utils.dll": "c764fa0141e3b9308ae25808baea11feabc0b4843ecfc28ec5c5cc470d6ab420",
+    "BepInEx/core/SemanticVersioning.dll": "8603f22e2d552a37a9b59474e952fad4320b53b20a902ab639e7a2adddf4fa3e",
+    "BepInEx/plugins/LilyCN/Font-Licenses.txt": "85a397ff7bb48759d917049d03bf50fd0cb5f66181a76d262e307566f6c404fa",
+    "BepInEx/plugins/LilyCN/LilyCN-Ink.ttf": "af75809951410f6e8bb598ccc10c7987a63c37afd1860ef2faed2142b79d57c8",
+    "BepInEx/plugins/LilyCN/LilyCN-Pixel.ttf": "cd05c64757b828b25ed25a897fc9df51a036504f92ffdff8859b1de9d70ce38c",
+    "BepInEx/plugins/LilyCN/LilyCN-Pop.ttf": "b372e2de210f488784ee087fa710fc38f3e724dc23bb4e145f1de5a8e3eb8579",
+    "BepInEx/plugins/LilyCN/LilyCN.dll": "161dffb3dc84ea87e2dfbaa0e455276fefeb1fbaf95243e3a3c55d2b25a1c62b",
+    "BepInEx/plugins/LilyCN/zh-CN.json": "d5fa0a26082d1549048c0b182b3d6d1857eecfe81ba923f2b4f8e686c10afec7",
+    "changelog.txt": "e917ccff0d33bb9617ea9502c3dc2df58eb38f08391c3f4a426220070e6d8d01",
+    "libdoorstop.dylib": "68a53bf977712692aed66f4acddfd8b722b9fa404624309c74e97c928009b758",
+    "run_bepinex.sh": "8ebb33c63465a915b16eff61b53e4f78b22d7861c3327e0272ef605c12e2ce5d"
+  },
+  "executable": [
+    "libdoorstop.dylib",
+    "run_bepinex.sh"
+  ],
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "sourceInventory": "BepInEx-Unity.Mono-macos-x64-6.0.0-be.793+dbc82f0 (fc30e035972c71e0db569098c6a34a6fe61da146a887f94fbfaf4eb6c106150f); Lily CN 0.3.0 Mac plugin 161dffb3dc84ea87e2dfbaa0e455276fefeb1fbaf95243e3a3c55d2b25a1c62b; catalog d5fa0a26082d1549048c0b182b3d6d1857eecfe81ba923f2b4f8e686c10afec7"
+}

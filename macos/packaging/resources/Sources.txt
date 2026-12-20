@@ -1,0 +1,28 @@
+Lily CN macOS 0.3.0 (DMG installer)
+
+Upstream loader and libraries in Contents/Resources/payload/Runtime.zip
+
+BepInEx 6.0.0-be.793+dbc82f0 (Unity Mono, macOS)
+https://builds.bepinex.dev/projects/bepinex_be/793/BepInEx-Unity.Mono-macos-x64-6.0.0-be.793%2Bdbc82f0.zip
+SHA-256 fc30e035972c71e0db569098c6a34a6fe61da146a887f94fbfaf4eb6c106150f
+https://github.com/BepInEx/BepInEx/tree/dbc82f05b8ea34833de5b6a723eb60dd8398e0b1
+https://github.com/BepInEx/BepInEx/archive/dbc82f05b8ea34833de5b6a723eb60dd8398e0b1.zip
+
+UnityDoorstop 4.6.0
+https://github.com/NeighTools/UnityDoorstop/tree/v4.6.0
+https://github.com/NeighTools/UnityDoorstop/archive/refs/tags/v4.6.0.zip
+
+HarmonyX 2.10.2
+https://github.com/BepInEx/HarmonyX/tree/v2.10.2
+MonoMod 22.07.31.01
+https://github.com/MonoMod/MonoMod/tree/v22.07.31.01
+Mono.Cecil 0.10.4
+https://github.com/jbevain/cecil/tree/0.10.4
+AssetRipper.Primitives 3.2.0
+https://www.nuget.org/packages/AssetRipper.Primitives/3.2.0
+SemanticVersioning 2.0.2
+https://www.nuget.org/packages/SemanticVersioning/2.0.2
+
+The native loader, launcher script and managed loader libraries are unmodified.
+The separate license files include copyright notices and license terms.
+Font-Licenses.txt covers the three bundled font subsets.

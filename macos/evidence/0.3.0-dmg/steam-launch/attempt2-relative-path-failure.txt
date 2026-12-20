@@ -1,0 +1,16 @@
+# Second attempt, launch option ./run_bepinex.sh %command% (relative): Steam on macOS cannot spawn it
+[2026-12-20 11:48:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to CreatingProcess with ""
+[2026-12-20 11:48:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp waiting for user response to CreatingProcess ""
+[2026-12-20 11:48:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp continues with user response "CreatingProcess"
+[2026-12-20 11:48:17] ./run_bepinex.sh\0~/Library/Application Support/Steam/steamapps/common/lily's world XD/lily's world XD.app\0
+[2026-12-20 11:48:17] src/clientdll/user.cpp (8232) : Failed to spawn process
+[2026-12-20 11:48:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp failed with AppError_46 with "OS Error 260"
+[2026-12-20 11:49:32] GameAction [AppID 3195580, ActionID 2] : LaunchApp changed task to CreatingProcess with ""
+[2026-12-20 11:49:32] GameAction [AppID 3195580, ActionID 2] : LaunchApp waiting for user response to CreatingProcess ""
+[2026-12-20 11:49:32] GameAction [AppID 3195580, ActionID 2] : LaunchApp continues with user response "CreatingProcess"
+[2026-12-20 11:49:32] ./run_bepinex.sh\0~/Library/Application Support/Steam/steamapps/common/lily's world XD/lily's world XD.app\0
+[2026-12-20 11:49:32] src/clientdll/user.cpp (8232) : Failed to spawn process
+[2026-12-20 11:49:32] GameAction [AppID 3195580, ActionID 2] : LaunchApp failed with AppError_46 with "OS Error 260"
+[2026-12-20 11:52:08] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to CreatingProcess with ""
+[2026-12-20 11:52:08] GameAction [AppID 3195580, ActionID 1] : LaunchApp waiting for user response to CreatingProcess ""
+[2026-12-20 11:52:08] GameAction [AppID 3195580, ActionID 1] : LaunchApp continues with user response "CreatingProcess"

@@ -1,0 +1,39 @@
+[2026-12-20 12:00:52] Console Log Start
+[2026-12-20 12:01:16] ExecuteSteamURL: "steam://open/steam://rungameid/3195580"
+[2026-12-20 12:01:16] ExecuteSteamURL: "steam://rungameid/3195580"
+[2026-12-20 12:01:16] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to RunningInstallScript with ""
+[2026-12-20 12:01:16] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to SynchronizingCloud with ""
+[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to SynchronizingStats with ""
+[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to ShowInterstitials with ""
+[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp waiting for user response to ShowInterstitials ""
+[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp continues with user response "ShowInterstitials"
+[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to SiteLicenseSeatCheckout with ""
+[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to DelayLaunch with ""
+[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to CreatingProcess with ""
+[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp waiting for user response to CreatingProcess ""
+[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp continues with user response "CreatingProcess"
+[2026-12-20 12:01:17] ~/Library/Application Support/Steam/steamapps/common/lily's world XD/run_bepinex.sh\0~/Library/Application Support/Steam/steamapps/common/lily's world XD/lily's world XD.app\0
+[2026-12-20 12:01:17] Game process added : AppID 3195580 ""~/Library/Application Support/Steam/steamapps/common/lily's world XD/run_bepinex.sh" '~/Library/Application Support/Steam/steamapps/common/lily'\''s world XD/lily'\''s world XD.app'", ProcID 56076, IP 0.0.0.0:0
+[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to WaitingGameWindow with ""
+[2026-12-20 12:01:17] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to Completed with ""
+[2026-12-20 12:01:58] ExecuteSteamURL: "steam://open/steam://exit"
+[2026-12-20 12:02:02] Game process removed: AppID 3195580 ""~/Library/Application Support/Steam/steamapps/common/lily's world XD/run_bepinex.sh" '~/Library/Application Support/Steam/steamapps/common/lily'\''s world XD/lily'\''s world XD.app'", ProcID 56076 
+[2026-12-20 12:02:14] Console Log Start
+[2026-12-20 12:02:38] ExecuteSteamURL: "steam://open/steam://rungameid/3195580"
+[2026-12-20 12:02:38] ExecuteSteamURL: "steam://rungameid/3195580"
+[2026-12-20 12:02:38] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to RunningInstallScript with ""
+[2026-12-20 12:02:38] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to SynchronizingCloud with ""
+[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to SynchronizingStats with ""
+[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to ShowInterstitials with ""
+[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp waiting for user response to ShowInterstitials ""
+[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp continues with user response "ShowInterstitials"
+[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to SiteLicenseSeatCheckout with ""
+[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to DelayLaunch with ""
+[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to CreatingProcess with ""
+[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp waiting for user response to CreatingProcess ""
+[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp continues with user response "CreatingProcess"
+[2026-12-20 12:02:39] Game process added : AppID 3195580 "'~/Library/Application Support/Steam/steamapps/common/lily'\''s world XD/lily'\''s world XD.app'", ProcID 57657, IP 0.0.0.0:0
+[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to WaitingGameWindow with ""
+[2026-12-20 12:02:39] GameAction [AppID 3195580, ActionID 1] : LaunchApp changed task to Completed with ""
+[2026-12-20 12:03:08] Game process removed: AppID 3195580 "'~/Library/Application Support/Steam/steamapps/common/lily'\''s world XD/lily'\''s world XD.app'", ProcID 57657 
+[2026-12-20 12:03:17] ExecuteSteamURL: "steam://open/steam://exit"

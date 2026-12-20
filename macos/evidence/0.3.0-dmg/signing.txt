@@ -1,0 +1,44 @@
+## codesign -dv --verbose=2
+Executable=~/Documents/REA projects/lilys-world-xd-zh-handoff/packaging/build/安装 Lily CN 中文补丁.app/Contents/MacOS/LilyCNInstaller
+Identifier=local.lilysworld.cn.installer
+Format=app bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=1278 flags=0x10002(adhoc,runtime) hashes=33+3 location=embedded
+Signature=adhoc
+Info.plist entries=14
+TeamIdentifier=not set
+Runtime Version=27.3.0
+Sealed Resources version=2 rules=13 files=12
+Internal requirements count=0 size=12
+Total signatures=1
+Chosen signature=1
+
+## codesign --verify --deep --strict
+build/安装 Lily CN 中文补丁.app: valid on disk
+build/安装 Lily CN 中文补丁.app: satisfies its Designated Requirement
+
+## lipo -info
+Architectures in the fat file: build/安装 Lily CN 中文补丁.app/Contents/MacOS/LilyCNInstaller are: x86_64 arm64 
+
+## hdiutil verify
+verified   CRC32 $0E1A65A3
+hdiutil: verify: checksum of "~/Documents/REA projects/lilys-world-xd-zh-handoff/dist/LilyCN-0.3.0-macOS-unsigned.dmg" is VALID
+
+## hdiutil imageinfo
+hdiutil: WARNING: 'hdiutil imageinfo ...' is deprecated. Please use 'diskutil image info ...' instead.
+Checksum Type: CRC32
+		Checksum Type: CRC32
+		Checksum Type: CRC32
+		Checksum Type: CRC32
+		Checksum Type: CRC32
+		Checksum Type: CRC32
+		Checksum Type: CRC32
+		Checksum Type: CRC32
+		Checksum Type: CRC32
+Format: UDZO
+
+## security find-identity -v -p codesigning
+     0 valid identities found
+
+## scripts/sign_notarize.sh
+SKIPPED: Developer ID Application identity or notary profile not available.
+identities found:      0 valid identities found

@@ -1,0 +1,66 @@
+{
+  "passed": 10,
+  "total": 10,
+  "steps": [
+    {
+      "id": "R01",
+      "name": "baseline recorded (game folder, signature, preferences, saves)",
+      "ok": true,
+      "detail": "273 entries outside the .app; saves folder exists=False"
+    },
+    {
+      "id": "R02",
+      "name": "DMG mounts read-only with the installer, README and licences",
+      "ok": true,
+      "detail": "['README-安装.txt', '安装 Lily CN 中文补丁.app', '许可与来源']"
+    },
+    {
+      "id": "R03",
+      "name": "installer from the DMG detects the real game and allows install",
+      "ok": true,
+      "detail": "{\n  \"buildOK\" : true,\n  \"canInstall\" : true,\n  \"checks\" : [\n    {\n      \"detail\" : \"\\/Users\\/<user>\\/Library\\/Application Support\\/Steam\\/steamapps\\/common\\/lily's world XD\",\n      \"label\" : \"游戏位置\",\n      \"state\" : \"ok\"\n    },\n    {\n      \"detail\" : \"Build 27263652\",\n      \"label\" : \"Steam 版本\",\n      \"state\" : \"ok\"\n    },\n    {\n      \"detail\" : \"8\\/8 个关键文件与 Build 27263652 一致\",\n      \"label\" : \"游戏文件\",\n      \"state\" : \"ok\"\n    },\n    {\n      \"detail\" : \"原版签名完好（codesign --verify --deep --strict）\",\n      \"label\" : \"应用签名\",\n      \"state\" : \"ok\"\n    },\n    {\n      \"detail\" : \"未安装\",\n      \"label\" : \"已安装\",\n      \"state\" : \"info\"\n    },\n    {\n      \"detail\" : \"Steam 账户 <steam-account>：未设置\",\n      \"label\" : \"启动选项\",\n      \"state\" : \"warn\"\n    }\n  ],\n  \"foreignPatch\" : false,\n  \"guardOK\" : true,\n  \"installed\" : null,\n  \"installedOK\" : false,\n  \"journalPending\" : false,\n  \"lastRunVerified\" : false,\n  \"launchOptions\" : {\n    \"<steam-account>\" : \"\"\n  },\n  \"root\" : \"\\/Users\\/<user>\\/Library\\/Application Support\\/Steam\\/steamapps\\/common\\/lily's world XD\",\n  \"running\" : false,\n  \"signatureOK\" : true\n}"
+    },
+    {
+      "id": "R04",
+      "name": "install into the real game folder",
+      "ok": true,
+      "detail": "已安装 Lily CN 0.3.0：29 个文件。"
+    },
+    {
+      "id": "R05",
+      "name": "status after install: intact, signature valid",
+      "ok": true,
+      "detail": "{\n  \"buildOK\" : true,\n  \"canInstall\" : true,\n  \"checks\" : [\n    {\n      \"detail\" : \"\\/Users\\/<user>\\/Library\\/Application Support\\/Steam\\/steamapps\\/common\\/lily's world XD\",\n      \"label\" : \"游戏位置\",\n      \"state\" : \"ok\"\n    },\n    {\n      \"detail\" : \"Build 27263652\",\n      \"label\" : \"Steam 版本\",\n      \"state\" : \"ok\"\n    },\n    {\n      \"detail\" : \"8\\/8 个关键文件与 Build 27263652 一致\",\n      \"label\" : \"游戏文件\",\n      \"state\" : \"ok\"\n    },\n    {\n      \"detail\" : \"原版签名完好（codesign --verify --deep --strict）\",\n      \"label\" : \"应用签名\",\n      \"state\" : \"ok\"\n    },\n    {\n      \"detail\" : \"Lily CN 0.3.0，29 个文件，校验通过\",\n      \"label\" : \"已安装\",\n      \"state\" : \"ok\"\n    },\n    {\n      \"detail\" : \"Steam 账户 <steam-account>：未设置\",\n      \"label\" : \"启动选项\",\n      \"state\" : \"warn\"\n    }\n  ],\n  \"foreignPatch\" : false,\n  \"guardOK\" : true,\n  \"installed\" : \"0.3.0\",\n  \"installedOK\" : true,\n  \"journalPending\" : false,\n  \"lastRunVerified\" : false,\n  \"launchOptions\" : {\n    \"<steam-account>\" : \"\"\n  },\n  \"root\" : \"\\/Users\\/<user>\\/Library\\/Application Support\\/Steam\\/steamapps\\/common\\/lily's world XD\",\n  \"running\" : false,\n  \"signatureOK\" : true\n}"
+    },
+    {
+      "id": "R06",
+      "name": "installed run_bepinex.sh loads BepInEx 793 and Lily CN 0.3.0 into the signed game",
+      "ok": true,
+      "detail": "[Message: Preloader] BepInEx 6.0.0-be.793 - lily's world XD (12/17/2026 2:45:39 PM)\n[Message:   BepInEx] Chainloader initialized\n[Info   :   BepInEx] Loading [Lily CN 0.3.0]\n[Info   :   Lily CN] Mac build 27263652 verified 8/8 in 2388 ms\n[Info   :   Lily CN] Answers chat=16 strip=10 login=7 help=6\n[Info   :   Lily CN] Catalog I2=352 Yarn=739 subtitles=402 TMP paths=4426 UI=187\n[Message:   BepInEx] Chainloader startup complete\n[Info   :   Lily CN] TMP NotoSansSC-Regular 2048x2048 multi=True atlases=3 warm=1982 missing=0 \n[Info   :   Lily CN] Typography Pixel family=LilyCN Pixel size=60 sample=37\n[Info   :   Lily CN] Typography Ink family=LilyCN Ink size=56 sample=19\n[Info   :   Lily CN] Typography Pop family=LilyCN Pop size=56 sample=14\n[Info   :   Lily CN] I2 text=352/352 font-resources=14 startup=Chinese (Simplified) saved=\n[Info   :   Lily CN] scene=0 language=Chinese (Simplified) code=zh-CN\n[Info   :   Lily CN] TMP scene=1 processors=24 mapped-now=16\n[Info   :   Lily CN] scene=1 language=Chinese (Simplified) code=zh-CN\nstill running after load: True; 16 s"
+    },
+    {
+      "id": "R07",
+      "name": "uninstall from the DMG installer",
+      "ok": true,
+      "detail": "已卸载 Lily CN 0.3.0，删除 29 个文件。"
+    },
+    {
+      "id": "R08",
+      "name": "game folder identical to the baseline (BepInEx logs and caches removed too)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "R09",
+      "name": "original app signature valid and 8 guard files unchanged",
+      "ok": true,
+      "detail": "guard 8/8, codesign valid"
+    },
+    {
+      "id": "R10",
+      "name": "player preferences and saves untouched (restored if the smoke run wrote any)",
+      "ok": true,
+      "detail": "prefs changed by run=True, restored=True"
+    }
+  ]
+}

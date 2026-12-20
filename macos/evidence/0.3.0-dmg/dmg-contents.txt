@@ -1,0 +1,14 @@
+README-安装.txt
+安装 Lily CN 中文补丁.app
+许可与来源
+
+AssetRipper.Primitives-3.2.0.txt
+BepInEx-6.txt
+BepInEx-changelog.txt
+Cecil-0.10.4.txt
+Font-Licenses.txt
+HarmonyX-2.10.2.txt
+MonoMod-22.07.31.01.txt
+SemanticVersioning-2.0.2.txt
+Sources.txt
+UnityDoorstop-4.6.0.txt

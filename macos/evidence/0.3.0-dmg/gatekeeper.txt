@@ -1,0 +1,42 @@
+## simulated download: quarantine attribute on the DMG
+0081;6b2752db;Safari;
+
+## spctl --assess --type open --context context:primary-signature (DMG)
+/tmp/lilycn-q.dmg: rejected
+source=no usable signature
+exit=3
+
+## quarantine attribute inherited by the app inside the mounted DMG
+xattr: /tmp/lilycn-qm/安装 Lily CN 中文补丁.app: No such xattr: com.apple.quarantine
+
+## spctl --assess --type execute (app)
+/tmp/lilycn-qm/安装 Lily CN 中文补丁.app: rejected
+exit=3
+
+## syspolicy_check distribution (app)
+Only one signature found in file:///tmp/lilycn-qm/%E5%AE%89%E8%A3%85%20Lily%20CN%20%E4%B8%AD%E6%96%87%E8%A1%A5%E4%B8%81.app, skipping dual signature check
+App has failed one or more pre-distribution checks.
+---------------------------------------------------------------
+Adhoc Signed App
+    Severity: Warning 
+    Full Error: This app is adhoc signed. While it may run locally, adhoc 
+        signed apps are not suitable for distribution. 
+    Type: Distribution Error 
+    Suggested Fix: Sign the app with a valid Developer ID certificate for 
+        distribution. 
+    Documentation: 
+        https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution 
+
+Notary Ticket Missing
+    File: 安装 Lily CN 中文补丁.app 
+    Severity: Fatal 
+    Full Error: A Notarization ticket is not stapled to this application. 
+    Type: Distribution Error 
+    Suggested Fix: If this application has already been uploaded to the Apple 
+        notary service, please make sure to attach the ticket with the `stapler 
+        staple` command. If not, please upload to the Apple notary service 
+        using Xcode or via `notarytool`. 
+    Documentation: 
+        https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution. 
+
+---------------------------------------------------------------

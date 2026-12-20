@@ -2,13 +2,13 @@
 
 这是 [lily's world XD](https://store.steampowered.com/app/3195580/) 的非官方简体中文补丁。它为游戏菜单、桌面、聊天与剧情对话、日记、游戏内网页和影音字幕提供中文显示。游戏中可随时按 F7 切换中英文，按住 F8 对照另一种语言。需要打字作答的谜题仍以英文答案为准，同时识别常见的中文说法。图形安装器能自动识别游戏和存档位置，并提供备份、校验、升级和卸载功能。
 
-**[Windows 安装器](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.3.0/LilyCN-0.3.0-Setup.exe)** · **[macOS 安装包（0.2.1）](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.2.1/LilyCN-0.2.1-macOS.zip)** · [更新说明与校验值](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/tag/v0.3.0)
+**[Windows 安装器](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.3.0/LilyCN-0.3.0-Setup.exe)** · **[macOS 安装器 DMG](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.3.0/LilyCN-0.3.0-macOS-unsigned.dmg)** · [更新说明与校验值](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/tag/v0.3.0)
 
 请先通过 [Steam](https://store.steampowered.com/app/3195580/) 安装原版游戏。仓库不含游戏本体。源码、测试截图和校对资料含剧情与谜题剧透。
 
 ![汉化后的主桌面，图标下方使用单行中文名称](evidence/layoutpagesShip2-desktop.png)
 
-**macOS 版**使用独立的 `Lily CN.app` 启动游戏，保持 Steam 已登录即可。请看 [Mac 版使用和验证范围](macos/README.md)。Mac 版目前仍为 0.2.1，已在 Apple Silicon Mac 上用发布包实测游戏内中文显示，Intel Mac 未实测。0.2.2 和 0.3.0 的修订尚未在 Mac 上构建和实测。以下安装和卸载步骤适用于 Windows。
+**macOS 版**从 0.3.0 起改用 DMG 安装器。打开 DMG 中的“安装 Lily CN 中文补丁”，安装后点“复制”，把带完整路径的一行粘贴到 Steam 的启动选项里，再从 Steam 启动游戏。0.3.0 已在 Apple Silicon Mac 上经 Steam 实测，Intel Mac 未实测。安装器未经 Apple 公证，首次打开时需在“系统设置 › 隐私与安全性”中点“仍要打开”。请看 [Mac 版使用和验证范围](macos/README.md)。以下安装和卸载步骤适用于 Windows。
 
 Windows 安装器适用于 Steam Windows x64 版 2.0，Unity 2022.3.62f2 Mono。运行包可离线安装，不需要 Python 或 .NET SDK。请保留原版游戏，通过 Steam 正常启动。
 
@@ -30,7 +30,7 @@ Windows 安装器适用于 Steam Windows x64 版 2.0，Unity 2022.3.62f2 Mono。
 
 ## 已安装旧版
 
-Windows 安装器会识别旧版。升级时保留存档与语言选项，退出游戏后可用“撤销升级”回到上一版。Mac 用户退出游戏和启动器后，解压新版并从新版应用启动即可。
+Windows 安装器会识别旧版。升级时保留存档与语言选项，退出游戏后可用“撤销升级”回到上一版。Mac 版 0.2.1 用户请退出游戏和启动器，移走旧的 `Lily CN.app`，再用 0.3.0 DMG 安装。两种形态不要同时使用。
 
 | 公开版 | 旧包标注 | Windows 升级方式 |
 |---|---|---|

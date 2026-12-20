@@ -18,3 +18,7 @@ __pycache__/
 .vs/
 Thumbs.db
 Desktop.ini
+macos/packaging/inputs/*
+!macos/packaging/inputs/inputs.sha256
+macos/packaging/build/
+macos/packaging/cache/
