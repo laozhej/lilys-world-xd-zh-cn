@@ -103,7 +103,7 @@ If unchecked, your PC/Steam details and webcam will be hidden and replaced with 
 <color=blue><b>irislovesdogs</b></color>: 可能是我多心了，可我不喜欢 Seraphine
 <color=red><b>lilypad89</b></color>: 你才见过她一次啊！搞什么鬼
 <color=red><b>lilypad89</b></color>: 她是在帮我，你怎么就不明白呢？？？
-<color=blue><b>irislovesdogs</b></color>: 你能不能也替我想想？
+<color=blue><b>irislovesdogs</b></color>: 你能不能也站在我的角度想想？
 <color=red><b>lilypad89</b></color>: 哦"
 4,ovfuim,level2:32609 Canvases/RecycleBin/Recyclebinparent/JournalThree/Text (1),keep,
 5,Nicholas Venuti,level2:32613 Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song1Button/Text/Album Text,keep,
@@ -161,7 +161,7 @@ If you or any of your relatives have a history of seizures or epilepsy, consult 
 
 
 "
-10,Iris Apology,level2:32670 Canvases/VideoPlayerIrisThreat/IrisThreatParent/Content/BottomPlayer (1)/IrisApologyTitle,text,Iris 的道歉视频
+10,Iris Apology,level2:32670 Canvases/VideoPlayerIrisThreat/IrisThreatParent/Content/BottomPlayer (1)/IrisApologyTitle,text,Iris 的道歉录音
 11,imusic.com/playlist/38duwi4,level2:32692 Canvases/DebugConsoleCanvas/DebugParent/MessengerInner/Top Box/TopBoxInner/AIMMessenger/AIMCanvas/AIMContainer/Scroll View/Viewport/Content/DATE/Playlistbutton/Text (TMP),keep,
 12,Enable location access?,level2:32713 Canvases/ScaryMazeAdvancedCanvas/ScaryMazeAdvancedParent/MazePopUpOneParent/BeigeBG/Inside/Title,text,允许访问位置信息吗？
 13,Photosensitive Seizure Warning,level2:32721 Canvases/SeziureWarningCanvas/SeizureWarning Parent/BeigeBG/Inside/Title,text,光敏性癫痫发作警告
@@ -172,7 +172,7 @@ video",level2:32731 Canvases/RecycleBin/Recyclebinparent/JournalOne/Text,text,�
 i know im not pretty. i don’t mean that in a self-deprecating way, it’s more like i am aware i am kind of ugly. even my own mom thinks I’m ugly. she hasn't said it outright but i can tell. last week, i was eating chips and she was like, ""do you realize how many calories are in that?"" i completely lost my appetite after that. life would be so much easier if i were prettier.<sprite name=""despair"">
 
 another big update: i got pills for my “depression.” so far i’ve just been getting terrible headaches from it but dr. whitmore told me i have to keeping taking them. honestly, i’m shaking even typing this. will i still be “me” on these meds? am i going to need medication to feel normal for the rest of my life? <sprite name=""cry""> i dont want people to think im some friendless freak who needs drugs to be “normal.” im sure someone at school will find out and ill be psycho girl soon enough.
-",level2:32733 Canvases/JournalOneCanvas/JournalOneParent/ScrollParent/Scroll View/Viewport/Content/Text (TMP),text,"你好呀！我开始写这本日记，是因为 Seraphine（我的心理咨询师）说我该找个地方，把心里想的事都写下来。最近我遇到了些“问题”。那……就写写这些事吧
+",level2:32733 Canvases/JournalOneCanvas/JournalOneParent/ScrollParent/Scroll View/Viewport/Content/Text (TMP),text,"你好呀！我开始写这本日记，是因为 Seraphine（我的心理治疗师）说我该找个地方，把心里想的事都写下来。最近我遇到了些“问题”。那……就写写这些事吧
 
 我知道自己不漂亮。我没在自嘲，就是心里清楚，我长得有点丑。连我亲妈都觉得我丑。她没明说过，可我看得出来。上周我正吃着薯片呢，她来了一句：“你知道这东西有多少热量吗？”我一下就没胃口了。要是我能长得漂亮点，日子该轻松多少啊。<sprite name=""despair"">
 
@@ -199,7 +199,7 @@ TTYL spoon buddy!!
 lily
 ",level2:32758 Canvases/EmailCanvas/EmailParent/LilysEmails/ListentoSongEmail/EmailText,text,"等等，他居然……？！:0
 
-啊啊啊，他还给你推荐歌？？接下来他就该亲手给你录一盘精选集了，到时候你俩婚礼上可一定得放啊 :) 嘿嘿 我去买三张 Modest Mouse 的票，马上回来。这样就能偷偷跟着你俩去第一次约会，顺便坐稳首席伴娘的位子……开玩笑啦
+啊啊啊，他还给你推荐歌？？接下来他就该亲手给你录一盘精选磁带了，到时候你俩婚礼上可一定得放啊 :) 嘿嘿 我去买三张 Modest Mouse 的票，马上回来。这样就能偷偷跟着你俩去第一次约会，顺便坐稳首席伴娘的位子……开玩笑啦
 
 化学作业是做第 36 页第 13-30 题，我还没动笔，所以这次没答案给你抄了哈哈
 
@@ -242,14 +242,14 @@ Please try our quiz to see how we can help you!",level2:32848 Canvases/Jumpscare
 25,"<b>Emily
 <size=80%><color=#D96CD8>RE: How are you?		 		      Today</b>
 <color=#676767>Hey [adminname]! It's good to hear from you. I definitely...",level2:32910 Canvases/EmailCanvas/EmailParent/Inboxes&Drafts/UserInbox/KennyEmailButton/Text (TMP),text,"<b>Emily
-<size=80%><color=#D96CD8>回复：你最近好吗？		 		      今天</b>
-<color=#676767>嗨，[adminname]！很高兴收到你的来信。我当然……"
+<size=80%><color=#D96CD8>回复：最近好吗？		 		      今天</b>
+<color=#676767>嗨，[adminname]！收到你的邮件真开心。我一定得……"
 26,"FUCK YOUR MOM
 lets use this when we need to say something just between us
 or to discuss our plans for world destruction MUAHAHHHAHAH XD",level2:32965 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/UnlockedSecretChat/NewDemo/Scroll View/Viewport/Content/DontWant/MessagesBatch1/IrisMessage (2)/TextContainer/Text (TMP),text,"你妈真他妈烦！
 以后有悄悄话，咱俩就来这儿说
 还可以用来商量咱俩毁灭世界的大计 哇哈哈哈哈哈 XD"
-27,hello!,level2:32973 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/HomeSecretChat/People/ShortTxtBubble/Hi,text,你好呀！
+27,hello!,level2:32973 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/HomeSecretChat/People/ShortTxtBubble/Hi,text,你好！
 28,"also, i added the ability for you guys to <b><color=""blue"">change the background color</color></b> of my blog! go try it :)",level2:32987 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post3/PostText (3),text,"对了，我还加了个新功能，你们现在可以自己<b><color=""blue"">换博客的背景色</color></b>啦！快去试试 :)"
 29," lily..please dont hate me for this but u KNOW somethings wrong with 
 Seraphine. 
@@ -257,7 +257,7 @@ my mom tried to research her cuz she said the way she acts is not right for a th
 She has creep vibes.
 ik ur mad at me right now but PLZ talk to my mom. shes really worried, lily.",level2:32992 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat Variant/UnlockedSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessageBatch2/Pair (2)/LilyMessage (2)/IrisMessage (4)/Text (TMP),text,"Lily……我这么说你别恨我，可你自己也知道 
 Seraphine 有问题啊。 
-我妈还试着查过她的底细，因为她说心理咨询师不该是这个样子的。 
+我妈还试着查过她的底细，因为她说心理治疗师不该是这个样子的。 
 那人让我瘆得慌。
 我知道你现在生我的气，可我求你了，跟我妈谈谈吧。Lily，她真的很担心你。"
 30,User and Alex,level2:32998 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/AlexSecretChat/Fin/ChatName/Name,text,用户和 Alex
@@ -290,7 +290,7 @@ Cam 1/4/2004 <3"
 39,Exposure (Photograph),level2:33127 Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song6Button/TitleArtistText,keep,
 40,Solved,level2:33128 Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song8Button/TitleArtistText,keep,
 41,Dress,level2:33129 Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song4Button/TitleArtistText,keep,
-42,"Sorry for the inconvenience, but we are performing maintenance on our forums. Please check back soon.",level2:33132 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/ToDelete/MaintenenceText,text,论坛维护中，给你带来不便，敬请谅解。请稍后再来。
+42,"Sorry for the inconvenience, but we are performing maintenance on our forums. Please check back soon.",level2:33132 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/ToDelete/MaintenenceText,text,论坛维护中，给您带来不便，敬请谅解。请稍后再来。
 43,"<b>Palster
 <size=80%><color=#D96CD8>Welcome to Palster!			 	01/03/2004</b>
 <color=#676767>Hey Lily! Thanks for joining Palster! Here's your account...",level2:33159 Canvases/EmailCanvas/EmailParent/Inboxes&Drafts/EmailList/Scroll View/Viewport/Content/GameObject/PalsterButton/Text (TMP),text,"<b>Palster
@@ -315,20 +315,20 @@ she knew i hung out w alex last weeknd when i told her i was going to the mall w
 THANKS FOR READING THIS!",level2:33396 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/AboutPage/QuestionText,text,"<color=""purple"">年龄：<color=""black"">16
 <color=#4F6A00>感情状况：<color=""black"">单身 :)
 <color=#009CA6>梦想：<color=""black"">成为畅销书作家
-<color=""red"">要一堆讨厌我的朋友，还是当个没朋友的倒霉蛋？ <color=""black"">当个没朋友的倒霉蛋 
-<color=#E57C00>养宠物吗？<color=""black""> 我有只猫叫 Dumpling！从 1993 年被妈妈抱回家起，她就一直陪着我。那时候 Dumpling 还是只小奶猫呢 <3
+<color=""red"">要一堆讨厌我的朋友，还是当个没朋友的倒霉蛋？<color=""black"">当个没朋友的倒霉蛋 
+<color=#E57C00>养宠物吗？<color=""black"">我有只猫叫 Dumpling！从 1993 年被妈妈抱回家起，她就一直陪着我。那时候 Dumpling 还是只小奶猫呢 <3
 <color=""blue"">最近迷上的东西：<color=""black"">茶、解谜、瑜伽
 谢谢你读到这里！"
 49,"some of you might be wondering, “lily, why did you start a blog?” today, i will answer that! my dream job is to be an author and a  <sprite name=""alien"">log is a way for me to practice more casual writing. hence, i started lily’s world XD!
 
 i'm so tired of living in my suburban town where nothing happens. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and ma<sprite name=""watermelon"">e them feel less alone. the sheer concept of reading is like magic, you get enter new worlds through reading scribbles on paper??
 
-",level2:33509 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog/Blog/PostsPage/DemoScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post3/PostText (2),text,"你们中间可能有人想问：“Lily，你为什么要开博客呀？”今天就来回答这个问题！我的梦想是当作家，写博客（<sprite name=""alien"">log）正好能让我练习用轻松随意的口吻写东西。所以就有了 lily’s world XD！
+",level2:33509 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog/Blog/PostsPage/DemoScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post3/PostText (2),text,"你们中间可能有人想问：“Lily，你为什么要开博客呀？”今天就来回答这个问题！我的梦想是当作家，写博客（<sprite name=""alien"">log）正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
 
 我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单（ma<sprite name=""watermelon"">e them feel less alone）。光是读书这件事就跟魔法一样，看看纸上那些弯弯曲曲的笔画，居然就能走进一个个新世界？？
 
 "
-50,"Saved <b> 1 time </b> on <color=#4276B9>January 14, 2006<color=""black"">.",level2:33596 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TAHome/White/Date,text,"共存档 <b> 1 次 </b>，存档日期为 <color=#4276B9>2006年1月14日<color=""black"">。"
+50,"Saved <b> 1 time </b> on <color=#4276B9>January 14, 2006<color=""black"">.",level2:33596 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TAHome/White/Date,text,"共存档 <b>1 次</b>，存档日期为 <color=#4276B9>2006年1月14日<color=""black"">。"
 51,CLARK,level2:33611 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/simonComments/SimonCommentsText/ClarkComment/Name,keep,
 52,"haiiiiii blog! today I want to tell you a little about my best friend, iris. she’ll be in a lot of future posts so she deserves a proper introduction.
 
@@ -339,7 +339,7 @@ Story time: when iris and I were in 7th grade, we were fighting with balloon swo
 recently we made time capsules to open when we’re adults! chec<sprite name=""watermelon"">  it out!
 ",level2:33621 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post2/PostText,text,"嗨——我的小博客！今天想跟你聊聊我最好的朋友 Iris。以后她肯定会在我的帖子里反复登场，当然得先好好介绍一下她啦。
 
-六年级那年，我们的妈妈在小区游泳池认识了，我俩也就成了朋友。从那时起，我们每天都要聊天。Iris 总能逗我笑，脑袋还超超超聪明（我写作业她总会帮我）。她是全世界最棒的画家，我已经等不及要去画廊看她的作品了 ;) 我们俩还超爱一起解谜。说真的，没了她我都不知道该怎么办，毕竟也就跟她在一起，再久我都不嫌烦哈哈 Iris 你要是看到了这篇，我爱你呀呀呀呀 一辈子的勺子搭档（spoon buddies 4 lyfe）。
+六年级那年，我们的妈妈在小区游泳池认识了，我俩也就成了朋友。从那时起，我们每天都要聊天。Iris 总能逗我笑，脑袋还超超超聪明（我写作业她总会帮我）。她是全世界最棒的画家，我已经等不及要去画廊看她的作品了 ;) 我们俩还超爱一起解谜。说真的，没了她我都不知道该怎么办，毕竟也就跟她在一起，再久我都不嫌烦哈哈 Iris 你要是看到了这篇，我爱你呀呀呀呀 一辈子的勺子搭档（spoon buddies 4 lyfe）。
 
 讲个故事吧。七年级那会儿，我和 Iris 拿气球做的剑比武，总把气球戳爆，惹得她妈妈老冲我们发火。我就想了个主意，干脆换勺子打！我俩争了半天也没分出谁赢了（明明就是我），最后决定以后站在同一边，一起当勺子搭档（spoon <sprite name=""alien"">uddies）。从那以后我俩就这么叫对方啦。
 
@@ -369,9 +369,9 @@ http://palster.com/profiles/alexm"
 58,MORE ABOUT SIMON,level2:33827 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/MoreAboutAlexPanel/MoreAboutAlexText,text,进一步了解 Simon
 59,"some of you might be wondering, “lily, why did you start a blog?” today, i will answer that! my dream job is to be an author and a  <sprite name=""alien"">log is a way for me to practice more casual writing. hence, i started lily’s world XD!
 
-i'm so tired of living in my suburban town where nothing happens. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So li<sprite name=""watermelon"">e, basically immortality ;)",level2:33842 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post3/PostText (2),text,"你们中间可能有人想问：“Lily，你为什么要开博客呀？”今天就来回答这个问题！我的梦想是当作家，写博客（<sprite name=""alien"">log）正好能让我练习用轻松随意的口吻写东西。所以就有了 lily’s world XD！
+i'm so tired of living in my suburban town where nothing happens. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So li<sprite name=""watermelon"">e, basically immortality ;)",level2:33842 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post3/PostText (2),text,"你们中间可能有人想问：“Lily，你为什么要开博客呀？”今天就来回答这个问题！我的梦想是当作家，写博客（<sprite name=""alien"">log）正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
 
-我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单。我能创造出一个个世界，等我死了，它们还会活下去。所以嘛，li<sprite name=""watermelon"">e，四舍五入我也算长生不老了吧 ;)"
+我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单。我能创造出一个个世界，等我死了，它们还会活下去。所以嘛（So li<sprite name=""watermelon"">e），四舍五入我也算长生不老了吧 ;)"
 60,"Proud member of The Radiant Path! pm me to learn more
 
 let's go to the beach <3
@@ -382,7 +382,7 @@ bookworm! check out my librarything catalog to see what i'm reading: radiantsimo
 61," ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ 
 welcome to my happy place :) i like singing, reading, and my cat, and i HATE sch<sprite name=""party"">ol!!!
 
-if you know me irl pls go away xD ",level2:33871 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog/Blog/HomePage/Text (TMP),text," ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ 
+if you know me irl pls go away xD ",level2:33871 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog/Blog/HomePage/Text (TMP),text," ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ 
 欢迎来到我的快乐小天地 :) 我喜欢唱歌，喜欢看书，喜欢我家猫，最最最讨厌的就是上学（sch<sprite name=""party"">ol）！！！
 
 现实里认识我的话，拜托你快走开 xD "
@@ -407,7 +407,7 @@ if you like what you see, you can follow :) if you dont li<sprite name=""waterme
 我是 Lily，我平时听听歌，偶尔（s<sprite name=""party"">metimes）甚至还睡个觉（我真睡过吗？？？）。想知道我平时都干些什么、喜欢些什么，看这里就对啦！！
 喜欢这里的话可以点个关注哦 :) 要是不喜欢（li<sprite name=""watermelon"">e），就走开吧，反正我也不喜欢你。"
 66,"yep
-",level2:33993 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/UnlockedSecretChat/NewDemo/Scroll View/Viewport/Content/DontWant/MessageBatch2/LilyMessage Variant/TextContainer/Text (TMP),text,嗯哼
+",level2:33993 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/UnlockedSecretChat/NewDemo/Scroll View/Viewport/Content/DontWant/MessageBatch2/LilyMessage Variant/TextContainer/Text (TMP),text,嗯
 67,"""I said goodbye to my past, and hello to happiness."" - Seraphine
 
 
@@ -507,9 +507,9 @@ and it just got me thinking about why these stupid expectations seem so big to u
 
 RE not having a bf, maybe it sounds really dumb and stuff but i still believe in romance. (^_^) i rly want my first kiss to be with someone i really like and not some throwaway at a party. maybe with a*** (censored bc i dont want him finding this blog and seeing his name heheh)
 
-am i alone in thinking this?",level2:36179 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post4/PostText,text,"<color=""black"">大家伙儿都做好心理准备啊啊啊，我现在真他妈气死了 -_-
+am i alone in thinking this?",level2:36179 Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post4/PostText,text,"<color=""black"">大家做好心理准备啊啊啊，我现在真是气死了 -_-
 
-soo<color=#00FF11>0<color=""black"">o，我的初吻还在。我知道好多人可能会觉得（th<color=#00FF11>1<color=""black"">nk）这事很丢人。我跟中文课上的一个男生聊天，不知怎么的（some<color=#00FF11>4<color=""black"">ow），就聊到了谈恋爱（relati<color=#00FF11>0<color=""black"">nships）。我说我没交过男朋友，初吻也还在，结果他来了一句：“你怎么到现在还没跟人接过吻啊？就，真的没有？一次都没有？你没什么毛病吧？” 
+那个（soo<color=#00FF11>0<color=""black"">o），我的初吻还在。我知道好多人可能会觉得（th<color=#00FF11>1<color=""black"">nk）这事很丢人。我跟中文课上的一个男生聊天，不知怎么的（some<color=#00FF11>4<color=""black"">ow），就聊到了谈恋爱（relati<color=#00FF11>0<color=""black"">nships）。我说我没交过男朋友，初吻也还在，结果他来了一句：“你怎么到现在还没跟人接过吻啊？就，真的没有？一次都没有？你没什么毛病吧？” 
 
 我知道自己不该在意，可我就是在意。我还想装得若无其事，说“只是还没遇到特别喜欢的人嘛”，可说实话，我当时一下子就急了。我没亲过别人，也没被别人亲过，怎么就成了我有问题啊
 
@@ -702,7 +702,7 @@ Chris Zukowski
 <b>演出</b>
 Lily：Lilypichu
 Iris：SonderingEmily
-摄像头画面、Trevor、恐怖人声、房间里的语音留言：Stephen Lightfoot III
+摄像头人物、Trevor、恐怖人声、房间里的语音留言：Stephen Lightfoot III
 Seraphine：Marie Mallillin
 Loopster：JuniperDev
 语音留言：Nhi Dho
@@ -798,11 +798,11 @@ Nat Alison
 创意服务负责人：Meredith O'Brien
 市场宣传美术师：Akhil Sabu
 视频剪辑师：Brian Morrice
-资深游戏发掘专员：Connor Jones and Miles White
+资深游戏发掘专员：Connor Jones、Miles White
 高级数据分析师：Varun Raja
 质量保证经理：Shubhankar Parashar
 高级测试主管：Ankit Mohanty
-高级测试技术员：Sreenandhu V S and Chiranjeevi Somashekar
+高级测试技术员：Sreenandhu V S、Chiranjeevi Somashekar
 测试员：Rohan Nair, Ayeesha Soudagar, Syed M
 特别鸣谢
 Ade Lawton
@@ -826,15 +826,15 @@ Will Palmer
 玩家体验测试经理：Pierre-Luc Lapointe
 全球客户总监：Thomas Buck
 项目群经理：Warren Dance, Valeriia Kartyshova
-项目协调员：Vitor Braz, Amorie Bellingan, and Carolina Ferreira
+项目协调员：Vitor Braz、Amorie Bellingan、Carolina Ferreira
 
-如果游戏涉及的话题让你感到困扰，以下机构或许能提供帮助。
-To Write Love On Her Arms：twloha.com/find-help
+如果游戏涉及的话题让你感到困扰，以下机构或许能提供帮助：
+To Write Love On Her Arms（心理健康与自我伤害援助）：twloha.com/find-help
 危机援助（美国）：988lifeline.org
 International Association for Suicide Prevention（国际预防自杀协会）：iasp.info
-Eating Disorder Hope：eatingdisorderhope.com
+Eating Disorder Hope（进食障碍援助）：eatingdisorderhope.com
 International Cultic Studies Association（国际邪教研究协会）：internationalculticstudies.org"
-106,Instagram (behind-the-scenes/updates),level3:146 Canvas/Buttons/Instagram/Text (TMP),text,Instagram（幕后花絮和最新动态）
+106,Instagram (behind-the-scenes/updates),level3:146 Canvas/Buttons/Instagram/Text (TMP),text,Instagram（幕后与动态）
 107,"Thank you for playing lily’s world XD! I’ve been working on this game for over two years, and I can’t believe it’s out.
 
 lily’s world XD tells the story of my body dysmorphia. Lily is based off my 13 year old self and Iris is based off who I am now. The stories Lily tells about feeling excluded at a girl’s sleepover and being called pancake face are from my actual childhood. Iris’s blog post about rage and rants about modern beauty standards reflect my feelings while making this game.
@@ -842,13 +842,13 @@ lily’s world XD tells the story of my body dysmorphia. Lily is based off my 13
 Growing up, I was obsessed with the internet. It was the only place I felt I could be ""weird,"" but it was also a place that fueled my self-hatred, blogging pictures of beautiful women and obsessing over thigh gaps. I still feel a lot of insecurity today, but making this was cathartic to my young self.
 
 Somewhere in the world, there’s a young girl looking at herself in the mirror and calling herself ugly. She’ll put on her mom’s mascara but get it all over her eyelids. As a kid, I once used colored pencil shavings to cover a birthmark (it didn’t work). She won’t wear a bikini to the beach and she’ll use a pillow to cover up her stomach while sitting down. She’ll dream about a life where she was naturally, conventionally, undeniably pretty. That girl is me, but I know it’s not just me. This game is dedicated to those girls, those boys, anyone who has ever felt ugly.
-",level3:149 Canvas/BG/Container/Text (TMP),text,"谢谢你玩《lily’s world XD》！这款游戏我做了两年多，直到现在，我还是有点不敢相信它真的发行了。
+",level3:149 Canvas/BG/Container/Text (TMP),text,"谢谢你玩《lily's world XD》！这款游戏我做了两年多，直到现在，我还是有点不敢相信它真的发行了。
 
-《lily’s world XD》讲的是我受躯体变形障碍困扰的亲身经历。Lily 的原型是 13 岁的我，Iris 的原型则是现在的我。Lily 说她和一群女生一起过夜时觉得自己被排挤了，还说有人叫她“大饼脸”。这些事，我小时候都亲身经历过。Iris 在博客里写到的愤怒，还有她对当今审美标准的种种抱怨，也都是我制作这款游戏时的真实感受。
+《lily's world XD》讲的是我受躯体变形障碍困扰的亲身经历。Lily 的原型是 13 岁的我，Iris 的原型则是现在的我。Lily 说她和一群女生一起过夜时觉得自己被排挤了，还说有人叫她“大饼脸”。这些事，我小时候都真实经历过。Iris 在博客里写到的愤怒，还有她对当今审美标准的种种抱怨，也都是我制作这款游戏时的真实感受。
 
-我从小就迷恋网络。只有在网上，我才觉得自己可以当个“怪人”。可也是在那里，我变得越来越讨厌自己。我在博客上贴了一张又一张漂亮女人的照片，整天惦记着自己的大腿之间有没有一道缝。直到今天，我还是常常觉得自己不够好。可在做这款游戏的过程中，小时候的那个我终于把憋在心里多年的话说了出来。
+我从小就迷恋网络。只有在网上，我才觉得自己可以当个“怪人”。可也是在那里，我变得越来越讨厌自己。我在博客上贴了一张又一张漂亮女人的照片，整天执着于自己有没有大腿缝。直到今天，我还是常常觉得自己不够好。可在做这款游戏的过程中，小时候的那个我终于把憋在心里多年的话说了出来。
 
-此时此刻，在世界的某个角落，有个小女孩正看着镜子里的自己，说自己好丑。她会拿妈妈的睫毛膏来刷睫毛，结果弄得满眼皮都是。我小时候也曾用彩色铅笔屑去遮身上的胎记（没遮住）。她去海边不肯穿比基尼，坐下时总会拿个枕头挡住肚子。她会幻想，要是自己生来就有一张符合大众审美、谁看了都得承认漂亮的脸，她的人生会是什么样。那个女孩就是我。可我知道，有过这种感受的，远远不止我一个。谨以这款游戏献给那些女孩，那些男孩，献给每一个曾经觉得自己丑的人。
+此时此刻，在世界的某个角落，有个小女孩正看着镜子里的自己，说自己好丑。她会拿妈妈的睫毛膏来刷睫毛，结果弄得满眼皮都是。我小时候也曾用彩色铅笔屑去遮身上的胎记（没遮住）。她去海边不肯穿比基尼，坐下时总会拿个枕头挡住肚子。她会幻想，要是自己天生就符合大众审美、谁看了都得承认漂亮，她的人生会是什么样。那个女孩就是我。可我知道，有过这种感受的，远远不止我一个。谨以这款游戏献给那些女孩，那些男孩，献给每一个曾经觉得自己丑的人。
 "
 108,Join Substack,level3:150 Canvas/Buttons/Substackbutton/Text (TMP),text,加入 Substack
 109,Credits,level3:151 Canvas/Buttons/Credits button/Text (TMP),text,制作人员

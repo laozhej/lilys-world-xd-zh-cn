@@ -2,17 +2,24 @@
 
 ## 版本编号
 
-原标 1.0.0、1.1.0、1.2.0 分别对应公开版 0.1.0、0.1.1、0.2.0。为保证旧安装记录与校验值仍有效，历史文件的文件名、DLL 及日志保留原标。1.2.1 和 1.2.2 为 0.2.1 校对时使用的内测编号。本版为 0.3.0，Windows 安装器可从 0.2.2 直接升级。安装器按已知插件摘要和实际发布顺序判断升级与回退，不能用版本号数值比较替代。
+原标 1.0.0、1.1.0、1.2.0 分别对应公开版 0.1.0、0.1.1、0.2.0。为保证旧安装记录与校验值仍有效，历史文件的文件名、DLL 及日志保留原标。1.2.1 和 1.2.2 为 0.2.1 校对时使用的内测编号。本版为 0.3.1，Windows 安装器可从 0.3.0 直接升级。安装器按已知插件摘要和实际发布顺序判断升级与回退，不能用版本号数值比较替代。
 
 ## 图形安装器
 
-`installer/` 包含 WPF 界面、Steam 和存档路径识别、备份、文件事务和许可说明。目标是 .NET Framework 4.7.2 和 Windows x64，按当前用户权限运行。安装器直接读取经过校验的内嵌资源，不需要外部 payload。游戏版本仍为 2.0，本次补丁版本为 0.3.0。
+`installer/` 包含 WPF 界面、Steam 和存档路径识别、备份、文件事务和许可说明。目标是 .NET Framework 4.7.2 和 Windows x64，按当前用户权限运行。安装器直接读取经过校验的内嵌资源，不需要外部 payload。游戏版本仍为 2.0，本次补丁版本为 0.3.1。
 
-先按下文构建插件及译文，并在本机准备 .NET Framework 4.7.2 参考程序集。运行 `python -X utf8 tools/setup.py`，生成 `out/setup/LilyCN-0.3.0-Setup.exe`。脚本核验运行文件与 `evidence/0.3.0/results.json` 中的六个 SHA-256，加入原版加载器 ZIP、说明和许可文件，生成像素图标并由 Roslyn 编译。构建安装器不需要联网。
+先按下文构建插件及译文，并在本机准备 .NET Framework 4.7.2 参考程序集。运行 `python -X utf8 tools/setup.py`，生成 `out/setup/LilyCN-0.3.1-Setup.exe`。脚本核验运行文件与 `evidence/0.3.1/results.json` 中的六个 SHA-256，加入原版加载器 ZIP、说明和许可文件，生成像素图标并由 Roslyn 编译。构建安装器不需要联网。
 
 安装器可接受 `--game`、`--saves`、`--backup` 或 `--action` 设置初始窗口。可选 CMD 快捷方式传入操作名，实际写操作始终需要在窗口中确认。自动识别读取 Steam 注册表、libraryfolders.vdf、appmanifest_3195580.acf、常用游戏库和 LocalAppDataLow。不会搜索整个磁盘。版本校验使用 EXE 和主程序集摘要。游戏目录、默认存档目录、手选 .es3 与备份均使用本地绝对路径。
 
-回归入口为 `qa/installer/test.ps1`。需要 246 文件原始基线、原标 1.1.0、1.2.0、内测版 1.2.1、1.2.2、0.2.1 和 0.2.2 的命令行安装包、可用的图形桌面、已安装 0.2.2 的本机安装以及默认 Saves 路径。`LILY_GAME` 指向该安装，只做识别和只读校验。安装、撤销和卸载仅针对工作区模拟目录和完整副本。小型模拟目录复用相同的游戏 EXE、app.info 和主程序集，不启动游戏。测试执行后的 SHA-256 及检查名保存在 `evidence/0.3.0/setup-tests.json`。重新运行 `python -X utf8 tools/package.py` 时必须与已验收的安装器摘要匹配。只需构建维护用的旧版脚本和散装文件时使用 `--stage`。
+回归入口为 `qa/installer/test.ps1`。需要 246 文件原始基线、原标 1.1.0、1.2.0、内测版 1.2.1、1.2.2、0.2.1、0.2.2 和 0.3.0 的命令行安装包、可用的图形桌面、已安装 0.3.0 的本机安装以及默认 Saves 路径。`LILY_GAME` 指向该安装，只做识别和只读校验。安装、撤销和卸载仅针对工作区模拟目录和完整副本。小型模拟目录复用相同的游戏 EXE、app.info 和主程序集，不启动游戏。测试执行后的 SHA-256 及检查名保存在 `evidence/0.3.1/setup-tests.json`。重新运行 `python -X utf8 tools/package.py` 时必须与已验收的安装器摘要匹配。只需构建维护用的旧版脚本和散装文件时使用 `--stage`。
+
+## 0.3.1 全量校对与排版修订
+
+- 完成全量 3,043 条译文与 91 张实机截图复核，修订 212 条文案并记录在 `data/revisions-0.3.1.json`，另在 `data/context.csv` 新增两条分场景用语（`callnow_pro` 区分 CallNow `$50` 档“专业版”，`quiz_next` 区分测验“下一题”与找回密码“下一步”）。
+- `tools/format_checks.py` 新增两处显式豁免：`tmp:203` 去掉合并单行后不等的 `<size=78%>/<size=100%>` 标签以统一报纸报头字号，`yarn:PhoneChatProgram:line:ea272cb5` 修正原版误写的 `</b>` 起始标签。`data/layout.json` 新增 `extra:52` 移除句号前的孤立 `\r`。
+- `src/LabelLayout.cs` 新增水平居中辅助 `CenterX`（保持垂直位置与英语往返可逆），修复 SecLink 横幅与绿气泡、四处偏左主标题、电子报推荐卡片间距、Lucille Ball 名言框边距、5Star 分类胶囊、Iris 作品集主标语、音频列表字号与结局开发者信件排版。同步重跑 `tools/make_faces.py` 重建三套字体子集（Pixel、Ink 达成 0 缺字）。
+- 安装器按插件摘要 `49bdc4ca…` 识别 0.3.0，可直接升级。`qa/upgrade.ps1` 依次从 1.1.0、1.2.0、1.2.1、1.2.2、0.2.1、0.2.2、0.3.0 升级并撤销，`qa/installer/test.ps1` 新增 `upgrade030`。macOS 0.3.1 插件、词库与确定性 `Runtime.zip` 已在 Windows 交叉编译校验完毕，最终 DMG 需在 macOS 上运行 `macos/packaging/scripts/build_app.sh` 与 `build_dmg.sh` 封装。
 
 ## 0.3.0 游戏内语言键
 

@@ -39,7 +39,7 @@ namespace LilyCN
         public AnswerRow[] answers {get;set;}
     }
 
-    [BepInPlugin(Id, "Lily CN", "0.3.0")]
+    [BepInPlugin(Id, "Lily CN", "0.3.1")]
 #if !LILY_MAC
     [BepInProcess("lily's world XD.exe")]
 #endif

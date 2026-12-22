@@ -1,7 +1,7 @@
 ﻿scene,object_path_id,index,start,end,en,zh
 level2,46181,0,0.0,4.699999809265137,*ringing*,*电话回铃音*
-level2,46181,1,5.099999904632568,6.599999904632568,hello you've reached the voicemail,您好，这里是 Hope Therapy Center
-level2,46181,2,6.599999904632568,7.599999904632568,of hope therapy center,的语音信箱。
+level2,46181,1,5.099999904632568,6.599999904632568,hello you've reached the voicemail,您好，已接通语音信箱，
+level2,46181,2,6.599999904632568,7.599999904632568,of hope therapy center,这里是 Hope Therapy Center。
 level2,46181,3,7.699999809265137,9.5,if this is an emergency please,如遇紧急情况，
 level2,46181,4,9.5,11.399999618530273,hang up and call 911,请挂断并拨打 911。
 level2,46181,5,12.100000381469727,13.399999618530273,for more information about our practice,如需了解详情，
@@ -9,8 +9,8 @@ level2,46181,6,13.399999618530273,16.200000762939453,you can visit our website a
 level2,46181,7,16.700000762939453,18.799999237060547,otherwise please leave a message after the tone,如需留言，请在嘀声后开始。
 level2,46181,8,19.100000381469727,19.899999618530273,*beep*,*嘀*
 level4,29262,0,0.0,4.699999809265137,*ringing*,*电话回铃音*
-level4,29262,1,5.099999904632568,6.599999904632568,hello you've reached the voicemail,您好，这里是 Hope Therapy Center
-level4,29262,2,6.599999904632568,7.599999904632568,of hope therapy center,的语音信箱。
+level4,29262,1,5.099999904632568,6.599999904632568,hello you've reached the voicemail,您好，已接通语音信箱，
+level4,29262,2,6.599999904632568,7.599999904632568,of hope therapy center,这里是 Hope Therapy Center。
 level4,29262,3,7.699999809265137,9.5,if this is an emergency please,如遇紧急情况，
 level4,29262,4,9.5,11.399999618530273,hang up and call 911,请挂断并拨打 911。
 level4,29262,5,12.100000381469727,13.399999618530273,for more information about our practice,如需了解详情，

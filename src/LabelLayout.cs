@@ -39,6 +39,24 @@ namespace LilyCN
             target=new Vector4(half.x+offset.x,half.y-offset.y,half.x-offset.x,half.y+offset.y);
             align=TextAlignmentOptions.Center;
         }
+        // Horizontally center the printable span inside container without shifting Y.
+        static TextAlignmentOptions HCenter(TextAlignmentOptions a)
+        {
+            int v=(int)a & 0xFF00;
+            return v==0?TextAlignmentOptions.Center:(TextAlignmentOptions)(v | 2);
+        }
+        void CenterX(TMP_Text t,RectTransform container,float padX=16,float minWidth=0)
+        {
+            var r=t.rectTransform;
+            float cy=container.InverseTransformPoint(r.TransformPoint(r.rect.center)).y;
+            float half=Math.Max(minWidth*.5f,container.rect.width*.5f-padX);
+            float cx=container.rect.center.x;
+            float left=r.InverseTransformPoint(container.TransformPoint(new Vector2(cx-half,cy))).x;
+            float right=r.InverseTransformPoint(container.TransformPoint(new Vector2(cx+half,cy))).x;
+            target.x=left-r.rect.xMin;
+            target.z=r.rect.xMax-right;
+            align=HCenter(alignment);
+        }
         // Bottom margin that keeps the text above an element drawn inside the
         // lower part of its box, such as a tweet's counters or the next heading.
         static float Above(TMP_Text t,Transform obstacle,float pad)
@@ -91,9 +109,17 @@ namespace LilyCN
             }
             if(Ends("/StreamerSettings/disclaimer text") && t.fontSize<=14)
                 return Fit(13,11,false);
+            if(Ends("/SeizureWarning Parent/BeigeBG/Inside/Title"))
+            {
+                var d=Fit(40,30);
+                if(parent)d.CenterX(t,parent,24,740);
+                return d;
+            }
             if(Ends("/SeizureWarning Parent/BeigeBG/Inside/Description"))
             {
                 var d=Fit(25,22,false);
+                d.target.x+=18;
+                d.target.z+=18;
                 d.target.w-=160;
                 d.spacing=18;
                 return d;
@@ -171,7 +197,13 @@ namespace LilyCN
             if(path.Contains("/CultWebsite Variant/") && t.fontSize>=30 && t.rectTransform.rect.height<=34 &&
                 t.rectTransform.rect.height>25 && t.transform.childCount>0)return Fit(24,20);
             if(Ends("/UpgigHome/white/CATCHphrase"))return Fit(45,35);
-            if(Ends("/OffWhite/GameObject/Intro") && path.Contains("/IrisPortfolio/"))return Fit(44,35,false,true);
+            if(Ends("/OffWhite/GameObject/Intro") && path.Contains("/IrisPortfolio/"))
+            {
+                var d=Fit(40,32,false,true);
+                d.target.x+=24;
+                d.target.z+=24;
+                return d;
+            }
             if(Ends("/IrisPortfolio/About/Intro"))
             {
                 // CJK glyphs rise above the Latin cap height into the heading.
@@ -297,6 +329,81 @@ namespace LilyCN
                 var d=Fit(26,22);
                 d.target.w+=6;
                 return d;
+            }
+            // Audit layout polish: SecLink banner & bubbles, centered headings,
+            // newsletter card spacing, quote box margins, category pills, audio list,
+            // and final developer letter clearance from top-right flower art.
+            if(Ends("/HomeSecretChat/Banner/Text (TMP)") && t.fontSize>=30)return Fit(32,24);
+            if(Ends("/HomeSecretChat/People/LongTxtBubble/Text (TMP)"))
+            {
+                var d=Fit(18,14);
+                if(parent)d.CenterX(t,parent,8);
+                return d;
+            }
+            if(Ends("/HomeSecretChat/People/ShortTxtBubble/Hi"))
+            {
+                var d=Fit(20,14);
+                if(parent)d.CenterX(t,parent,6);
+                return d;
+            }
+            if(Ends("/Play Button/Proceed To Duplicate Scene") || Ends("/Play Button (1)/Proceed To Duplicate Scene"))
+            {
+                var d=Fit(29.5f,22);
+                if(parent)d.CenterX(t,parent,0,160);
+                return d;
+            }
+            if(Ends("/PlasticSurgeon/FirstTimePatients/GreenBanner/bigtext"))
+            {
+                var d=Fit(44,32);
+                if(parent)d.CenterX(t,parent,24);
+                return d;
+            }
+            if(Ends("/MedicalID/LicenseSearch/White/LicenseTitle"))
+            {
+                var d=Fit(38,28);
+                if(parent)d.CenterX(t,parent,24);
+                return d;
+            }
+            if(path.Contains("/IrisNewsletter") && Ends("/Postcontent/Text/PostTitle"))return Fit(30,24);
+            if(path.Contains("/IrisNewsletter") && Ends("/Postcontent/Text/Description"))
+            {
+                var d=Fit(20,16,false);
+                d.target.y+=5;
+                return d;
+            }
+            if(path.Contains("/SeraphineBlog/") && Ends("/LeftPanel/Pink/Text (TMP)"))
+            {
+                var d=Fit(19.5f,15,false);
+                d.target.x+=10;
+                d.target.z+=10;
+                return d;
+            }
+            if(path.Contains("/5StarReddit/") && (Ends("/Category/Text (TMP)") || Ends("/Category (1)/Text (TMP)")))
+            {
+                var d=Fit(20,15);
+                if(parent)d.CenterX(t,parent,6);
+                return d;
+            }
+            if((path.Contains("/VoicePlayerParent/Content/SongsList/") ||
+                path.Contains("/VoicePlayerIrisApology/IrisParent/Content/SongsList/") ||
+                path.Contains("/ActualSecretDiaryParent/Content/SongsList/")) &&
+               (t.name=="Text (TMP)" || t.name=="Text (TMP) (1)" || t.name=="TitleArtistText"))
+                return Fit(15.5f,13);
+            if(t.gameObject.scene.buildIndex==3)
+            {
+                if(path=="Canvas/BG/Container/Text (TMP)")
+                {
+                    var d=Fit(t.fontSize*.82f,t.fontSize*.72f,false);
+                    d.target.z+=76;
+                    return d;
+                }
+                if(path=="Canvas/Buttons/Instagram/Text (TMP)")
+                {
+                    var d=Fit(t.fontSize*.66f,20,true,true);
+                    d.target.x+=10;
+                    d.target.z+=10;
+                    return d;
+                }
             }
             return null;
         }

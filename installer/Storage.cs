@@ -56,7 +56,7 @@ namespace LilySetup
         }
         // The public numbering restarted at 0.x. Rollback must follow build
         // chronology even when the previous version number is higher.
-        static readonly string[] upgradeOrder={"0.1.1","0.2.0","1.2.1","1.2.2","0.2.1","0.2.2",Assets.Version};
+        static readonly string[] upgradeOrder={"0.1.1","0.2.0","1.2.1","1.2.2","0.2.1","0.2.2","0.3.0",Assets.Version};
         public bool CanUpdate => Version!=Assets.Version && Array.IndexOf(upgradeOrder,Version)>=0;
         public bool CanRestore(Receipt previous) => previous.CanUpdate &&
             Array.IndexOf(upgradeOrder,previous.Version)<Array.IndexOf(upgradeOrder,Version);
@@ -86,6 +86,7 @@ namespace LilySetup
                     case "e9f2ebf5acdca6902599f0ebdc72af9bd01e29bbd40a7d4330bd10cb80ff3b05":return "1.2.2";
                     case "824f7f2c8619e926bd5e850f51c041e9fa7f58ac3631f523244262bfd11bccf0":return "0.2.1";
                     case "8e5f63ebecd9a5e748d96d38ea8bd67fab7edbad49d718155bf7d897d3d30eec":return "0.2.2";
+                    case "49bdc4caf287c373441b4ba93abbcaf483ef537da02f596bd1e2e67e35fb293c":return "0.3.0";
                     case Assets.PluginHash:return Assets.Version;
                     default:throw new InvalidDataException("无法确认已安装补丁的版本。请先核实安装记录。");
                 }

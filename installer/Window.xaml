@@ -97,7 +97,7 @@
             <StackPanel Orientation="Horizontal" Margin="0,1,0,0">
               <TextBlock Text="简体中文补丁" FontSize="28" FontWeight="Bold" Foreground="#29224E"/>
               <Border Background="#CCFFFFFF" CornerRadius="6" Margin="11,6,0,5" Padding="9,3">
-                <TextBlock x:Name="VersionText" Text="v0.3.0" FontSize="14" FontFamily="Consolas" VerticalAlignment="Center" Foreground="#67499F"/>
+                <TextBlock x:Name="VersionText" Text="v0.3.1" FontSize="14" FontFamily="Consolas" VerticalAlignment="Center" Foreground="#67499F"/>
               </Border>
             </StackPanel>
             <TextBlock Text="Steam 版 2.0　/　Windows 64 位" Foreground="#635B80" Margin="0,4,0,0" FontSize="13"/>

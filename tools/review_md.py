@@ -141,9 +141,9 @@ def write_markdown(rows):
     lines = [
         "# lily’s world XD　英中翻译对照",
         '',
-        f"简体中文补丁 0.3.0　·　{len(rows):,} 条记录　·　**含完整剧情、谜题线索和结局剧透**",
+        f"简体中文补丁 0.3.1　·　{len(rows):,} 条记录　·　**含完整剧情、谜题线索和结局剧透**",
         '',
-        '0.3.0 增加游戏内语言键（F7 切换，按住 F8 临时查看另一种语言），没有改动译文。下方的反馈条目和改译来自 0.2.2。',
+        '0.3.1 完成全量 3,042 条文案复核与 91 张实机截图排版巡检，修正 213 条译文与格式细节、新增 1 条分场景译名，并补齐多处实机对齐、边距与字体子集。',
         '',
         '先看[截图对应条目](#focus)，或从[目录](#contents)跳到具体界面。按 Ctrl+F 可以查原文、译文或编号。',
         '',
@@ -173,9 +173,9 @@ def write_markdown(rows):
         assert all(k in index for k, label in links)
         lines.append(f'| {no} | {item} | {change} | '+ ' · '.join(link(k, label) for k, label in links) + ' |')
     lines.extend([
-        '', '### 0.2.2 改译', '',
-        f'0.2.2 修订了 {len(changes)} 条原有文案，另新增 {sum(bool(r["added"]) for r in rows)} 条。搜“改译”或“新增”可逐条核对。',
-        '', '| 编号 | 英文 | 0.2.1 | 0.2.2 |', '|---|---|---|---|',
+        '', '### 0.3.1 全量校对改译', '',
+        f'0.3.1 修订了 {len(changes)} 条原有文案，另新增 {sum(bool(r["added"]) for r in rows)} 条。搜“改译”或“新增”可逐条核对。',
+        '', '| 编号 | 英文 | 0.3.0 | 0.3.1 |', '|---|---|---|---|',
     ])
     for r in changes:
         k = r['id']
@@ -245,7 +245,7 @@ def export(rows):
     body = write_markdown(rows)
     # Regenerating a catalog must not destroy comments made in the reader's copy.
     source = Path('docs/英中对照.md')
-    target = Path('release/LilyCN-0.3.0-英中对照.md')
+    target = Path('release/LilyCN-0.3.1-英中对照.md')
     target.parent.mkdir(exist_ok=True)
     def signed(text):
         digest = hashlib.sha256(text.encode('utf-8')).hexdigest()

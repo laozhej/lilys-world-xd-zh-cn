@@ -10,3 +10,5 @@ music_selected,音乐播放器 · 正在播放,/MusicPlayerParent/Content/Select
 restart_title,电脑设置 · 重启标题,/FakeSettingsParent/White/Restart/Restarttitle,Restart,重启,
 restart_button,电脑设置 · 重启按钮,/FakeSettingsParent/White/Restart/restartbutton/Text (TMP),Restart,重启,
 faq_button,重新生活博客 · 左侧导航按钮,/LeftPanel/FAQButton/Text (TMP),FAQ,问答,
+callnow_pro,CallNow · $50 套餐标题,/Plans/Pro/Title (1),Plus,专业版,
+quiz_next,测验 · 下一题按钮,/Nextbutton/Text (TMP),Next,下一题,

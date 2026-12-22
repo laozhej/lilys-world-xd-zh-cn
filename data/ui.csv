@@ -51,9 +51,9 @@ another big update: i got pills for my “depression.” so far i’ve just been
 ","1/5
 我发现了一个超好玩的换装游戏！！Iris 肯定也会喜欢。记一下，回头直接发给她，啥都别说 xD
 
-还有，我真的受不了我妈了。她最近在搞什么“健康排毒”，比以前还烦人。我放学回家肚子饿，就问了句有没有吃的，她就劈头盖脸地冲我吼。自从爸爸离开我们以后，她成天就惦记着怎么控制饮食。Seraphine 说我应该试着体谅妈妈现在有多难，可就算这样，她也不能一天到晚骂我吧。
+还有，我真的受不了我妈了。她最近在搞什么“健康排毒”，比以前还烦人。我放学回家肚子饿，就问了句有没有吃的，她就劈头盖脸地冲我吼。自从爸爸离开我们以后，她满脑子都是怎么控制饮食。Seraphine 说我应该试着体谅妈妈现在有多难，可就算这样，她也不能一天到晚骂我吧。
 
-还有件大事，我拿到治“抑郁症”的药了。吃到现在，除了头疼得要命，别的感觉一点都没有，可 Whitmore 医生说我得坚持吃下去。说真的，我现在打这些字，手都在抖。吃了这些药，我还会是“我”吗？难道我这辈子都得靠吃药才能感觉自己是个正常人吗？这事我只告诉了 Iris。我不想让大家觉得我是个连朋友都没有、得靠吃药才能“正常”的怪胎。学校里肯定会有人发现的。用不了多久，我就成了大家嘴里那个“神经病”了。
+还有件大事，我拿到治“抑郁症”的药了。吃到现在，除了头疼得要命，别的感觉一点都没有，可 Whitmore 医生说我得坚持吃下去。说真的，我现在打这些字，手都在抖。吃了这些药，我还会是“我”吗？难道我这辈子都得靠吃药才能感觉自己是个正常人吗？这事我只告诉了 Iris。我不想让大家觉得我是个连朋友都没有、得靠吃药才能“正常”的怪胎。学校里肯定会有人发现的。用不了多久，我就成了大家嘴里那个“女疯子”了。
 "
 journal_plea,JournalController.messages.message,please make me beautiful,求求你，让我变漂亮吧。
 quiz_next,QuizManager.nextButtonText,Next,下一步
@@ -63,7 +63,7 @@ friendship_pass,FriendshipTest.congratsMessage,Congrats! You passed the test �
 video_play,SimpleVideoPlayerUI.playPauseLabel,Play,播放
 video_pause,SimpleVideoPlayerUI.playPauseLabel,Pause,暂停
 phone_unknown_number,PhoneDialer.errorText,We do not recognize this number. Try again.,无法识别该号码，请重试。
-email_access_denied,EmailKeywordError.errorMessage,ACCESS DENIED: This address has been flagged.,拒绝访问。该邮箱地址已被标记。
+email_access_denied,EmailKeywordError.errorMessage,ACCESS DENIED: This address has been flagged.,拒绝访问：该邮箱地址已被标记。
 objective_next_victim,ObjectiveManager.overlayCaption,You're next.,下一个就是你。
 chat_two_members,SecretChatMemberUpdater,2 members,2 名成员
 chat_three_members,SecretChatMemberUpdater,3 members,3 名成员
@@ -78,18 +78,18 @@ tab_medical_board,TabManager.listofTabs.pageName,Medical Board,医学委员会
 tab_news,TabManager.listofTabs.pageName,News,新闻
 tab_surgeon,TabManager.listofTabs.pageName,Dr. Oberon,Oberon 医生
 tab_people_search,TabManager.listofTabs.pageName,Find Real People,人物查询
-tab_newsletter,TabManager.listofTabs.pageName,Newsletter,邮件简报
+tab_newsletter,TabManager.listofTabs.pageName,Newsletter,电子报
 tab_portfolio,TabManager.listofTabs.pageName,Portfolio,作品集
 tab_business_search,TabManager.listofTabs.pageName,Business Search,企业查询
 tab_love_again,TabManager.listofTabs.pageName,Love Again,重新去爱
 tab_history,TabManager.listofTabs.pageName,History,历史
 tab_alex_blog,TabManager.listofTabs.pageName,Alex Never Sleeps,不睡觉的 Alex
-tab_iris_blog,TabManager.listofTabs.pageName,Iris Inks,Iris 的笔墨
+tab_iris_blog,TabManager.listofTabs.pageName,Iris Inks,Iris Inks
 tab_bella_witch,TabManager.listofTabs.pageName,Bella Witch,Bella 女巫
-tab_after_cults,TabManager.listofTabs.pageName,Life After Cults,离开邪教后的生活
-tab_outdated,TabManager.listofTabs.pageName,Outdated,浏览器版本过低
+tab_after_cults,TabManager.listofTabs.pageName,Life After Cults,Life After Cults
+tab_outdated,TabManager.listofTabs.pageName,Outdated,版本过低
 tab_quiz,TabManager.listofTabs.pageName,Quiz,小测验
-tab_missing_people,TabManager.listofTabs.pageName,Missing People,失踪人口
+tab_missing_people,TabManager.listofTabs.pageName,Missing People,失踪人员
 tab_friendship_test,TabManager.listofTabs.pageName,BFF Test,闺蜜测试
 page_home,Website.pages.pageTitle,Home,首页
 page_about,Website.pages.pageTitle,About,关于
@@ -136,7 +136,7 @@ app_messenger,TaskBar.entries.appName,Messenger,即时通讯
 app_secret,TaskBar.entries.appName,Secret,秘密
 app_diet_log,TaskBar.entries.appName,Diet Log,饮食记录
 app_meditation,TaskBar.entries.appName,Meditation,冥想
-app_iris_apology,TaskBar.entries.appName,Iris Apology,Iris 的道歉视频
+app_iris_apology,TaskBar.entries.appName,Iris Apology,Iris 的道歉录音
 app_cat_video,TaskBar.entries.appName,Cat video,猫咪视频
 app_recycle_bin,TaskBar.entries.appName,Recycle Bin,回收站
 app_before_edit,TaskBar.entries.appName,Before,以前
@@ -166,11 +166,11 @@ goal_printer,ObjectiveManager.steps.localizedTemplate,Use the printer.,使用打
 goal_gun,ObjectiveManager.steps.localizedTemplate,Find the gun.,找到枪。
 goal_gun_short,ObjectiveManager.steps.localizedTemplate,Find the gun,找到枪
 inspect_yarn,FlavorTextTrigger_UI.localizedTemplate,Dust coats the yarn; this hasn't been touched in years.,毛线上积了厚厚一层灰，已经好几年没人碰过了。
-inspect_night_sky,FlavorTextTrigger_UI.localizedTemplate,Paintings of the night sky. She truly is a skilled painter.,几幅描绘夜空的画。她的画功果然了得。
+inspect_night_sky,FlavorTextTrigger_UI.localizedTemplate,Paintings of the night sky. She truly is a skilled painter.,几幅描绘夜空的画。她的画技确实出色。
 inspect_peaches,FlavorTextTrigger_UI.localizedTemplate,Peaches are her favorite fruit.,桃子是她最爱吃的水果。
 inspect_album,FlavorTextTrigger_UI.localizedTemplate,<i>Veckatimest</i> by Grizzly Bear is on the turntable.,唱盘上放着 Grizzly Bear 的专辑《<i>Veckatimest</i>》。
 inspect_brushes,FlavorTextTrigger_UI.localizedTemplate,Some of the brushes are still wet from being recently used.,有几支画笔还没干，刚用过不久。
-inspect_tapestry,FlavorTextTrigger_UI.localizedTemplate,She wonders where the woman in the tapestry is going.,她在想，挂毯上的女人要去哪儿呢？
+inspect_tapestry,FlavorTextTrigger_UI.localizedTemplate,She wonders where the woman in the tapestry is going.,她在想，挂毯上的女人要去哪儿。
 inspect_flower,FlavorTextTrigger_UI.localizedTemplate,"A flower, a blue sky; these are life's simple pleasures.",一朵花，一片蓝天。生活的乐趣就是这么简单。
 inspect_light,FlavorTextTrigger_UI.localizedTemplate,The lightbulb needs to be replaced.,灯泡该换了。
 display_native_720,AspectRatioEnforcer.resolutionDropdown,720p (Native),720p（原生）
@@ -178,7 +178,7 @@ display_native_900,AspectRatioEnforcer.resolutionDropdown,900p (Native),900p（�
 display_native_1080,AspectRatioEnforcer.resolutionDropdown,1080p (Native),1080p（原生）
 display_native_1440,AspectRatioEnforcer.resolutionDropdown,1440p (Native),1440p（原生）
 display_native_1800,AspectRatioEnforcer.resolutionDropdown,1800p (Native),1800p（原生）
-display_native_2160,AspectRatioEnforcer.resolutionDropdown,2160p (4K) (Native),2160p (4K)（原生）
+display_native_2160,AspectRatioEnforcer.resolutionDropdown,2160p (4K) (Native),2160p（4K，原生）
 inspect_door,FlavorTextTrigger_UI.localizedTemplate,You're not ready to leave.,你还没准备好离开。
 inspect_window,FlavorTextTrigger_UI.localizedTemplate,You need to stay inside.,你必须待在屋里。
 inspect_polaroid,FlavorTextTrigger_UI.localizedTemplate,Smile!,笑一个！

@@ -1,0 +1,75 @@
+Windows PowerShell 5.1   Lily CN 0.3.1   isolated Steam Windows Mono 2.0
+PASS 1.1.0 Install
+PASS 1.1.0 payload matches
+PASS 0.3.1 Verify
+PASS 0.3.1 Update
+PASS 0.3.1 payload matches
+PASS 0.3.1 Verify
+PASS 0.3.1 Update correctly rejected
+PASS 0.3.1 UndoUpdate
+PASS UndoUpdate restored 1.1.0 including prior receipt (274 file hashes)
+PASS 1.2.0 Update
+PASS 1.2.0 payload matches
+PASS 0.3.1 Verify
+PASS 0.3.1 Update
+PASS 0.3.1 payload matches
+PASS 0.3.1 Verify
+PASS 0.3.1 Update correctly rejected
+PASS 0.3.1 UndoUpdate
+PASS UndoUpdate restored 1.2.0 including prior receipt (274 file hashes)
+PASS 1.2.1 Update
+PASS 1.2.1 payload matches
+PASS 0.3.1 Verify
+PASS 0.3.1 Update
+PASS 0.3.1 payload matches
+PASS 0.3.1 Verify
+PASS 0.3.1 Update correctly rejected
+PASS 0.3.1 UndoUpdate
+PASS UndoUpdate restored 1.2.1 including prior receipt (274 file hashes)
+PASS 1.2.2 Update
+PASS 1.2.2 payload matches
+PASS 0.3.1 Verify
+PASS 0.3.1 Update
+PASS 0.3.1 payload matches
+PASS 0.3.1 Verify
+PASS 0.3.1 Update correctly rejected
+PASS 0.3.1 UndoUpdate
+PASS UndoUpdate restored 1.2.2 including prior receipt (274 file hashes)
+PASS 0.2.1 Update
+PASS 0.2.1 payload matches
+PASS 0.3.1 Verify
+PASS 0.3.1 Update
+PASS 0.3.1 payload matches
+PASS 0.3.1 Verify
+PASS 0.3.1 Update correctly rejected
+PASS 0.3.1 UndoUpdate
+PASS UndoUpdate restored 0.2.1 including prior receipt (274 file hashes)
+PASS 0.2.2 Update
+PASS 0.2.2 payload matches
+PASS 0.3.1 Verify
+PASS 0.3.1 Update
+PASS 0.3.1 payload matches
+PASS 0.3.1 Verify
+PASS 0.3.1 Update correctly rejected
+PASS 0.3.1 UndoUpdate
+PASS UndoUpdate restored 0.2.2 including prior receipt (274 file hashes)
+PASS 0.3.0 Update
+PASS 0.3.0 payload matches
+PASS 0.3.1 Verify
+PASS 0.3.1 Update
+PASS 0.3.1 payload matches
+PASS 0.3.1 Verify
+PASS 0.3.1 Update correctly rejected
+PASS 0.3.1 UndoUpdate
+PASS UndoUpdate restored 0.3.0 including prior receipt (274 file hashes)
+PASS 0.3.1 Update
+PASS Seven consecutive updates retained original backup
+PASS 0.3.1 Uninstall
+PASS Uninstall after consecutive updates (246 file hashes)
+PASS 0.3.1 Install
+PASS 0.3.1 Install correctly rejected
+PASS 0.3.1 payload matches
+PASS 0.3.1 Verify
+PASS Standalone launch without QA probe
+PASS 0.3.1 Uninstall
+PASS Clean uninstall restored isolated baseline (246 file hashes)

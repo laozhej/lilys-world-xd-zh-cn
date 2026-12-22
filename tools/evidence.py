@@ -6,7 +6,7 @@ import hashlib,os,shutil,json,csv,re
 base=Path(__file__).resolve().parents[1]
 os.chdir(base)
 ck=base/'.private/test/game/checks'
-version='0.3.0'
+version='0.3.1'
 out=base/'evidence'/version
 shots=base/'release'/f'LilyCN-{version}-实机截图'
 out.mkdir(exist_ok=True,parents=True)
@@ -84,7 +84,7 @@ report=lines(Path('out/installer-report.log'))
 assert version in report[0] and all(s.startswith('PASS ') for s in report[1:])
 assert any('Clean uninstall restored isolated baseline (246 file hashes)' in s for s in report)
 shutil.copyfile('out/installer-report.log',out/'installer-report.log')
-control=Path('out/qa030/baseline-check.json')
+control=Path('out/qa031/baseline-check.json')
 saved=json.loads(control.read_text(encoding='utf-8-sig'))
 assert saved['installedPatchUnchanged'] and saved['languageUnchanged'] and not saved['changedSaveFiles']
 assert saved['originalFiles']==246 and not saved['changedFiles']
@@ -142,7 +142,7 @@ samples={
     'eric':['就读院校|查普曼大学','任职单位|North Technologies'],
     'business':['搜索企业名称或档案编号'], 'lookup':['请输入执业编号'],
     'article':['Drill 学院学生 Simon Boyd 最后一次被人见到'],
-    'shadow':['终极阴影练习'], 'therapyabout':['Hope Therapy Center是最棒的'],
+    'shadow':['终极阴影练习'], 'therapyabout':['Hope Therapy Center 是最棒的'],
 }
 for page,phrases in samples.items():
     key='layoutpagesShip4-'+page

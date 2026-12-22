@@ -14,6 +14,15 @@ def protected_source(key, en):
     if key == 'tmp:542':
         assert en.count('quit radio [club] out of nowhere') == 1
         return en.replace('quit radio [club] out of nowhere', 'quit radio club out of nowhere')
+    # After merging the two-line masthead into one Chinese line, drop the unequal
+    # size tags so the newspaper title renders at a uniform size.
+    if key == 'tmp:203':
+        assert en == '<size=78%>THE CALABASAS\n<size=100%>CHRONICLE'
+        return 'THE CALABASAS\nCHRONICLE'
+    # Original Yarn line mistyped the opening <b> tag as </b>.
+    if key == 'yarn:PhoneChatProgram:line:ea272cb5':
+        assert '</b>Mei Han is Lily’s mom</b>' in en
+        return en.replace('</b>Mei Han is Lily’s mom</b>', '<b>Mei Han is Lily’s mom</b>')
     return en
 
 def expected_tokens(en,deleted):

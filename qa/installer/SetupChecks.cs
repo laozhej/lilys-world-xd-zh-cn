@@ -126,7 +126,7 @@ internal static class SetupChecks
             Check(F("GameBox").Text.Equals(game,StringComparison.OrdinalIgnoreCase),"game autodetected");
             Check(F("SaveBox").Text.Equals(saves,StringComparison.OrdinalIgnoreCase),"save autodetected");
             Check(B("Primary").IsEnabled&&B("Primary").Content.ToString()=="更新补丁" &&
-                L("Status").Text=="可从 0.2.2 升级至 0.3.0","existing 0.2.2 recognized");
+                L("Status").Text=="可从 0.3.0 升级至 0.3.1","existing 0.3.0 recognized");
             Check(B("Undo").IsVisible && B("Remove").IsVisible,"existing upgrade and uninstall available");
             // The auto-detected Steam installation is a read-only fixture.
             // Only verification is allowed. Upgrades run under .private below.
@@ -351,6 +351,7 @@ internal static class SetupChecks
                 case "upgrade122":TestUpgrade("1.2.2","内测版 1.2.2");break;
                 case "upgrade021":TestUpgrade("0.2.1","0.2.1");break;
                 case "upgrade022":TestUpgrade("0.2.2","0.2.2");break;
+                case "upgrade030":TestUpgrade("0.3.0","0.3.0");break;
                 case "chain":TestUpgrade("1.2.0","0.2.0（原标 1.2.0）",true);break;
                 case "full":TestFull();break;
                 case "failure":TestFailure();break;

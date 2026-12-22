@@ -1,4 +1,4 @@
-[CmdletBinding()]
+﻿[CmdletBinding()]
 param(
  [Parameter(Position=0)][ValidateSet('Install','Uninstall','Verify','Update','UndoUpdate')][string]$Action='Verify',
  [Parameter(Position=1)][string]$GameDir,
@@ -197,9 +197,10 @@ if($Action -in @('Update','UndoUpdate')){
             'E9F2EBF5ACDCA6902599F0EBDC72AF9BD01E29BBD40A7D4330BD10CB80FF3B05' # 1.2.2
             '824F7F2C8619E926BD5E850F51C041E9FA7F58AC3631F523244262BFD11BCCF0' # 0.2.1
             '8E5F63EBECD9A5E748D96D38EA8BD67FAB7EDBAD49D718155BF7D897D3D30EEC' # 0.2.2
+            '49BDC4CAF287C373441B4BA93ABBCAF483EF537DA02F596BD1E2E67E35FB293C' # 0.3.0
         )
         if((Get-LilyHash "$root\$dest\LilyCN.dll") -notin $supported){
-            throw '仅支持从未改动的 0.1.1（原标 1.1.0）、0.2.0（原标 1.2.0）、0.2.1、0.2.2 或内测版 1.2.1、1.2.2 更新到 0.3.0。请检查安装版本。'
+            throw '仅支持从未改动的 0.1.1（原标 1.1.0）、0.2.0（原标 1.2.0）、0.2.1、0.2.2、0.3.0 或内测版 1.2.1、1.2.2 更新到 0.3.1。请检查安装版本。'
         }
         $bundle=Get-Content -LiteralPath "$pkg\hashes.json" -Encoding UTF8 -Raw | ConvertFrom-Json
     }
@@ -220,7 +221,7 @@ if($Action -in @('Update','UndoUpdate')){
         $record[0].sha=$hash
     }
     if(!$undo){
-        $snap=Join-Path $BackupRoot ((Get-Date -Format 'yyyyMMdd-HHmmss-')+[Guid]::NewGuid().ToString('N').Substring(0,8)+'-before-0.3.0')
+        $snap=Join-Path $BackupRoot ((Get-Date -Format 'yyyyMMdd-HHmmss-')+[Guid]::NewGuid().ToString('N').Substring(0,8)+'-before-0.3.1')
         Write-Host "正在备份并核验当前游戏、补丁、存档及偏好到 $snap"
         [void][IO.Directory]::CreateDirectory($snap)
         Write-LilySnapshot $snap
@@ -266,7 +267,7 @@ if($Action -in @('Update','UndoUpdate')){
         if((Get-LilyHash $f) -eq $c.before){Remove-Item -LiteralPath $f}
     }
     if($undo){Write-Host "已撤销升级，恢复旧版补丁。备份仍保留在 $backup"}
-    else{Write-Host "已更新至 0.3.0。原安装备份保留，升级前快照为 $snap"}
+    else{Write-Host "已更新至 0.3.1。原安装备份保留，升级前快照为 $snap"}
     return
 }
 $keepLoader=$false

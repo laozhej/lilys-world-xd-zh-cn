@@ -1,5 +1,18 @@
 # Lily CN 测试记录
 
+## 0.3.1　Windows
+
+2026-12-20，在 Steam Windows x64 版 2.0 的隔离副本中验证，使用 Unity 2022.3.62f2 Mono 和 BepInEx 5.4.23.6。本版完成全量文案校对（修订 212 条、新增 2 条分场景译名）、实机排版与对齐优化，并重建三套装饰字体子集。未完整通关。macOS 0.3.1 交叉编译插件、词库与确定性 `Runtime.zip` 已在 Windows 校验通过，最终 DMG 需在 macOS 上编译打包并实测。
+
+| 验证范围 | 结果 |
+|---|---|
+| [游戏回归与语言键](../evidence/0.3.1/results.json) | 全部 27 组模式（含 `keys2`、`keys4`、`keysreal2`、`proofShip2`/`proofplain2`、`feedback2/4`、`feedbackplain2/4`、`facesY2K/english/plain`、`layoutpagesShip2/4`）共 524 项断言全部通过，失败为 0，各组日志无异常、截断或缺字。 |
+| [文本对象与字体](../evidence/0.3.1/tmp-audit.json) | 4,652 个文本对象全部核对通过（直接匹配 2,780 处、预制体 131 处、保留或动态 1,741 处，未匹配 0 处）。Pixel、Ink 字体子集直接覆盖全部 2,081 字符无缺字，Pop 仅缺“瘆”由 Noto 兜底。 |
+| [安装脚本](../evidence/0.3.1/installer-report.log) | 74 项检查通过。依次从 1.1.0、1.2.0、1.2.1、1.2.2、0.2.1、0.2.2、0.3.0 升级并撤销，连续七次更新后保留最初备份，独立启动到主菜单，卸载后 246 个文件与基线一致。 |
+| [图形安装器](../evidence/0.3.1/setup-tests.json) | 14 组、153 项检查通过。新增 `upgrade030`（从 0.3.0 升级、撤销与卸载）。本机安装的 0.3.0 被识别为“可从 0.3.0 升级至 0.3.1”，只做只读校验。 |
+
+[原安装对照](../evidence/0.3.1/baseline-check.json)确认测试前后 246 个原版文件、现装的 0.3.0 补丁、存档和语言偏好均未变。
+
 ## 0.3.0　Windows
 
 2026-12-19，在 Steam Windows x64 版 2.0 的隔离副本中验证，使用 Unity 2022.3.62f2 Mono 和 BepInEx 5.4.23.6。本版加入游戏内语言键，译文和字体与 0.2.2 逐字节相同，只有 `LilyCN.dll` 变化。未完整通关。macOS 版仍为 0.2.1，0.2.2 和 0.3.0 未在 Mac 上构建或实测；Mac 版源码已在 Windows 上试编译通过。

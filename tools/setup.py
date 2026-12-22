@@ -7,7 +7,7 @@ os.chdir(root)
 src=Path('installer')
 work=Path('out/setup')
 work.mkdir(parents=True,exist_ok=True)
-version='0.3.0'
+version='0.3.1'
 name=f'LilyCN-{version}-Setup'
 release=Path('release')
 release.mkdir(exist_ok=True)

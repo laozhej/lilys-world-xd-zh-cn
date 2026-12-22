@@ -1,0 +1,85 @@
+{
+  "proofShip2": {
+    "version": "0.3.1",
+    "payload": {
+      "LilyCN.dll": "5b173e9d755a61c224cf6f49a8067147984ffa9d116ea7f9ed7b1a448e6b0cc2",
+      "zh-CN.json": "9d362f7799d0594606694710ba3b77446fc313103addbf8a089f4639e39d6549",
+      "LilyCN-Pixel.ttf": "6cf3fda85dc576dc25c1be30baac58f39d16f7579ad0beb96ef71530da042eee",
+      "LilyCN-Ink.ttf": "8ab25c6021a915793e9d54cd5ebeb6da7d6adddae30d41ad5eb0916dea7c36d9",
+      "LilyCN-Pop.ttf": "5cef98b1bc2ef41404db8a0e55d1af231a7259fdb80632fae898098a5b21c07f",
+      "Font-Licenses.txt": "85a397ff7bb48759d917049d03bf50fd0cb5f66181a76d262e307566f6c404fa"
+    },
+    "screens": {
+      "proofShip2-settings.png": "3eaa1bd6fcfb4c025cef2b9477b149c5be65bd4905a129106271c956d66b553a",
+      "proofShip2-expanded.png": "f936bad0388afbc61a67b52ec1ee18e50aef14c8c07c6a33aa274c60dedaf4d9",
+      "proofShip2-warning.png": "7614bbebe03b1b0abad4d081ec548360233f2681e7940648a33436e2f622ca16",
+      "proofShip2-faq.png": "dcd587c4fe4cbee2db10bce58016ccff6d2d7de287ef633013666ed5ddfc7f49",
+      "proofShip2-voice-0.png": "2b22051c5af10864a7bd0644bba459d27f1a14d580b7c6e28e04dd4cf4649bd2",
+      "proofShip2-voice-1.png": "b9b808a4f860153348707dea9ce34dc3ebe8ba622d734a0270a6a8387ad23364",
+      "proofShip2-StudyGuideButton.png": "0152ba21d42daf78ef8e76c3bb3b77a89b74e6173402f16fbc752a641dd2ed4a",
+      "proofShip2-login.png": "e43f7a01402a75d031a59ca8de4fa9c539f2c55448f20a37b94096983e94bf5a",
+      "proofShip2-NotesButton.png": "4c55446eab7b123c80faec1bb95a06399ad4f8495cfed7abfdc64fbadb341e07",
+      "proofShip2-contacts.png": "a88e0744d3ac0e0c0b1c2b10a3b7053281156d75b2536e5b09f14331267e3050",
+      "proofShip2-date.png": "f0fc9c5b95ee3066c7278672c5ab67c2d7226eb9b3bfcf0d6ccdb41eef0bbe51",
+      "proofShip2-inbox.png": "e9dbdf0ee3bd85358b8404f6095c6a91e93837a6dc6d8db18611a559b64b9cec",
+      "proofShip2-music.png": "2de79063df309aaef263333dd7ff09cd69e8460c1d4a1dad8c829c71fa0531d6",
+      "proofShip2-diary.png": "1984e77d2ca46444bfe0ed903fd2f4a493a1f330fad72855dd4f035aab58954a",
+      "proofShip2-inbox-en.png": "65cdb5b5ef497a504c3e6936018fafecaa3d8db60165b082363d57a0cb583a02",
+      "proofShip2-contacts-en.png": "28fa4e3ee9a0ce8ffaebee5beaf4c8fcd7fbced6cb24ad5873e543f5dbfaf7b9"
+    }
+  },
+  "proofPrevious2": {
+    "version": "1.2.0",
+    "payload": {
+      "LilyCN.dll": "49bb0b7069755606e0063bc20e91f68dd5dcdd7e4c2adce018069ee58e958ce7",
+      "zh-CN.json": "a355707e81615d236b0bff8d59c9d5b25e549f77fa578d8017f118dbdff8a90e",
+      "LilyCN-Pixel.ttf": "2e64acaf654dafef25bbe56dec1cf7e022fc0be2848c1d3b79769cee0f9a068e",
+      "LilyCN-Ink.ttf": "025e3b4cc4bf6751d119c4c8d603d8a8fe70efb6731c5d350115d7b07211c168",
+      "LilyCN-Pop.ttf": "a51ffa0e206abcea3d32de2bf8e02436cf3777ce0d8ace14167742b71caf6f9e",
+      "Font-Licenses.txt": "85a397ff7bb48759d917049d03bf50fd0cb5f66181a76d262e307566f6c404fa"
+    },
+    "screens": {
+      "proofPrevious2-settings.png": "655bfe32f10cbe6b66c48a1662275590395f279992b28863fa352c97364ba96a",
+      "proofPrevious2-expanded.png": "7a2dea0f39e73b55d17f637b2e7a33bd693c2bbac5368b5795586091dcfdbb34",
+      "proofPrevious2-warning.png": "c1711a3aefe477585386890699b42f4f5eccaa92cf007aec377bd55f9883540d",
+      "proofPrevious2-faq.png": "61b4b5b9b504648a96c217a1e4e552e5579525f4b5447d0d6ed0cf8c2509c2ac",
+      "proofPrevious2-voice-0.png": "3c58c518f3b983fda422bbdb22459dc6826cc5f067c3a17f74aedffd9a9f0678",
+      "proofPrevious2-voice-1.png": "0974b95082c44731b59f625e237a97faae17506aa242634dd3ae50583a2ef3b0",
+      "proofPrevious2-StudyGuideButton.png": "f090679ab289f65d74e81aaac844778f5ace39935d3c3c12612a7c649867a92d",
+      "proofPrevious2-login.png": "33938d67aaecac1afb28286f9b999ffc27cd088232a0e334f6cc33124a8231b7",
+      "proofPrevious2-NotesButton.png": "be1f43ca8c2a502cee2243e58daa370ce1301b2114baf3db7cfdeafe0678bac5",
+      "proofPrevious2-contacts.png": "b340fa825b14c83f8d925d661899c886c60c34e626990b7d65bbb16e55bedd60",
+      "proofPrevious2-date.png": "89d75acfe8ec652c7c7eb210a85da45eb576f9a3a65a378f0d1b2d608b5e1716",
+      "proofPrevious2-inbox.png": "c7b6a9de80278ddc512ccc6b9763ce049451d35de52e40053aab2c3056cfef8c",
+      "proofPrevious2-music.png": "0aca9e8526ed50d5126f3d9bb1a4cf4a7475c2796fe3a682696ebf215fe06972",
+      "proofPrevious2-diary.png": "014422172796b0a44529029d6e99a078eeb8da4ab31e8d116fc62dbbbde30108"
+    }
+  },
+  "proofplain2": {
+    "version": "0.3.1",
+    "payload": {
+      "LilyCN.dll": "5b173e9d755a61c224cf6f49a8067147984ffa9d116ea7f9ed7b1a448e6b0cc2",
+      "zh-CN.json": "9d362f7799d0594606694710ba3b77446fc313103addbf8a089f4639e39d6549",
+      "LilyCN-Pixel.ttf": "6cf3fda85dc576dc25c1be30baac58f39d16f7579ad0beb96ef71530da042eee",
+      "LilyCN-Ink.ttf": "8ab25c6021a915793e9d54cd5ebeb6da7d6adddae30d41ad5eb0916dea7c36d9",
+      "LilyCN-Pop.ttf": "5cef98b1bc2ef41404db8a0e55d1af231a7259fdb80632fae898098a5b21c07f",
+      "Font-Licenses.txt": "85a397ff7bb48759d917049d03bf50fd0cb5f66181a76d262e307566f6c404fa"
+    },
+    "screens": {
+      "proofplain2-settings.png": "8199b6234fb44d2ea4ac9efc58006c901692c8744a7d9f63d2b982bc0c431c68",
+      "proofplain2-expanded.png": "ca2ca07e18011e630a6594073fdb03e396755a4c55635724379e28c523e598f5",
+      "proofplain2-warning.png": "eaf5882afbe300dd4b8bb13dc88bd6e2fe15e67e77fdfb0e9379a36a62da7365",
+      "proofplain2-faq.png": "13d056f2e9760ae370e01dc71515e59e39df77513706e5787b77c74abb75d48c",
+      "proofplain2-voice-0.png": "458d82996996bdbc98b3d23fa819e19e209399624b9d86d84e8f7d1551794f47",
+      "proofplain2-voice-1.png": "b69a7f7bd393f8336dfa015ced40458097858f6c737bfa57eb011ab33e64ecb9",
+      "proofplain2-StudyGuideButton.png": "bf43e36dd31b016e26433a62c1bd45723a0b450012fd5b5e63613fa15dfa3eb6",
+      "proofplain2-login.png": "251f7ea72e82f51a670831c15acd4fa32df77bd20a9608e7e640e491eae39af2",
+      "proofplain2-NotesButton.png": "fae141440ed2df4082c6508815ac63e899a49e7eed8b633b631bef2758301bf8",
+      "proofplain2-contacts.png": "435d0fcec660736a99cdf6b615d10de3e7d060e4c7e209ee1c1ca3277ba6c662",
+      "proofplain2-date.png": "c4839bf175dc7a32b11113527430f9c6c06d5ede85f1b52744cf33a09f759cea",
+      "proofplain2-inbox.png": "5b461d76695c9c9adc9c510aa3ded8547139c8ea5d7bc24c14488a436eb836f1",
+      "proofplain2-music.png": "8bec7085b1a2ad299eac0d72f9687d5eb73794817c243ea41ca9fa002948fc99",
+      "proofplain2-diary.png": "0da59c430c0a59115e53651b16bf2ef50caa8631cf2576bed0398d52cbb1e71a"
+    }
+  }
+}

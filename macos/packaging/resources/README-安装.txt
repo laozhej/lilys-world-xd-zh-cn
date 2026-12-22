@@ -1,4 +1,4 @@
-Lily CN 0.3.0 · lily's world XD 简体中文补丁（macOS 安装器）
+Lily CN 0.3.1 · lily's world XD 简体中文补丁（macOS 安装器）
 
 适用于 Steam 版 lily's world XD 2.0，Build 27263652。
 

@@ -16,14 +16,13 @@ def clean(s):
 edits=load('data/layout.json')
 previous_revisions=load('data/revisions.json')
 revisions021=load('data/revisions-0.2.1.json')
-revisions=load('data/revisions-0.2.2.json')
-version='0.3.0'
+revisions022=load('data/revisions-0.2.2.json')
+revisions=load('data/revisions-0.3.1.json')
+version='0.3.1'
 # Rows that exist only since this version, shown as new rather than revised.
-added_rows=('ui:inspect_door','ui:inspect_window','ui:inspect_polaroid','context:faq_button')
-added_notes={'ui:inspect_door':'房间物品说明。原版通过模板读取文字，0.2.1 未接入中文。',
-    'ui:inspect_window':'房间物品说明。原文末尾多一个换行，按去掉首尾空白后的原文匹配。',
-    'ui:inspect_polaroid':'房间物品说明。原版通过模板读取文字，0.2.1 未接入中文。',
-    'context:faq_button':'左侧导航按钮放不下四个字，会压到图标。按钮用“问答”，页面标题仍为“常见问题”。'}
+added_rows=('context:callnow_pro','context:quiz_next')
+added_notes={'context:callnow_pro':'CallNow $50 套餐原版误写作 Plus，按控件路径单独译为“专业版”以区分 $10 档“升级版”。',
+    'context:quiz_next':'测验切题按钮单独译为“下一题”，与找回密码页的“下一步”分开处理。'}
 cat=load('out/zh-CN.json')
 i2=rows('data/i2.csv')
 source=rows('out/coverage.csv')
@@ -99,13 +98,14 @@ for file in ['tmp_0','tmp_450','tmp_820','extra','i2','ui','dynamic','hints','ya
             assert cat['ui'][r['id']]==dict(en=e,zh=z,scope=location)
         if not e or not z:raise ValueError(k)
         if e==z and mode=='译文':mode='保留原文'
-        if k=='tmp:378':notes.append('游戏中两个不同价位均写作 Plus。此处保留同名，价格和国家数见各自说明。')
+        if k=='tmp:378':notes.append('原版 $10 与 $50 套餐均写作 Plus。此处用于 $10 档（升级版），$50 档由 context:callnow_pro 单独译为“专业版”。')
         if k=='tmp:82':notes.append('原版为故意重复的视觉效果。')
         if k in ('i2:75','extra:65','i2:208','extra:52'):notes.append('保留可能与解谜有关的英文错拼。')
         change=edits.get(k,{})
         revision=revisions.get(k,{})
         if revision:notes.append(revision['note']+'。')
         elif k in added_notes:notes.append(added_notes[k])
+        elif k in revisions022:notes.append('0.2.2 修订，'+revisions022[k]['note']+'。')
         elif k in revisions021:notes.append('0.2.1 校对修订，'+revisions021[k]['note']+'。')
         elif k in previous_revisions:notes.append('内测版 1.2.1 调整，'+previous_revisions[k]['note']+'。')
         elif change:notes.append('0.2.0 排版调整，'+change['note']+'。')

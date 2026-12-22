@@ -1,0 +1,552 @@
+{
+ "2": {
+  "layoutBefore": {
+   "samples": 2280,
+   "truncated": 0,
+   "active_icons": 14,
+   "icons": {
+    "Wallpaper/IconsCanvas/JournalButton/Text": {
+     "label": "日记",
+     "active": true,
+     "lines": 1,
+     "offset": -23.0,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/AudioButton/Text": {
+     "label": "音频",
+     "active": true,
+     "lines": 1,
+     "offset": -14.547,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/Settings/Text": {
+     "label": "设置",
+     "active": true,
+     "lines": 1,
+     "offset": -1.315,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/HolesPhotoButton/Photos": {
+     "label": "Holes.png",
+     "active": false,
+     "lines": 1,
+     "offset": -0.544,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/Recyclebin/Text": {
+     "label": "回收|站",
+     "active": true,
+     "lines": 2,
+     "offset": -0.396,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/NotesButton/Text": {
+     "label": "便笺",
+     "active": true,
+     "lines": 1,
+     "offset": -15.412,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/StudyGuideButton/Text": {
+     "label": "复习|指南",
+     "active": true,
+     "lines": 2,
+     "offset": 2.614,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/Calculator/Text": {
+     "label": "计算器",
+     "active": true,
+     "lines": 1,
+     "offset": -37.772,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/EvelynSurgeryPDFButton/Photos": {
+     "label": "E. Tan 术后须知",
+     "active": false,
+     "lines": 2,
+     "offset": -0.118,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/SaveButton/Text": {
+     "label": "保存",
+     "active": true,
+     "lines": 1,
+     "offset": -6.837,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/Mazebutton/Text": {
+     "label": "迷宫游戏",
+     "active": true,
+     "lines": 1,
+     "offset": -18.832,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/PhotosButton/Photos": {
+     "label": "照片",
+     "active": true,
+     "lines": 1,
+     "offset": -20.042,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/MessengerButton/Text (TMP)": {
+     "label": "即时通讯",
+     "active": true,
+     "lines": 1,
+     "offset": -16.842,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/WebButton/Text": {
+     "label": "网页",
+     "active": true,
+     "lines": 1,
+     "offset": -0.937,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/EmailButton/Text (TMP)": {
+     "label": "邮件",
+     "active": true,
+     "lines": 1,
+     "offset": -13.102,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/SecretFileExplorer/Text": {
+     "label": "秘密",
+     "active": true,
+     "lines": 1,
+     "offset": -0.905,
+     "size": 25.0
+    }
+   }
+  },
+  "layoutpagesShip": {
+   "samples": 2274,
+   "truncated": 0,
+   "active_icons": 14,
+   "icons": {
+    "Wallpaper/IconsCanvas/JournalButton/Text": {
+     "label": "日记",
+     "active": true,
+     "lines": 1,
+     "offset": 0.0,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/AudioButton/Text": {
+     "label": "音频",
+     "active": true,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/Settings/Text": {
+     "label": "设置",
+     "active": true,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/HolesPhotoButton/Photos": {
+     "label": "Holes.png",
+     "active": false,
+     "lines": 1,
+     "offset": -0.544,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/Recyclebin/Text": {
+     "label": "回收站",
+     "active": true,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/NotesButton/Text": {
+     "label": "便笺",
+     "active": true,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/StudyGuideButton/Text": {
+     "label": "复习指南",
+     "active": true,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/Calculator/Text": {
+     "label": "计算器",
+     "active": true,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/EvelynSurgeryPDFButton/Photos": {
+     "label": "E. Tan 术后须知",
+     "active": false,
+     "lines": 1,
+     "offset": 0.021,
+     "size": 20.0
+    },
+    "Wallpaper/IconsCanvas/SaveButton/Text": {
+     "label": "保存",
+     "active": true,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/Mazebutton/Text": {
+     "label": "迷宫游戏",
+     "active": true,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/PhotosButton/Photos": {
+     "label": "照片",
+     "active": true,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/MessengerButton/Text (TMP)": {
+     "label": "即时通讯",
+     "active": true,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/WebButton/Text": {
+     "label": "网页",
+     "active": true,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/EmailButton/Text (TMP)": {
+     "label": "邮件",
+     "active": true,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/SecretFileExplorer/Text": {
+     "label": "秘密",
+     "active": true,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    }
+   }
+  },
+  "layoutShipplain": {
+   "samples": 2274,
+   "truncated": 0,
+   "active_icons": 14,
+   "icons": {
+    "Wallpaper/IconsCanvas/JournalButton/Text": {
+     "label": "日记",
+     "active": true,
+     "lines": 1,
+     "offset": 1.727,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/AudioButton/Text": {
+     "label": "音频",
+     "active": true,
+     "lines": 1,
+     "offset": 0.286,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/Settings/Text": {
+     "label": "设置",
+     "active": true,
+     "lines": 1,
+     "offset": -0.15,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/HolesPhotoButton/Photos": {
+     "label": "Holes.png",
+     "active": false,
+     "lines": 1,
+     "offset": -0.544,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/Recyclebin/Text": {
+     "label": "回收站",
+     "active": true,
+     "lines": 1,
+     "offset": 0.527,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/NotesButton/Text": {
+     "label": "便笺",
+     "active": true,
+     "lines": 1,
+     "offset": -0.101,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/StudyGuideButton/Text": {
+     "label": "复习指南",
+     "active": true,
+     "lines": 1,
+     "offset": -0.324,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/Calculator/Text": {
+     "label": "计算器",
+     "active": true,
+     "lines": 1,
+     "offset": 0.227,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/EvelynSurgeryPDFButton/Photos": {
+     "label": "E. Tan 术后须知",
+     "active": false,
+     "lines": 1,
+     "offset": 0.142,
+     "size": 20.0
+    },
+    "Wallpaper/IconsCanvas/SaveButton/Text": {
+     "label": "保存",
+     "active": true,
+     "lines": 1,
+     "offset": -0.251,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/Mazebutton/Text": {
+     "label": "迷宫游戏",
+     "active": true,
+     "lines": 1,
+     "offset": -0.199,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/PhotosButton/Photos": {
+     "label": "照片",
+     "active": true,
+     "lines": 1,
+     "offset": -0.677,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/MessengerButton/Text (TMP)": {
+     "label": "即时通讯",
+     "active": true,
+     "lines": 1,
+     "offset": 0.412,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/WebButton/Text": {
+     "label": "网页",
+     "active": true,
+     "lines": 1,
+     "offset": 0.286,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/EmailButton/Text (TMP)": {
+     "label": "邮件",
+     "active": true,
+     "lines": 1,
+     "offset": 0.478,
+     "size": 25.0
+    },
+    "Wallpaper/IconsCanvas/SecretFileExplorer/Text": {
+     "label": "秘密",
+     "active": true,
+     "lines": 1,
+     "offset": -0.15,
+     "size": 25.0
+    }
+   }
+  }
+ },
+ "4": {
+  "layoutBefore": {
+   "samples": 1923,
+   "truncated": 0,
+   "active_icons": 5,
+   "icons": {
+    "IconsCanvas/Settings/Text": {
+     "label": "设置",
+     "active": true,
+     "lines": 1,
+     "offset": -1.315,
+     "size": 25.0
+    },
+    "IconsCanvas/NotesButton/Text": {
+     "label": "便笺",
+     "active": true,
+     "lines": 1,
+     "offset": -15.412,
+     "size": 25.0
+    },
+    "IconsCanvas/EmailExpose/Text": {
+     "label": "邮件",
+     "active": false,
+     "lines": 1,
+     "offset": -14.132,
+     "size": 25.0
+    },
+    "IconsCanvas/SaveButton/Text": {
+     "label": "保存",
+     "active": true,
+     "lines": 1,
+     "offset": -6.837,
+     "size": 25.0
+    },
+    "IconsCanvas/PhotosButton/Photos": {
+     "label": "照片",
+     "active": false,
+     "lines": 1,
+     "offset": -20.042,
+     "size": 25.0
+    },
+    "IconsCanvas/EmailRevenge/Text": {
+     "label": "邮件",
+     "active": false,
+     "lines": 1,
+     "offset": -14.132,
+     "size": 25.0
+    },
+    "IconsCanvas/webwatch/recovered files/Text": {
+     "label": "已恢复的|文件",
+     "active": true,
+     "lines": 2,
+     "offset": 0.467,
+     "size": 25.0
+    },
+    "IconsCanvas/WebButton/Text": {
+     "label": "网页",
+     "active": true,
+     "lines": 1,
+     "offset": -0.937,
+     "size": 25.0
+    }
+   }
+  },
+  "layoutpagesShip": {
+   "samples": 1918,
+   "truncated": 0,
+   "active_icons": 5,
+   "icons": {
+    "IconsCanvas/Settings/Text": {
+     "label": "设置",
+     "active": true,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "IconsCanvas/NotesButton/Text": {
+     "label": "便笺",
+     "active": true,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "IconsCanvas/EmailExpose/Text": {
+     "label": "邮件",
+     "active": false,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "IconsCanvas/SaveButton/Text": {
+     "label": "保存",
+     "active": true,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "IconsCanvas/PhotosButton/Photos": {
+     "label": "照片",
+     "active": false,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "IconsCanvas/EmailRevenge/Text": {
+     "label": "邮件",
+     "active": false,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    },
+    "IconsCanvas/webwatch/recovered files/Text": {
+     "label": "已恢复的文件",
+     "active": true,
+     "lines": 1,
+     "offset": 0.0,
+     "size": 25.0
+    },
+    "IconsCanvas/WebButton/Text": {
+     "label": "网页",
+     "active": true,
+     "lines": 1,
+     "offset": -1.042,
+     "size": 25.0
+    }
+   }
+  },
+  "layoutShipplain": {
+   "samples": 1918,
+   "truncated": 0,
+   "active_icons": 5,
+   "icons": {
+    "IconsCanvas/Settings/Text": {
+     "label": "设置",
+     "active": true,
+     "lines": 1,
+     "offset": -0.15,
+     "size": 25.0
+    },
+    "IconsCanvas/NotesButton/Text": {
+     "label": "便笺",
+     "active": true,
+     "lines": 1,
+     "offset": -0.101,
+     "size": 25.0
+    },
+    "IconsCanvas/EmailExpose/Text": {
+     "label": "邮件",
+     "active": false,
+     "lines": 1,
+     "offset": 0.478,
+     "size": 25.0
+    },
+    "IconsCanvas/SaveButton/Text": {
+     "label": "保存",
+     "active": true,
+     "lines": 1,
+     "offset": -0.251,
+     "size": 25.0
+    },
+    "IconsCanvas/PhotosButton/Photos": {
+     "label": "照片",
+     "active": false,
+     "lines": 1,
+     "offset": -0.677,
+     "size": 25.0
+    },
+    "IconsCanvas/EmailRevenge/Text": {
+     "label": "邮件",
+     "active": false,
+     "lines": 1,
+     "offset": 0.478,
+     "size": 25.0
+    },
+    "IconsCanvas/webwatch/recovered files/Text": {
+     "label": "已恢复的文件",
+     "active": true,
+     "lines": 1,
+     "offset": 0.576,
+     "size": 25.0
+    },
+    "IconsCanvas/WebButton/Text": {
+     "label": "网页",
+     "active": true,
+     "lines": 1,
+     "offset": 0.286,
+     "size": 25.0
+    }
+   }
+  }
+ }
+}
