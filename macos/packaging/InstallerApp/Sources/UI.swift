@@ -58,7 +58,7 @@ final class InstallerWindow: NSObject, NSWindowDelegate {
         message.isSelectable = true
 
         steps.font = .systemFont(ofSize: 13)
-        steps.stringValue = "1. 打开 Steam › 库，右键 lily's world XD › 属性…\n2. 在“通用 › 启动选项”中粘贴下面这一整行（含引号和完整路径），关闭窗口。\n3. 从 Steam 启动游戏。已保存英语时，在开始页或主菜单切换到简体中文。游戏内按 fn+F7 切换语言，按住 fn+F8 临时查看另一语言。"
+        steps.stringValue = "1. 打开 Steam › 库，右键 lily's world XD › 属性…\n2. 在“通用 › 启动选项”中粘贴下面这一整行（含引号和完整路径），关闭窗口。\n3. 从 Steam 启动游戏。已保存英语时，在开始页或主菜单切换到简体中文。游戏内按 fn+F7 切换语言，按住 fn+F8 临时查看另一语言，按 fn+F6 开关线索的英文对照。"
         command.isSelectable = true
         command.font = .monospacedSystemFont(ofSize: 12, weight: .medium)
         command.widthAnchor.constraint(equalToConstant: 640).isActive = true

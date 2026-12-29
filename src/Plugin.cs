@@ -37,9 +37,10 @@ namespace LilyCN
         public Dictionary<string,UiRow> ui {get;set;}
         public ContextRow[] contexts {get;set;}
         public AnswerRow[] answers {get;set;}
+        public Dictionary<string,string> clues {get;set;}
     }
 
-    [BepInPlugin(Id, "Lily CN", "0.3.1")]
+    [BepInPlugin(Id, "Lily CN", "0.4.0")]
 #if !LILY_MAC
     [BepInProcess("lily's world XD.exe")]
 #endif
@@ -265,6 +266,7 @@ namespace LilyCN
             Safe("Yarn",YarnBridge.Sync);
             Safe("captions",()=>Subtitles.Scan(scene));
             Safe("TMP",()=>Display.Scan(scene));
+            Safe("picture text",()=>PictureText.Scan(scene));
             Log.LogInfo($"scene={scene.buildIndex} language={LocalizationManager.CurrentLanguage} code={LocalizationManager.CurrentLanguageCode}");
         }
         static void Initialize()
@@ -307,11 +309,12 @@ namespace LilyCN
                 var added=source.AddTerm(alias,eTermType.Text,false);
                 added.Languages=(string[])full.Languages.Clone();
             }
+            Assist.Load();
             Ready=true;
             IsCN=target==Plugin.Chinese;
             lastLanguage=target;
             LocalizationManager.SetLanguageAndCode(target,source.mLanguages[source.GetLanguageIndex(target)].Code,false,true);
-            Log.LogInfo($"I2 text={n}/{Data.i2.Count} font-resources={fonts} startup={target} saved={saved}");
+            Log.LogInfo($"I2 text={n}/{Data.i2.Count} font-resources={fonts} startup={target} saved={saved} assist={Assist.On}");
         }
         static void MakeFont()
         {

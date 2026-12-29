@@ -1,4 +1,4 @@
-Lily CN 0.3.1 · lily's world XD 简体中文补丁（macOS 安装器）
+Lily CN 0.4.0 · lily's world XD 简体中文补丁（macOS 安装器）
 
 适用于 Steam 版 lily's world XD 2.0，Build 27263652。
 
@@ -15,7 +15,9 @@ Lily CN 0.3.1 · lily's world XD 简体中文补丁（macOS 安装器）
    Mac 版 Steam 不会在游戏文件夹里查找 ./run_bepinex.sh，所以只写 ./run_bepinex.sh %command% 会导致游戏无法启动。
 5. 从 Steam 启动游戏。已保存英语时，在开始页或主菜单左下角切换到简体中文。
    游戏内按 fn+F7 切换中英文并保存；按住 fn+F8 临时查看另一种语言，松开恢复。
-   （Mac 键盘的 F7、F8 默认是媒体键，所以要同时按 fn。）
+   解谜线索默认只显示中文，可直接用中文作答，英文答案同样有效。
+   按 fn+F6 开关辅助模式，开启后线索旁会显示英文原词，选择会保存。
+   （Mac 键盘的 F6、F7、F8 默认是功能键或媒体键，所以要同时按 fn。）
 
 【安装器写入了什么】
 只在游戏文件夹（与 lily's world XD.app 同级）写入：

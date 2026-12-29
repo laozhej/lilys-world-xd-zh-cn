@@ -1,10 +1,38 @@
-# Lily CN 0.2.1 · macOS
+# Lily CN 0.4.0 · macOS
 
-适配 Steam 版 2.0，Build 27263652，Unity 2022.3.62f2 Mono。安装包名为 `LilyCN-0.2.1-macOS.zip`。Windows 版的 EXE 不能用于 Mac。
+适配 Steam 版 2.0，Build 27263652，Unity 2022.3.62f2 Mono，macOS 12 及以上。安装包为 `LilyCN-0.4.0-macOS-unsigned.dmg`。Windows 版的 EXE 不能用于 Mac。
 
-0.2.1 同步新版简体中文译文和三个字体子集，保留 macOS 专用的 739 条对白编号映射和 5 条 TextEdit 消息。旧版用户请先退出游戏与启动器，再解压并打开新版。无需迁移存档。
+[下载 DMG](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.4.0/LilyCN-0.4.0-macOS-unsigned.dmg) · [校验值](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.4.0/LilyCN-0.4.0-macOS-unsigned.dmg.sha256)
 
-## 使用
+## 安装与更新
+
+1. 从 Steam 安装原版游戏并退出游戏。打开 DMG，双击“安装 Lily CN 中文补丁”。
+2. 安装器没有经过 Apple 公证。首次打开被拦截时，在“系统设置 › 隐私与安全性”中点“仍要打开”。请先核对 SHA-256，不要关闭系统安全保护。
+3. 点“安装”。安装前会检查 8 个游戏文件和原版签名，版本不符时不会安装。已装 0.3.0 时按钮显示“更新到 0.4.0”，原有文件会先备份，可以回滚。
+4. 点“复制”，把带引号和完整路径的一行粘贴到 Steam › 属性 › 通用 › 启动选项，再从 Steam 启动。更新时这一行不用改。
+5. 游戏内按 fn+F7 切换中英文，按住 fn+F8 临时看另一种语言，按 fn+F6 开关辅助模式。
+
+卸载时再次打开安装器点“卸载…”，并删除启动选项中包含 `run_bepinex.sh` 的那一行。详见[安装说明](packaging/resources/README-安装.txt)。0.2.1 用户请先移走旧的 `Lily CN.app`。
+
+## 0.4.0 实测记录
+
+2026-12-29 在 macOS 27.4、Apple Silicon 上构建和测试，安装器构建号 133。插件和译文在 Windows 上交叉编译，与 Windows 0.4.0 使用同一份源码和工作簿。所有写入都在本机 Steam 版的 APFS 克隆中进行，正式游戏目录只读。
+
+| 项目 | 结果 |
+|---|---|
+| 安装器 | [38 项](evidence/0.4.0-dmg/test-results.json)全部通过，含安装、更新、回滚、卸载、中断恢复和版本不符拒装 |
+| 从 0.3.0 更新 | 先用已发布的 0.3.0 DMG 安装，再用 0.4.0 DMG 更新、回滚到 0.3.0、再次更新，29 个文件校验通过，原版签名完好 |
+| 启动 | 用安装后的 `run_bepinex.sh` 启动，不加测试插件，[日志](evidence/0.4.0-dmg/LogOutput.log)确认 `Loading [Lily CN 0.4.0]`、`verified 8/8`、`I2 text=352/352`，1,988 个预热字形无缺失 |
+| 游戏内 | 34 组、863 项断言[全部通过](evidence/0.4.0-dmg/game-results.json)，与 Windows 使用同一套检查：中文线索、辅助模式、在登录框里提交中文答案、语言键、对话、字幕、字体和排版 |
+| 真实按键 | 向游戏进程发送系统按键事件，F6、F7、F8 均生效 |
+
+![Mac 版即时通讯，左为默认，右为辅助模式](evidence/0.4.0-dmg/chat.jpg)
+
+没有重测的部分：0.4.0 没有经 Steam 启动选项启动（加载方式与 0.3.0 相同，0.3.0 已实测）；没有在 Mac 上用中文输入法打字；没有测试 Intel Mac；没有完整通关。
+
+## 0.2.1 启动器
+
+以下为旧形态 `LilyCN-0.2.1-macOS.zip` 的说明，供仍在使用的玩家参考。
 
 1. 在 Steam 安装原版游戏。退出游戏，保持 Steam 已打开并登录。
 2. 解压 ZIP，打开 **Lily CN.app**。启动器会自动检查原版应用签名和 8 个游戏文件。自动查找失败时，点“选择游戏…”指定原版 `lily's world XD.app` 或它的上级目录。
@@ -15,7 +43,7 @@
 
 启动器采用本地临时签名，未使用 Developer ID，也未做 Apple 公证。下载后的安全提示可能因系统和文件来源而异。请核对分发来源和压缩包摘要，不要关闭系统安全保护。启动器包含 arm64 和 x86_64，Intel 实机未经验证。
 
-## 0.3.0 DMG 安装器（可发布候选，未签名，未发布）
+## 0.3.0 DMG 安装器
 
 `LilyCN-0.3.0-macOS-unsigned.dmg` 内含中文安装器“安装 Lily CN 中文补丁”。它把 BepInEx 6.0.0-be.793 和 Lily CN 0.3.0 Mac 插件装进 Steam 游戏目录，与 `lily's world XD.app` 同级，再由 Steam 启动选项加载。启动选项必须写成带引号的完整路径 `"<游戏目录>/run_bepinex.sh" %command%`，因为 Mac 版 Steam 不按游戏目录解析 `./run_bepinex.sh`。安装器会生成并复制这一行，也可以在 Steam 退出时自动写入。安装器提供状态、卸载和回滚，不改动 `.app` 及其签名。它与上面的启动器是两种形态，请勿混用。源码、构建和测试见 [packaging/](packaging/README.md)，报告见 [T9_dmg_packaging.md](packaging/T9_dmg_packaging.md)。
 
@@ -29,6 +57,7 @@
 - 安装器为 ad-hoc 签名，未公证，Gatekeeper 会拦截下载副本。
 
 记录见 [evidence/0.3.0-dmg](evidence/0.3.0-dmg/)。
+
 ## 0.2.1 构建与核验
 
 [下载 macOS 安装包](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.2.1/LilyCN-0.2.1-macOS.zip) · [校验值](https://github.com/laozhej/lilys-world-xd-zh-cn/releases/download/v0.2.1/LilyCN-0.2.1-macOS.sha256) · [构建记录](evidence/package-0.2.1.json)
@@ -87,6 +116,8 @@
 - [原生启动器](launcher/)由 Swift 和 AppKit 构建。每次启动从资源中解出独立运行目录。临时目录在玩家个人数据目录下，原版游戏目录不写入加载器。
 
 ## 复现
+
+0.4.0 和 0.3.0 的 DMG 按 [packaging/README.md](packaging/README.md) 构建。以下步骤只用于 0.2.1 启动器，需要先检出标签 `v0.2.1`，因为打包脚本会核对插件版本。
 
 从仓库根目录运行。开发需要登录 Steam 的 Mac、Xcode 命令行工具、.NET 8 SDK 和 Python 3.10 或更高版本。运行补丁无需开发环境。按[Windows 工程文档](../docs/DEVELOPMENT.md)准备 `out/zh-CN.json`，其摘要须与 `out/coverage.json` 一致。使用[已锁定的 Mac 加载器](Sources.txt)，本版归档 SHA-256 为 `fc30e035972c71e0db569098c6a34a6fe61da146a887f94fbfaf4eb6c106150f`。
 

@@ -19,7 +19,7 @@ if [[ -f "$qa/BepInEx/plugins/LilyGate/Gate.dll" ]]; then
 fi
 cp out/mac/LilyCN.dll out/mac/zh-CN.json faces/LilyCN-*.ttf faces/Font-Licenses.txt "$dir/"
 cp out/mac/LilyProbe.dll "$qa/BepInEx/plugins/"
-cp out/audit.json qa/pages2.txt qa/pages4.txt "$check/"
+cp out/audit.json qa/pages2.txt qa/pages4.txt qa/clues2.txt qa/clues4.txt qa/feedback2.txt qa/feedback4.txt "$check/"
 printf '%s\n' "$mode" > "$check/mode.txt"
 saves="$testhome/Library/Application Support/com.SonderingEmily.lily-s-world-XD/Saves"
 if [[ -d "$saves" ]]; then

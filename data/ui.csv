@@ -182,3 +182,8 @@ display_native_2160,AspectRatioEnforcer.resolutionDropdown,2160p (4K) (Native),2
 inspect_door,FlavorTextTrigger_UI.localizedTemplate,You're not ready to leave.,你还没准备好离开。
 inspect_window,FlavorTextTrigger_UI.localizedTemplate,You need to stay inside.,你必须待在屋里。
 inspect_polaroid,FlavorTextTrigger_UI.localizedTemplate,Smile!,笑一个！
+shot_journal,Web Watch 截图 4-1.txt（盖在英文截图上）,"it was my spoon buddy's bday today and i had the best time!!! her mom took us to karaoke and our fav song was dancing queen by abba. then we went to her place afterwards and talked about cam hehe. we're getting so old lol soon we'll be actual adults :0 happy bday iris <3
+
+after we went home, my mom sat me down and told me about","今天是我家勺子搭档的生日，我玩得太开心啦！！！她妈妈带我们去唱了卡拉 OK，我俩最爱唱的是 ABBA 的《舞会皇后》（Dancing Queen）。唱完又去了她家，聊了好多 Cam 的事，嘿嘿。我们都这么大了哈哈，过不了多久就真是大人了 :0 生日快乐呀 Iris <3
+
+回家以后，妈妈让我坐下，跟我说起了"

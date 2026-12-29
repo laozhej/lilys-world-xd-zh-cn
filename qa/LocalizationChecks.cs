@@ -187,13 +187,13 @@ public sealed partial class Probe
         Show(player);yield return new WaitForSecondsRealtime(.35f);
         player.UpdateSelectedSongTitle();
         yield return null;
-        Assert("music-clue",Drawn(music)=="Secret" && chosen.text=="Secret" && Drawn(chosen)=="Secret"
+        Assert("music-clue",music.text=="Secret" && Drawn(music)=="秘密" && chosen.text=="Secret" && Drawn(chosen)=="秘密"
             && Drawn(Label("/IconsCanvas/SecretFileExplorer/Text"))=="秘密",Drawn(music));
         var family=music.font.name;
         Language(false);yield return new WaitForSecondsRealtime(.35f);
-        Assert("music-original",music.font.name==family && Drawn(music)=="Secret" && Drawn(chosen)=="Secret",family+" / "+music.font.name);
+        Assert("music-original",Drawn(music)=="Secret" && Drawn(chosen)=="Secret",family+" / "+music.font.name);
         Language(true);yield return new WaitForSecondsRealtime(.35f);
-        Assert("music-back",music.font.name==family && Drawn(music)=="Secret" && Drawn(chosen)=="Secret");
+        Assert("music-back",music.font.name==family && Drawn(music)=="秘密" && Drawn(chosen)=="秘密");
         yield return Shot("music");
         Hide("MusicPlayerParent");
         var diary=All<ButtonTextChanger>().Where(x=>PathOf(x).Contains("/ActualSecretDiaryParent/Content/SongsList/") && x.titleText && x.selectedSongTitle)

@@ -17,13 +17,20 @@ edits=load('data/layout.json')
 previous_revisions=load('data/revisions.json')
 revisions021=load('data/revisions-0.2.1.json')
 revisions022=load('data/revisions-0.2.2.json')
-revisions=load('data/revisions-0.3.1.json')
-version='0.3.1'
+revisions031=load('data/revisions-0.3.1.json')
+revisions=load('data/revisions-0.4.0.json')
+version='0.4.0'
 # Rows that exist only since this version, shown as new rather than revised.
-added_rows=('context:callnow_pro','context:quiz_next')
-added_notes={'context:callnow_pro':'CallNow $50 套餐原版误写作 Plus，按控件路径单独译为“专业版”以区分 $10 档“升级版”。',
+added_rows=('ui:shot_journal',)+tuple('context:'+a+b for a in ('music_','selected_') for b in ('reading','excellent','date','dress','red','exposure','solved'))
+added_notes={'ui:shot_journal':'Web Watch 记录里的英文截图，中文下盖上译文。内容与 extra:19 相同。',
+    'context:callnow_pro':'CallNow $50 套餐原版误写作 Plus，按控件路径单独译为“专业版”以区分 $10 档“升级版”。',
     'context:quiz_next':'测验切题按钮单独译为“下一题”，与找回密码页的“下一步”分开处理。'}
 cat=load('out/zh-CN.json')
+# The workbooks hold the assist-mode wording. Show readers the default text and list
+# the assist wording beside it. bilingual() maps a catalog text back to the workbook.
+clue_rows=defaultdict(list)
+for r in rows('data/clues.csv'):clue_rows[r['id']].append((r['assist'],r['plain'],r['note']))
+def bilingual(shown):return cat['clues'].get(shown,shown)
 i2=rows('data/i2.csv')
 source=rows('out/coverage.csv')
 paths,terms=defaultdict(list),defaultdict(list)
@@ -55,12 +62,14 @@ for file in ['tmp_0','tmp_450','tmp_820','extra','i2','ui','dynamic','hints','ya
         if name=='i2':
             refs=terms[r['term']]
             location=place(refs) if refs else '语言表'
-            assert z==cat['i2'][r['term']]
+            assert z==bilingual(cat['i2'][r['term']])
             if not r['en']:
                 mode='英文栏为空'
                 notes.append('原版英文栏为空，左列列出词条键。实际显示可能使用场景原文。')
         elif name in ('tmp','extra'):
             refs=[x for x in paths[e] if x['decision']!='context']
+            if not refs and paths[e]:
+                refs=paths[e];notes.append('实际显示由“分场景用语”中的同名条目决定。')
             assert refs,(k,e[:44])
             location=place(refs)
             if r['kind']=='i2':
@@ -69,7 +78,7 @@ for file in ['tmp_0','tmp_450','tmp_820','extra','i2','ui','dynamic','hints','ya
             if r['kind']=='dynamic':
                 mode='动态占位';notes.append('运行时赋值，右列仅展示原始占位。')
             if r['kind'] in ('keep','dynamic'):z=e
-            if z!=e:assert cat['texts'][sha(e)]['zh']==z,(k,z[:24])
+            if z!=e:assert bilingual(cat['texts'][sha(e)]['zh'])==z,(k,z[:24])
         elif name=='context':
             location=r['scope']
             if k in ('context:restart_title','context:restart_button'):
@@ -78,16 +87,16 @@ for file in ['tmp_0','tmp_450','tmp_820','extra','i2','ui','dynamic','hints','ya
             if r['ref']:
                 z=i2[int(r['ref'].split(':')[1])]['zh']
                 notes.append('与 '+r['ref']+' 共用同一条译文。')
-            assert dict(suffix=r['suffix'],en=e,zh=z) in cat['contexts'],k
+            assert any(x['suffix']==r['suffix'] and x['en']==e and x.get('assist',x['zh'])==z for x in cat['contexts']),k
             if not refs:notes.append('运行时写入的标题，控件初始为空。')
         elif name=='yarn':
             location=projects[r['project']]
-            assert cat['yarn'][r['project']][r['line_id']]==z
+            assert bilingual(cat['yarn'][r['project']][r['line_id']])==z
         elif name in ('code','phone','video'):
             if name=='code':obj=r['class'];n=int(r['idx'])
             else:obj='/'.join((name,r['scene'],r['object_path_id']));n=int(r['index'])
             v=next(x for x in cat['subs'][obj] if x['id']==n)
-            assert v['source']==sha(e) and v['zh']==z
+            assert v['source']==sha(e) and bilingual(v['zh'])==z
             location=(obj if name=='code' else '场景 '+r['scene'][-1]+' / '+r['object_path_id'])+f"  {v['start']:g}–{v['end']:g} 秒"
             if name=='code' and n==132:notes.append('原版时间顺序异常，后条从 68.4 秒开始。沿用原始时间。')
         elif name=='display':
@@ -95,16 +104,16 @@ for file in ['tmp_0','tmp_450','tmp_820','extra','i2','ui','dynamic','hints','ya
             mode='内置译文' if location.startswith('Console') else '显示规则'
         else:
             location=r['scope']
-            assert cat['ui'][r['id']]==dict(en=e,zh=z,scope=location)
+            assert dict(cat['ui'][r['id']],zh=bilingual(cat['ui'][r['id']]['zh']))==dict(en=e,zh=z,scope=location)
         if not e or not z:raise ValueError(k)
         if e==z and mode=='译文':mode='保留原文'
         if k=='tmp:378':notes.append('原版 $10 与 $50 套餐均写作 Plus。此处用于 $10 档（升级版），$50 档由 context:callnow_pro 单独译为“专业版”。')
         if k=='tmp:82':notes.append('原版为故意重复的视觉效果。')
-        if k in ('i2:75','extra:65','i2:208','extra:52'):notes.append('保留可能与解谜有关的英文错拼。')
         change=edits.get(k,{})
         revision=revisions.get(k,{})
         if revision:notes.append(revision['note']+'。')
         elif k in added_notes:notes.append(added_notes[k])
+        elif k in revisions031:notes.append('0.3.1 修订，'+revisions031[k]['note']+'。')
         elif k in revisions022:notes.append('0.2.2 修订，'+revisions022[k]['note']+'。')
         elif k in revisions021:notes.append('0.2.1 校对修订，'+revisions021[k]['note']+'。')
         elif k in previous_revisions:notes.append('内测版 1.2.1 调整，'+previous_revisions[k]['note']+'。')
@@ -116,13 +125,21 @@ for file in ['tmp_0','tmp_450','tmp_820','extra','i2','ui','dynamic','hints','ya
             for pattern in (r'</?[A-Za-z][^<>\r\n]*>|<#[a-fA-F0-9]+>',r'[A-Za-z0-9_.+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}',r'\\n|\\t|\\r|%[ds]|\{[^{}\r\n]*\}|\[[^\[\]\n]*\]'):
                 assert re.findall(pattern,checked)==re.findall(pattern,z),(k,pattern)
         assert not re.search(r'[\x00-\x08\x0b\x0c\x0e-\x1f\uFFFD]',z),k
+        # Everything above checked the workbook text. From here on show the default text.
+        assist=z
+        pairs_here=clue_rows.get(k) or (clue_rows.get('i2:'+r['exact_i2_idx']) if r.get('kind')=='i2' else None) or []
+        for a,b,n in pairs_here:
+            assert z.count(a)==1,(k,a)
+            z=z.replace(a,b)
+        if pairs_here:notes.append('解谜线索（'+pairs_here[0][2]+'）。默认只显示中文，按 F6 开启辅助模式后显示英文原词。')
         where=[x['key']+' '+x['path'] for x in refs]
         entry=dict(id=k,group='桌面图标' if location=='桌面图标' else names[name],location=location,mode=mode,
             en=e,zh=z,file=file+'.csv',note=' '.join(notes),refs=where,old=revision.get('previous',''),
-            added=k in added_rows,
+            added=k in added_rows,assist=assist if pairs_here else '',
+            clues=[dict(assist=a,plain=b,note=n) for a,b,n in clue_rows.get(k,())],
             removed=len(change.get('remove',[])),term=r.get('term',''))
         pairs.append(entry)
-assert len(pairs)==len({v['id'] for v in pairs})==3030+len(context_rows)
+assert len(pairs)==len({v['id'] for v in pairs})==3031+len(context_rows)
 assert all(k in {v['id'] for v in pairs} for k in added_rows)
 assert set(revisions)=={v['id'] for v in pairs if v['old'] and v['old']!=v['zh']}
 assert sum(v['removed'] for v in pairs)==load('out/coverage.json')['checks']['reviewed_breaks_removed']

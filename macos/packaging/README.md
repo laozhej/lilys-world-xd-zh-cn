@@ -5,7 +5,7 @@
 ## 目录
 
 ```
-InstallerApp/Info.plist        bundle id local.lilysworld.cn.installer，版本 0.3.0 (131)
+InstallerApp/Info.plist        bundle id local.lilysworld.cn.installer，版本 0.4.0 (133)
 InstallerApp/Sources/
   Core.swift                   定位游戏、版本守卫、安装/日志回滚、卸载、回滚、状态
   VDF.swift                    Steam KeyValues 读写（libraryfolders、appmanifest、localconfig 启动选项）

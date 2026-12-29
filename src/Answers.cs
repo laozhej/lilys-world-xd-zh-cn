@@ -25,7 +25,9 @@ namespace LilyCN
         static readonly Dictionary<string,List<string>> strip=new Dictionary<string,List<string>>(StringComparer.OrdinalIgnoreCase);
         static readonly Dictionary<string,List<string>> login=new Dictionary<string,List<string>>(StringComparer.OrdinalIgnoreCase);
         static readonly List<string> help=new List<string>();
-        static readonly Regex day=new Regex(@"(?<y>\d{4})\s*[年./\-]\s*(?<m>\d{1,2})\s*[月./\-]\s*(?<d>\d{1,2})\s*[日号]?",RegexOptions.CultureInvariant);
+        static readonly Regex day=new Regex(@"(?<y>\d{4})\s*[年./\-\s]\s*(?<m>\d{1,2})\s*[月./\-\s]\s*(?<d>\d{1,2})\s*[日号]?|^\s*(?<y>(?:19|20)\d\d)(?<m>0[1-9]|1[0-2])(?<d>0[1-9]|[12]\d|3[01])\s*$",RegexOptions.CultureInvariant);
+        // SecLink also takes the day without its year, as 0325.
+        static readonly Regex shortDay=new Regex(@"^\s*(?<m>\d{1,2})\s*月\s*(?<d>\d{1,2})\s*[日号]?\s*$",RegexOptions.CultureInvariant);
         static System.Reflection.FieldInfo keywords,lastAnswer;
         static bool warned;
         static void Fail(string where,Exception e)
@@ -153,8 +155,10 @@ namespace LilyCN
                     if(aliases.Any(a=>Contains(answer,a)))found.Add(item);
                 }
                 if(found.Count==0)return;
-                storage.SetValue("$stripCorrectAnswer",string.Join(", ",found));
-                storage.SetValue("$stripCorrectAnswerCount",(float)found.Count);
+                // The script tests for exactly one of its words, so "数字密码" must not
+                // report "number, code". The game lists the preferred word first.
+                storage.SetValue("$stripCorrectAnswer",found[0]);
+                storage.SetValue("$stripCorrectAnswerCount",1f);
             }
             catch(Exception e){Fail("strip",e);}
         }
@@ -173,7 +177,12 @@ namespace LilyCN
         {
             yield return entered;
             var m=day.Match(Fold(entered??""));
-            if(!m.Success)yield break;
+            if(!m.Success)
+            {
+                m=shortDay.Match(Fold(entered??""));
+                if(m.Success)yield return m.Groups["m"].Value.PadLeft(2,'0')+m.Groups["d"].Value.PadLeft(2,'0');
+                yield break;
+            }
             string y=m.Groups["y"].Value,mo=m.Groups["m"].Value,d=m.Groups["d"].Value;
             yield return mo+"/"+d+"/"+y;
             yield return int.Parse(mo)+"/"+int.Parse(d)+"/"+y;
@@ -216,13 +225,16 @@ namespace LilyCN
             }
             catch(Exception e){Fail("password",e);}
         }
-        // Lily's quiz accepts any answer containing an accepted phrase.
+        // Lily's quiz accepts any answer containing an accepted phrase. These animals
+        // contain the word for cat but are not one.
+        static readonly string[] notCats={"熊猫","猫头鹰"};
         static void Field(ref bool __result,string input,List<string> accepted)
         {
             if(__result || string.IsNullOrWhiteSpace(input) || accepted==null)return;
             try
             {
                 string typed=Compact(input);
+                foreach(var other in notCats)typed=typed.Replace(other,"");
                 foreach(var a in accepted)
                 {
                     if(string.IsNullOrWhiteSpace(a))continue;

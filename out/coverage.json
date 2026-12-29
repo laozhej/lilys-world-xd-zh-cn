@@ -4,7 +4,7 @@
     "english": 303,
     "unchanged": 77
   },
-  "contexts": 13,
+  "contexts": 27,
   "yarn": {
     "SeclinkChat": 199,
     "SteamChatProject": 8,
@@ -15,9 +15,9 @@
   "phone": 18,
   "code": 152,
   "tmp_distinct": {
-    "text": 1004,
+    "text": 1005,
     "i2": 24,
-    "keep": 163,
+    "keep": 162,
     "dynamic": 4
   },
   "extra_distinct": {
@@ -25,9 +25,9 @@
     "keep": 27
   },
   "tmp_instances": {
-    "text": 2760,
+    "text": 2761,
     "i2": 165,
-    "keep": 1683,
+    "keep": 1682,
     "dynamic": 44
   },
   "surfaces": {
@@ -38,17 +38,23 @@
     "missing": 3,
     "final": 15
   },
-  "tmp_bound": 4420,
-  "ui": 171,
+  "tmp_bound": 4421,
+  "ui": 172,
   "hints": 9,
   "dynamic": 7,
-  "answers": 34,
-  "warm_chars": 1982,
+  "answers": 37,
+  "clues": {
+    "pairs": 109,
+    "records": 80,
+    "texts": 77,
+    "contexts": 16
+  },
+  "warm_chars": 1988,
   "checks": {
     "reviewed_breaks_removed": 106,
     "rich_tags": 4978,
-    "linebreaks": 1735,
+    "linebreaks": 1737,
     "protected": 86
   },
-  "json_sha256": "9d362f7799d0594606694710ba3b77446fc313103addbf8a089f4639e39d6549"
+  "json_sha256": "8d1e57ae41d52598c12d36fcd4b47bf48b95020b1118d7b969ed4f8b392498fc"
 }

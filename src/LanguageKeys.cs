@@ -10,6 +10,8 @@ namespace LilyCN
     // is released; that view is never saved. The game itself reads F1 (console),
     // F9 and F10 (a developer profiler overlay in the main scene), so those stay free.
     // F-keys type no characters, so text fields and puzzle answers never see them.
+    // F6 (Assist.Key) is read here too, unless an input method is composing: Japanese
+    // input methods use F6 to convert the text being typed.
     public sealed class LanguageKeys : MonoBehaviour
     {
         public const KeyCode SwitchKey=KeyCode.F7, PeekKey=KeyCode.F8;
@@ -18,6 +20,7 @@ namespace LilyCN
         static bool waitRelease;  // a saved change happened during the peek
         static bool quitting;
         public static bool Peeking => peekBase!=null;
+        internal static Transform Host => host?host.transform:null;
 
         internal static void Ensure()
         {
@@ -31,7 +34,11 @@ namespace LilyCN
         {
             if(host!=this)return;
             // Runs every frame: no closure, so nothing is allocated.
-            try { Step(Input.GetKeyDown(SwitchKey),Input.GetKey(PeekKey)); }
+            try
+            {
+                Step(Input.GetKeyDown(SwitchKey),Input.GetKey(PeekKey));
+                if(Input.GetKeyDown(Assist.Key) && string.IsNullOrEmpty(Input.compositionString))Assist.Press();
+            }
             catch(Exception e) { Runtime.Log.LogError("language keys: "+e); }
         }
         // Alt+Tab while F8 is down would otherwise leave the peek showing.

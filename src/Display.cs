@@ -27,6 +27,7 @@ namespace LilyCN
         public string suffix {get;set;}
         public string en {get;set;}
         public string zh {get;set;}
+        public string assist {get;set;}
     }
     // TMP preprocesses rendered text without replacing stored identifiers,
     // player input, passwords, save values or strings the game compares.
@@ -51,7 +52,7 @@ namespace LilyCN
         readonly float sizeFactor;
         bool adjusted,notesOnly;
         string cached,rendered,dateSource,dateChinese;
-        bool lang;
+        bool lang,assist;
         internal static bool HasChinese(string s)
         {
             if(s!=null)foreach(var c in s)
@@ -253,10 +254,11 @@ namespace LilyCN
         {
             if(previous!=null)s=previous.PreprocessText(s);
             if(string.IsNullOrEmpty(s) || !Runtime.IsCN) return s;
-            if(cached==s && lang==Runtime.IsCN)return MailGreeting(s,rendered);
+            if(cached==s && lang==Runtime.IsCN && assist==Assist.On)return MailGreeting(s,rendered);
             lang=Runtime.IsCN;
+            assist=Assist.On;
             try {
-                rendered=Translate(s);
+                rendered=Assist.Text(Translate(s));
                 // The source uses a varying number of tabs calibrated for
                 // English subjects. Align the numeric dates in the preview only.
                 if(mailRow && rendered.IndexOf('\t')>=0 && HasChinese(rendered))
@@ -280,7 +282,7 @@ namespace LilyCN
         {
             if(s==dateSource)return dateChinese;
             if(notesOnly && s=="Notepad" && ui.TryGetValue("Notes",out var notes))return notes;
-            if(contexts!=null)foreach(var rule in contexts)if(rule.en==s)return rule.zh;
+            if(contexts!=null)foreach(var rule in contexts)if(rule.en==s)return Assist.On && rule.assist!=null?rule.assist:rule.zh;
 #if LILY_MAC
             if(s=="App" && path.EndsWith("DuplicateFlyoutItem/Label",StringComparison.Ordinal))return "应用";
 #endif
@@ -296,7 +298,7 @@ namespace LilyCN
                 return resolution+"p（原生）";
             if(clockDate && DateTime.TryParseExact(s,"MMMM d, yyyy",CultureInfo.InvariantCulture,DateTimeStyles.None,out var day))
                 return day.ToString("yyyy年M月d日",CultureInfo.InvariantCulture);
-            if(s=="俄亥俄州" && path.Contains("/CalculatorParent/"))return "俄亥俄州（Ohio）";
+            if(s=="俄亥俄州" && path.Contains("/CalculatorParent/"))return Assist.On?"俄亥俄州（Ohio）":s;
             if(paths.TryGetValue(scene+":"+path,out var ids))
             {
                 string hash=Runtime.Hash(s);

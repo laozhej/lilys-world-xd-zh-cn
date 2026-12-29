@@ -1,0 +1,142 @@
+{
+  "context:music_secret": {
+    "note": "歌单线索补出中文歌名",
+    "previous": "Secret"
+  },
+  "context:music_selected": {
+    "note": "歌单线索补出中文歌名",
+    "previous": "Secret"
+  },
+  "extra:19": {
+    "note": "挚友测试第 2 题的线索补出中文歌名",
+    "previous": "今天是我家勺子搭档的生日，我玩得太开心啦！！！她妈妈带我们去唱了卡拉 OK，我俩最爱唱的是 ABBA 的《Dancing Queen》。唱完又去了她家，聊了好多 Cam 的事，嘿嘿。我们都这么大了哈哈，过不了多久就真是大人了 :0 生日快乐呀 Iris <3\n\n回家以后，妈妈让我坐下，跟我说起了"
+  },
+  "hints:Hint.0": {
+    "note": "说明辅助模式的按键",
+    "previous": "[color=blue]**irislovesdogs**[/color]: 最新那篇帖子的打字方式是不是有点怪？你觉得哪儿不对劲？"
+  },
+  "hints:Hint.2": {
+    "note": "中文可直接作答",
+    "previous": "[color=blue]**irislovesdogs**[/color]: 翻翻 Melanie 的帖子，看看还有没有别的办法联系上她。（汉化注：请用英文关键词回答，常见的中文说法也能识别。）"
+  },
+  "hints:Hint.3": {
+    "note": "中文可直接作答",
+    "previous": "[color=blue]**irislovesdogs**[/color]: 这些心理治疗师里，有谁让你格外在意吗？（汉化注：请用英文关键词回答，常见的中文说法也能识别。）"
+  },
+  "hints:Hint.4": {
+    "note": "说明信件图片仍是英文，中文可直接作答",
+    "previous": "[color=blue]**irislovesdogs**[/color]: 把有洞的照片叠在别的东西上试试，比如相册。洞里的字能拼出什么单词或短语吗？拼出来后再想想，之前有没有发现过什么还没用上的重要数字或单词？比如在 Throwback Archive 里。（汉化注：请用英文关键词回答，常见的中文说法也能识别。）"
+  },
+  "hints:Hint.5": {
+    "note": "中文可直接作答，并说明辅助模式的按键",
+    "previous": "[color=blue]**irislovesdogs**[/color]: 再仔细看看时间胶囊里的照片。肯定有张照片上写着出生日期。（汉化注：登录后请回复文件标题里的英文关键词，常见的中文说法也能识别。）"
+  },
+  "hints:Hint.6": {
+    "note": "人名按网页写法输入即可",
+    "previous": "[color=blue]**irislovesdogs**[/color]: E. Tan 很可能是光明之路的成员，可究竟是谁？看看处方或者光明之路的网站。（汉化注：人名请按网页上的英文拼写输入。）"
+  },
+  "hints:Hint.7": {
+    "note": "说明城市名在英文石碑照片上，中文可直接作答",
+    "previous": "[color=blue]**irislovesdogs**[/color]: 这个 Hosty 页面上肯定有我们用得上的东西。静修营的其他资料也找一找，比如传单和光明之路的网站。（汉化注：城市名请输入英文拼写，中文译名也能识别。）"
+  },
+  "hints:Hint.8": {
+    "note": "中文可直接作答，并说明辅助模式的按键",
+    "previous": "[color=blue]**irislovesdogs**[/color]: 把秘密文件夹里的东西都看一遍。里面有没有教你怎么做某件事？（汉化注：请用英文关键词回答，常见的中文说法也能识别。）"
+  },
+  "tmp:1095": {
+    "note": "密码改为中文说法，两种写法都能登录",
+    "previous": "你的密码是“beautyispain”"
+  },
+  "tmp:1106": {
+    "note": "密码改为中文说法，两种写法都能登录",
+    "previous": "你的密码是“comefindme123”"
+  },
+  "tmp:1174": {
+    "note": "密码改为中文说法，两种写法都能登录",
+    "previous": "我只好改了密码。\nradiantlilyhan@hotmail.com\n密码：comefindme123"
+  },
+  "tmp:131": {
+    "note": "便笺里的密码改为中文说法，辅助模式保留英文",
+    "previous": "<u><color=#D064D5>Palster.com </u><color=\"black\">- 密码是 Lily 暗恋对象的名字 + Dumpling 的年龄\n用户名：lilypad088@hotmail.com\n密码：alex11\n\n<u><color=#D064D5>Seclink.com </u><color=\"black\">- 暗号是 Lily 穿红裙子的那张照片上的日期\n暗号：20030325\n\n<color=#D064D5>复习指南<color=\"black\"> - 密码是 Lily 最喜欢的书名\n密码：kiterunner\n\n<u><color=#D064D5>lilysworldxd.com </u><color=\"black\">- Lily 的博客\n\n<u><color=#D064D5>theradiantpath.com</u><color=\"black\"> - Lily 加入的组织？"
+  },
+  "tmp:259": {
+    "note": "密码改为中文说法，两种写法都能登录",
+    "previous": "你的密码是 \"comefindme123\"。"
+  },
+  "tmp:325": {
+    "note": "密码改为中文说法，两种写法都能登录",
+    "previous": "你的密码是 \"beautyispain\"。"
+  },
+  "tmp:571": {
+    "note": "城市名改为中文译名，辅助模式保留英文",
+    "previous": "身心健康 | 加州 Calabasas | 员工 <10 人"
+  },
+  "tmp:61": {
+    "note": "迷宫隐藏词改为中文，辅助模式保留英文",
+    "previous": "black light"
+  },
+  "tmp:831": {
+    "note": "城市名改为中文译名，辅助模式保留英文",
+    "previous": "加州 Calabasas | 1 个月前 | 已有 100 多人申请"
+  },
+  "yarn:PhoneChatProgram:line:36fad40a": {
+    "note": "地名与执照查询页一致",
+    "previous": "Me:<color=red><b>lilypad89</b></color>: 我查到了。他的邮箱是 drfelixwhitmore@gmail.com，诊所地址是 Crawford, Ohio。"
+  },
+  "yarn:PhoneChatProgram:line:3753e5c4": {
+    "note": "不再要求用英文回答",
+    "previous": "Them: <color=blue><b>irislovesdogs</b></color>: 思路对了，还差一步。往计算器里输点东西试试？看看它显示什么，用英文告诉我。"
+  },
+  "yarn:PhoneChatProgram:line:4c3b871b": {
+    "note": "旧博文默认改为中文后不再有英文错拼",
+    "previous": "Them: <color=blue><b>irislovesdogs</b></color>: 对，是挺怪的。她以前打字从来不这么拼。我不知道那几个数字有什么用，先记下来吧。你在 Lily 的电脑上还注意到什么了？"
+  },
+  "yarn:PhoneChatProgram:line:683e160d": {
+    "note": "不再要求用英文回答",
+    "previous": "Them: <color=blue><b>irislovesdogs</b></color>: 现在试试登录。进去看到什么了？把上面的英文原词发给我就行。"
+  },
+  "yarn:PhoneChatProgram:line:85a04c37": {
+    "note": "不再要求用英文回答；求助口令改为中文，两种写法都有效",
+    "previous": "Them: <color=blue><b>irislovesdogs</b></color>: 你发现了什么？把上面的英文原词发给我就行。要我帮忙看的话就发“help”。"
+  },
+  "yarn:PhoneChatProgram:line:a71a90ca": {
+    "note": "求助口令改为中文，两种写法都有效",
+    "previous": "Them: <color=blue><b>irislovesdogs</b></color>: 找到什么能帮上忙的线索了吗？需要我帮你想的话，就发“help”。"
+  },
+  "yarn:PhoneChatProgram:line:ad95e638": {
+    "note": "城市名改为中文译名，辅助模式保留英文",
+    "previous": "Them: <color=blue><b>irislovesdogs</b></color>: Calabasas 确实是富人区。住在那种地方的人，肯定有大把的钱花在光明之路上。我再查查 Calabasas。"
+  },
+  "yarn:PhoneChatProgram:line:b7387106": {
+    "note": "求助口令改为中文，两种写法都有效",
+    "previous": "Them: <color=blue><b>irislovesdogs</b></color>: 什么时候卡住了，就给我发个“help”，我会尽量帮你。"
+  },
+  "yarn:PhoneChatProgram:line:bb3f2c1a": {
+    "note": "搜索词改为中文，辅助模式保留英文",
+    "previous": "Them: <color=blue><b>irislovesdogs</b></color>: 这条线索也许走不通，不过我搜了“Calabasas retreat”，找到了这则招聘启事。<link=AnythingCanGoHere><color=#0000FF><u>upgig.com/jobs/holisticliving/retreat-coordinator</u></color></link>"
+  },
+  "yarn:PhoneChatProgram:line:c9b13137": {
+    "note": "求助口令改为中文，两种写法都有效",
+    "previous": "Them: <color=blue><b>irislovesdogs</b></color>: 她没开私信。肯定还有别的办法能联系上她。有发现就告诉我。还是那句话，卡住了就发“help”。"
+  },
+  "yarn:PhoneChatProgram:line:d5777de5": {
+    "note": "求助口令改为中文，两种写法都有效",
+    "previous": "Them: <color=blue><b>irislovesdogs</b></color>: 最新那篇有点怪。你看看，觉得哪里不对？要是没头绪，就给我发个“help”，我来看看。"
+  },
+  "yarn:PhoneChatProgram:line:e1e9d276": {
+    "note": "不再要求用英文回答",
+    "previous": "Them: <color=blue><b>irislovesdogs</b></color>: 可我凭什么信你？你要是没撒谎，就告诉我，Lily 当初为什么搬家？用英文回个关键词就行。"
+  },
+  "yarn:PhoneChatProgram:line:eb55eaad": {
+    "note": "不再要求用英文回答",
+    "previous": "Them: <color=blue><b>irislovesdogs</b></color>: 我觉得她出事了。可我凭什么信你？你要是没撒谎，就告诉我，Lily 当初为什么搬家？用英文回个关键词就行。"
+  },
+  "yarn:PhoneChatProgram:line:f2c1120a": {
+    "note": "不再要求用英文回答；求助口令改为中文，两种写法都有效",
+    "previous": "Them: <color=blue><b>irislovesdogs</b></color>: 查到结果就把英文关键词发给我。想让我也看看的话，就发“help”。"
+  },
+  "yarn:PhoneChatProgram:line:fe5a33d9": {
+    "note": "求助口令改为中文，两种写法都有效",
+    "previous": "Them: <color=blue><b>irislovesdogs</b></color>: 发现什么了？要是没头绪，就给我发个“help”，我来看看。"
+  }
+}

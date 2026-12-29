@@ -149,7 +149,7 @@ level2:32601,Canvases/IrisMessengerCanvas/IrisMessengerParent/MessengerInner/Top
 <color=blue><b>irislovesdogs</b></color>: can you please try to see it from my perspective?
 <color=red><b>lilypad89</b></color>:  k","<align=""center""><size=75%><color=""grey"">2003年12月15日</color></size></align>
 <color=blue><b>irislovesdogs</b></color>: 嘿，干嘛呢？
-<color=red><b>lilypad89</b></color>: 在看《追风筝的人》（the kite runner）:) 好好好好看
+<color=red><b>lilypad89</b></color>: 在看《追风筝的人》:) 好好好好看
 <color=blue><b>irislovesdogs</b></color>: 我有个大消息……
 <color=red><b>lilypad89</b></color>: ？？？？
 <color=blue><b>irislovesdogs</b></color>: Cam 约我出去了
@@ -202,7 +202,7 @@ level2:32602,Canvases/FileExplorerCanvas/FileExplorerParent/JournalFour/Text,loc
 level2:32603,Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongInfoText/#Text,localize,keep,41,#,#,
 level2:32604,Canvases/SimonVACanvas/SimonVAParent/Content/SongsList/Song2Button/Text (TMP) (1),localize,keep,,new year's resolutions!!,你好,
 level2:32605,Canvases/ScaryMazeAdvancedCanvas/ScaryMazeAdvancedParent/Level4 jumpscare/Retrybutton/Text (TMP),handoff,text,27,,Try again?,再试一次？
-level2:32606,Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song1Button/Text/TitleArtistText,localize,i2,,Rain,Reading This,Reading This
+level2:32606,Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song1Button/Text/TitleArtistText,localize,context,music_reading,Rain,Reading This,看到这里了
 level2:32607,Canvases/EmailCanvas/EmailParent/LilysEmails/PalsterWelcomeEmail/Heading/HeadingText,disabled,i2,,From: welcom@palster.com To: lilypad088@hotmail.com Subject line: Welcome to Palster!,"<b>From</b>: welcom@palster.com
 <b>To</b>: lilypad088@hotmail.com
 <b>Subject line</b>: Welcome to Palster!","<b>发件人</b>：welcom@palster.com
@@ -377,7 +377,7 @@ level2:32662,Canvases/SecretDiaryCanvas/ActualSecretDiaryParent/Content/SongInfo
 level2:32663,Canvases/SimonVACanvas/SimonVAParent/Content/SongInfoText/AlbumText,localize,i2,,Album,Album,专辑
 level2:32664,Canvases/SaveCanvas/SaveParent/SaveLoadLayout/SaveButton/Text (TMP),handoff,text,60,,Save Game,保存游戏
 level2:32665,Canvases/ScaryMazeAdvancedCanvas/ScaryMazeAdvancedParent/Level1Jumpscare/Retrybutton/Text (TMP),handoff,text,27,,Try again?,再试一次？
-level2:32666,Canvases/ScaryMazeRudimentaryCanvas/ScaryMazeRudimentaryParent/Game/Reveal/Text (TMP),handoff,keep,61,,black light,
+level2:32666,Canvases/ScaryMazeRudimentaryCanvas/ScaryMazeRudimentaryParent/Game/Reveal/Text (TMP),handoff,text,61,,black light,紫外线灯
 level2:32667,Canvases/SecretDiaryCanvas/SecretDiaryParent (DEPRICATED)/MiddleBar/DiaryEntry/WriteToday,handoff,text,62,,Write something today...,今天写点什么吧……
 level2:32668,Canvases/OpeningCanvas/OpenParent/BeigeBG/Inside/Description,disabled,text,9,"- This game contains sudden computer effects. NOT SUITABLE FOR THOSE WITH PHOTOSENSITIVE EPILEPSY - If you are streaming or recording the game, please check settings.","- Photosensitive Seizure Warning: A very small percentage of people may experience a seizure when exposed to certain visual images, including flashing lights or patterns that may appear in our video games. Even people who have no history of seizures or epilepsy may have an undiagnosed condition that can cause these “photosensitive epileptic seizures” while playing our video games.
 - If you experience any of the above symptoms, please stop playing immediately and consult a doctor.
@@ -745,7 +745,7 @@ level2:32805,Wallpaper/IconsCanvas/Mazebutton/Text,handoff,text,116,,Maze Game,�
 level2:32806,Canvases/SecretDiaryCanvas/ActualSecretDiaryParent/Content/IrisWu/IrisWuText,handoff,keep,15,,Iris Wu,
 level2:32807,Canvases/JournalForWebWatch/Webwatchjournal/WhiteBg/ScrollParent (3)/Scroll View/Viewport/Content/JournalEntryFive,disabled,text,19,"wow it s been a long time since i ve written in here. a lot has happened! i ve been going to the radiant path meetings more frequently and recently seraphine told me i qualified for the radiant retreat. i was confused at first but i read more about it on the website and talked to some people who've gone before. they said it s the best thing that s happened to them. i told mom i could go and she said she s proud of me. i said thank you in the moment but after i went to my room and cried. i ve just never heard my mom say that to me before. the preparation for the retreat is really intense. i can only eat specific foods, i have to do the shadow exercise multiple times a day and i need to wake up at 5am, even on the weekends to start the day with quick cardio. i really think this will mark a new me. i just want to be pretty.","it was my spoon buddy's bday today and i had the best time!!! her mom took us to karaoke and our fav song was dancing queen by abba. then we went to her place afterwards and talked about cam hehe. we're getting so old lol soon we'll be actual adults :0 happy bday iris <3
 
-after we went home, my mom sat me down and told me about","今天是我家勺子搭档的生日，我玩得太开心啦！！！她妈妈带我们去唱了卡拉 OK，我俩最爱唱的是 ABBA 的《Dancing Queen》。唱完又去了她家，聊了好多 Cam 的事，嘿嘿。我们都这么大了哈哈，过不了多久就真是大人了 :0 生日快乐呀 Iris <3
+after we went home, my mom sat me down and told me about","今天是我家勺子搭档的生日，我玩得太开心啦！！！她妈妈带我们去唱了卡拉 OK，我俩最爱唱的是 ABBA 的《舞会皇后》。唱完又去了她家，聊了好多 Cam 的事，嘿嘿。我们都这么大了哈哈，过不了多久就真是大人了 :0 生日快乐呀 Iris <3
 
 回家以后，妈妈让我坐下，跟我说起了"
 level2:32809,Wallpaper/IconsCanvas/PhotosButton/Photos,handoff,text,117,,Photos,照片
@@ -796,7 +796,7 @@ Password: kiterunner
 暗号：20030325
 
 <color=#D064D5>复习指南<color=""black""> - 密码是 Lily 最喜欢的书名
-密码：kiterunner
+密码：追风筝的人
 
 <u><color=#D064D5>lilysworldxd.com </u><color=""black"">- Lily 的博客
 
@@ -836,7 +836,7 @@ level2:32850,Canvases/FakeSettingsCanvas/FakeSettingsParent/White/Purple Sidebar
 level2:32851,Canvases/ConfrontationCanvas/ConfrontationParent/Text6/Button/Text (TMP),handoff,text,142,,I see.,我明白了。
 level2:32852,Canvases/CalculatorCanvas/CalculatorParent/Panel/Numbers/GameObject (3)/Plus/Text (TMP),handoff,keep,143,,+,
 level2:32853,Canvases/EscapeRoom/EscapeRoomParent/ObjectiveTEmplates/Obj_UsePrinter,handoff,text,144,,Use the printer.,使用打印机。
-level2:32854,Canvases/EvelynTanSurgeryCanvas/EvelynTanSurgeryParent/White/Text (TMP) (1),handoff,text,145,,"Post-Operative Instructions for Liposuction",吸脂（Liposuction）术后注意事项
+level2:32854,Canvases/EvelynTanSurgeryCanvas/EvelynTanSurgeryParent/White/Text (TMP) (1),handoff,text,145,,"Post-Operative Instructions for Liposuction",吸脂术后注意事项
 level2:32855,Canvases/JournalFiveCanvas/JournalFiveParent/WhiteBg/ScrollParent (3)/Scroll View/Viewport/Content/JournalEntryFive,disabled,i2,,"wow it s been a long time since i ve written in here. a lot has happened! i ve been going to the radiant path meetings more frequently and recently seraphine told me i qualified for the radiant retreat. i was confused at first but i read more about it on the website and talked to some people who've gone before. they said it s the best thing that s happened to them. i told mom i could go and she said she s proud of me. i said thank you in the moment but after i went to my room and cried. i ve just never heard my mom say that to me before. the preparation for the retreat is really intense. i can only eat specific foods, i have to do the shadow exercise multiple times a day and i need to wake up at 5am, even on the weekends to start the day with quick cardio. i really think this will mark a new me. i just want to be pretty.","wow it’s been a long time since i’ve written in here. a lot has happened! i’ve been going to the radiant path meetings more frequently and recently seraphine told me i qualified for “the radiant retreat.” i was confused at first but i read more about it on the website and talked to some people who've gone before. they said it’s the best thing that’s happened to them. i told mom i could go and she said she’s proud of me. i said thank you in the moment but after i went to my room and cried. i’ve just never heard my mom say that to me before. <sprite name=""despair""> 
 
 the preparation for the retreat is really intense. i can only eat specific foods, i have to do the shadow exercise multiple times a day and i need to wake up at 5am, even on the weekends to start the day with quick cardio. i really think this will mark a new me. i just want to be pretty.","哇，好久没在这儿写东西了。发生了好多事！我去光明之路参加聚会的次数越来越多，前阵子 Seraphine 告诉我，我有资格参加“光明静修营”了。一开始我还没弄明白是怎么回事，后来上他们的网站仔细看了看，又找了几个以前去过的人聊了聊。他们说那是他们这辈子遇到过最好的事。我跟妈妈说我能去了，她说她为我骄傲。当时我说了声谢谢，回到房间就哭了。以前我从来没听妈妈对我说过这句话。 <sprite name=""despair""> 
@@ -1025,13 +1025,13 @@ level2:32931,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/Melan
 level2:32932,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/AboutPage/IntroText,localize,i2,,"HI!!!! if u found this ur a kool kat hehe its lily and i listen to music and smetimes i even sleep(do i really???). this is where you can learn more about my life and what i like!! if you like what you see, you can follow :) if you dont lie what you see, go away because i don t like you.","<color=""blue"">HI!!!! if u found this ur a kool kat hehe
 its lily and i listen to music and s<sprite name=""party"">metimes i even sleep(do i really???). this is where you can learn more about my life and what i like!!
 if you like what you see, you can follow :) if you dont li<sprite name=""watermelon"">e what you see, go away because i don’t like you.","<color=""blue"">嗨！！！！能找到这里的你很酷嘛嘿嘿
-我是 Lily，平时听听歌，偶尔（s<sprite name=""party"">metimes）还睡个觉（我真的有睡过吗？？？）。在这儿可以多了解一下我的生活，还有我喜欢的东西！！
-看得开心就关注我吧 :) 要是不喜欢（li<sprite name=""watermelon"">e）就走开，反正我也不喜欢你。"
+我是 Lily，平时<sprite name=""party"">听歌，偶尔还睡个觉（我真的有睡过吗？？？）。在这儿可以多了解一下我的生活，还有我<sprite name=""alien"">喜欢的东西！！
+看得开心就关注我吧 :) 要是不喜欢就走开，反正我也不喜欢你。"
 level2:32933,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/AboutPage/IntroText,localize,i2,,"HI!!!! if u found this ur a kool kat hehe its lily and i listen to music and smetimes i even sleep(do i really???). this is where you can learn more about my life and what i like!! if you like what you see, you can follow :) if you dont lie what you see, go away because i don t like you.","<color=""blue"">HI!!!! if u found this ur a kool kat hehe
 its lily and i listen to music and s<sprite name=""party"">metimes i even sleep(do i really???). this is where you can learn more about my life and what i like!!
 if you like what you see, you can follow :) if you dont li<sprite name=""watermelon"">e what you see, go away because i don’t like you.","<color=""blue"">嗨！！！！能找到这里的你很酷嘛嘿嘿
-我是 Lily，平时听听歌，偶尔（s<sprite name=""party"">metimes）还睡个觉（我真的有睡过吗？？？）。在这儿可以多了解一下我的生活，还有我喜欢的东西！！
-看得开心就关注我吧 :) 要是不喜欢（li<sprite name=""watermelon"">e）就走开，反正我也不喜欢你。"
+我是 Lily，平时<sprite name=""party"">听歌，偶尔还睡个觉（我真的有睡过吗？？？）。在这儿可以多了解一下我的生活，还有我<sprite name=""alien"">喜欢的东西！！
+看得开心就关注我吧 :) 要是不喜欢就走开，反正我也不喜欢你。"
 level2:32934,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/Melanieprofile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet (4)/GameObject/Icons/LikeNum,handoff,keep,183,,50,
 level2:32935,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/MedicalID/About/White/MiddlePanel/aboutbutton/Text (TMP),handoff,text,184,,About,关于
 level2:32936,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/InfluencerBrief/page 2/Text (TMP),handoff,text,185,,Content Starter,正文开头
@@ -1134,7 +1134,7 @@ level2:32999,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/Serap
 level2:33000,Canvases/SecretFolderPassword (1)/SecretFolderPasswordParent/TopBar/WebBrowserText/Cult/CultMemersAddress,handoff,keep,10,,https://theradiantpath.com/members-area,
 level2:33001,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat Variant/HomeSecretChat/Button/Text (TMP),localize,i2,,Enter,Enter,进入
 level2:33002,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/5StarReddit/5StarRadiantPath4/ScrollParentNew/NewScroll View/Viewport/Content/5StarBeauty/GameObject/SearchBar/SearchBarTwo/RadiantPathtext,handoff,keep,217,,RadiantPath,
-level2:33003,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CalabasasChronicle/Home/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Button (3)/Article2 (1)/Description,handoff,text,218,,"Calabasas High School is preparing for their annual New York trip, now in its 6th year.",卡拉巴萨斯（Calabasas）高中正在筹备一年一度的纽约之旅，今年已是第六年。
+level2:33003,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CalabasasChronicle/Home/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Button (3)/Article2 (1)/Description,handoff,text,218,,"Calabasas High School is preparing for their annual New York trip, now in its 6th year.",卡拉巴萨斯高中正在筹备一年一度的纽约之旅，今年已是第六年。
 level2:33004,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/AlexPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/Alex Palster (1)/AlexsProfile/MoreAboutAlexPanel/AboutAlexDesc,disabled,text,31,emo kid for lyfe :3 <3 fall out boy...ur cool if u know what that is ) looking to start a band!!!,"emo kid for lyfe :3
 
 <3 fall out boy...ur cool if u know what that is ;)
@@ -1307,7 +1307,7 @@ level2:33110,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FindRealPeopl
 level2:33111,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/UnlockedSecretChat/[DONTUSE]Olddemo/Scroll View/Viewport/Content/SecretChat (1)/MessagesBatch1 (1)/pair /IrisMessage (5)/Text (TMP),localize,i2,,crazy about my best friend <3,crazy about my best friend <3,还不是为了我最好的朋友才疯的 <3
 level2:33112,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet (12)/Icons/RTNum,handoff,keep,124,,3,
 level2:33113,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet7 (4)/GameObject/TweetText,handoff,text,258,,you know when you’re calling someone late at night and you’re exhausted but you don’t want to hang up so you fall asleep on the phone? that is the best feeling hehe,你们懂那种感觉吗，深夜跟一个人打电话，明明困得要死又舍不得挂，最后就这么听着对方的声音睡着了。那种感觉最好了嘿嘿
-level2:33114,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/UnlockedPWLily/InputEmailText,handoff,text,259,,"Your password is ""comefindme123.""","你的密码是 ""comefindme123""。"
+level2:33114,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/UnlockedPWLily/InputEmailText,handoff,text,259,,"Your password is ""comefindme123.""",你的密码是“来找我123”。
 level2:33115,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/UnlockedSecretChat/NewDemo/Scroll View/Viewport/Content/DontWant/MessageBatch2/Pair (1)/IrisMessage (1)/Text (TMP),localize,i2,,girl we ve been best friends for years. ik u u were OBSESSED with this retreat. wat happened,"…
 girl we’ve been best friends for years. ik u
 u were OBSESSED with this retreat. wat happened","……
@@ -1331,12 +1331,12 @@ level2:33123,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/IrisNewslette
 <color=#808080><size=16px>APRIL 5 | IRIS","一个画师的随想
 <color=#808080><size=16px>4月5日 | Iris"
 level2:33124,Canvases/SecretDiaryCanvas/ActualSecretDiaryParent/Content/SongsList/Song2Button/TitleArtistText,localize,i2,,recording 2,recording 2,录音 2
-level2:33125,Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song5Button/TitleArtistText,localize,keep,37,Running Down a Dream,Red,
-level2:33126,Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song3Button/TitleArtistText,localize,keep,38,Dancing On My Own,Date Of,
-level2:33127,Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song6Button/TitleArtistText,localize,keep,39,Elephant,Exposure (Photograph),
-level2:33128,Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song8Button/TitleArtistText,localize,keep,40,Someday,Solved,
-level2:33129,Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song4Button/TitleArtistText,localize,keep,41,Dear Mama,Dress,
-level2:33130,Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song7Button/TitleArtistText,localize,context,music_secret,Style,Secret,Secret
+level2:33125,Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song5Button/TitleArtistText,localize,context,music_red,Running Down a Dream,Red,红色
+level2:33126,Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song3Button/TitleArtistText,localize,context,music_date,Dancing On My Own,Date Of,拍摄日期
+level2:33127,Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song6Button/TitleArtistText,localize,context,music_exposure,Elephant,Exposure (Photograph),照片曝光
+level2:33128,Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song8Button/TitleArtistText,localize,context,music_solved,Someday,Solved,解开了
+level2:33129,Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song4Button/TitleArtistText,localize,context,music_dress,Dear Mama,Dress,连衣裙
+level2:33130,Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song7Button/TitleArtistText,localize,context,music_secret,Style,Secret,秘密
 level2:33131,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Therapy/TherapyAbout/WhiteBg/TopButtons/HomeButton/Text (TMP),handoff,i2,236,,HOME,首页
 level2:33132,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/ToDelete/MaintenenceText,disabled,text,42,"Sorry for the inconvenience, but we are performing maintenance. Please check back soon","Sorry for the inconvenience, but we are performing maintenance on our forums. Please check back soon.",论坛维护中，给您带来不便，敬请谅解。请稍后再来。
 level2:33133,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultAbout/Scroll View/Viewport/Content/CultAboutPage/TopOfPage/Buttons/AboutButton/Text (TMP),localize,i2,321,ABOUT,ABOUT,关于我们
@@ -1601,7 +1601,7 @@ Seraphine 有问题啊。
 我妈还试着查过她的底细，因为她说心理治疗师不该是这个样子的。 
 那人让我瘆得慌。
 我知道你现在生我的气，可我求你了，跟我妈谈谈吧。Lily，她真的很担心你。"
-level2:33268,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/UnlockedPW/InputEmailText,handoff,text,325,,"Your password is ""beautyispain.""","你的密码是 ""beautyispain""。"
+level2:33268,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/UnlockedPW/InputEmailText,handoff,text,325,,"Your password is ""beautyispain.""",你的密码是“美即是痛”。
 level2:33269,Canvases/MinigameCanvas (1)/RealMinigameParent/Mingame8/Text (TMP),handoff,text,326,,Radiant,光明
 level2:33270,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet7 (6)/GameObject/Username,handoff,text,268,,"@melaniegreen · March 30, 2025",@melaniegreen · 2025年3月30日
 level2:33271,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/Crush/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/description (1),handoff,text,327,,"1. You’re in their Top 8. Bonus points if they recently moved you in their top 8 or you’re high on the list!
@@ -1983,7 +1983,7 @@ level2:33493,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/IrisP
 level2:33494,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/Panel/ToDelete/MaintenenceText,localize,i2,,"Sorry for the inconvenience, but we are performing maintenance. Please check back soon","Sorry for the inconvenience, but we are performing maintenance. Please check back soon",网站维护中，给您带来不便，敬请谅解。请稍后再来。
 level2:33495,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet7 (19)/GameObject/Icons/CommentNum,handoff,keep,151,,4,
 level2:33496,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/Quiz/AloneEnding/BFFtext,handoff,text,409,,"You two are acquaintances or distant friends. Don’t worry, we’re sure your BFF is out there somewhere!",你们俩算是点头之交，或是交情不深的朋友。别担心，我们相信，总有个能和你成为挚友的人在等着你！
-level2:33497,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/UnlockedPWLily/InputEmailText,handoff,text,259,,"Your password is ""comefindme123.""","你的密码是 ""comefindme123""。"
+level2:33497,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/UnlockedPWLily/InputEmailText,handoff,text,259,,"Your password is ""comefindme123.""",你的密码是“来找我123”。
 level2:33498,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet7/GameObject/Username,handoff,text,242,,"@melaniegreen · May 4, 2025",@melaniegreen · 2025年5月4日
 level2:33499,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWHome/ScrollParent/Scroll View/Viewport/Content/HomePage/FavSongsMood/FavSongsTitleText,localize,i2,,my fav songs,♪♫ my fav songs,♪♫ 我最爱的歌
 level2:33500,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/ProfileHeader/Followers/FollowerNumber,handoff,keep,410,,6286,
@@ -1998,9 +1998,9 @@ level2:33509,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog/Blog/Pos
 
 i'm so tired of living in my suburban town where nothing happens. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and ma<sprite name=""watermelon"">e them feel less alone. the sheer concept of reading is like magic, you get enter new worlds through reading scribbles on paper??
 
-","你们中间可能有人想问：“Lily，你为什么要开博客呀？”今天就来回答这个问题！我的梦想是当作家，写博客（<sprite name=""alien"">log）正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
+","你们中间可能有人想问：“Lily，你为什么要开博客呀？”亲<sprite name=""party"">的读者们，今天就来回答这个问题！我<sprite name=""alien"">大的梦想就是当作家、出<sprite name=""watermelon"">，写博客正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
 
-我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单（ma<sprite name=""watermelon"">e them feel less alone）。光是读书这件事就跟魔法一样，看看纸上那些弯弯曲曲的笔画，居然就能走进一个个新世界？？
+我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单。光是读<sprite name=""watermelon"">这件事就跟魔法一样，看看纸上那些弯弯曲曲的笔画，居然就能走进一个个新世界？？
 
 "
 level2:33510,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FindRealPeople/Etan/White/ScrollParentNew Variant/NewScroll View/Viewport/Content/GameObject/Eddie Tan (1)/Button/Text (TMP),handoff,text,264,,View more,查看更多
@@ -2140,7 +2140,7 @@ level2:33611,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/Simon
 level2:33613,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/UnlockedSecretChat/NewDemo/Scroll View/Viewport/Content/DontWant/MessageBatch2/Pair (1)/LilyMessage/Text (TMP),localize,i2,,good,good,挺好的
 level2:33615,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/TikTok/Loopster/IrisVideo3/Black/Comments/Comment1 (2)/Text (TMP),handoff,text,437,,<b>sammyrules</b> what brushes did you use to make this piece?,<b>sammyrules</b> 这幅画你用的是什么笔刷呀？
 level2:33616,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/MedicalID/LicenseSearch/MedicalIDLookUp/Button/Text (TMP),handoff,i2,438,,Search,搜索
-level2:33617,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/UnlockedPW/InputEmailText,handoff,text,325,,"Your password is ""beautyispain.""","你的密码是 ""beautyispain""。"
+level2:33617,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/UnlockedPW/InputEmailText,handoff,text,325,,"Your password is ""beautyispain.""",你的密码是“美即是痛”。
 level2:33619,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/Panel/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/Banner/GirlsOnly.Com,localize,i2,,GirlsOnly.Com,GirlsOnly.Com,GirlsOnly.Com
 level2:33620,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/5StarReddit/5StarIsRadiantPath3/ScrollParentNew/NewScroll View/Viewport/Content/5StarCult (1)/GameObject/Banner/Logo/Text (TMP),handoff,keep,381,,5star,
 level2:33621,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post2/PostText,disabled,text,52,"haiiiiii blog! today I want to tell you a little about my best friend, iris. she ll be in a lot of future posts so she deserves a proper introduction we ve been friends since 6th grade when our moms met at our community pool. ever since, we ve talked everyday. iris always makes me laugh and is soooo smart (even tho her grades could use some work LOL). she IS THE BEST ARTIST EVER and i can't wait to see her work in art galleries ). we looooove doing puzzles together too. i honestly don t know what i d do without her because she s like the one person i can tolerate for long periods of time lol iris if u read this i luv uuuuuu spoons buddies 4 lyfe Story time: when iris and I were in 7th grade, we were fighting with balloon swords, but her mom kept getting mad at us for popping the balloons. i had the idea of battling with spoons instead! we couldn t decide who was the winner (it was me) so we decided to fight on the same side from now on and be spoon uddies that s why we call each other that. recently we made time capsules to open when we re adults! chec it out!","haiiiiii blog! today I want to tell you a little about my best friend, iris. she’ll be in a lot of future posts so she deserves a proper introduction.
@@ -2150,13 +2150,13 @@ we’ve been friends since 6th grade when our moms met at our community pool. ev
 Story time: when iris and I were in 7th grade, we were fighting with balloon swords, but her mom kept getting mad at us for popping the balloons. i had the idea of battling with spoons instead! we couldn’t decide who was the winner (it was me) so we decided to fight on the same side from now on and be spoon <sprite name=""alien"">uddies – that’s why we call each other that.
 
 recently we made time capsules to open when we’re adults! chec<sprite name=""watermelon"">  it out!
-","嗨——我的小博客！今天想跟你聊聊我最好的朋友 Iris。以后她肯定会在我的帖子里反复登场，当然得先好好介绍一下她啦。
+","嗨——我的小博客！今天想跟你聊聊我<sprite name=""alien"">好的朋友 Iris。以后她肯定会在我的帖子里反复登场，当然得先好好介绍一下她啦。
 
-六年级那年，我们的妈妈在小区游泳池认识了，我俩也就成了朋友。从那时起，我们每天都要聊天。Iris 总能逗我笑，脑袋还超超超聪明（我写作业她总会帮我）。她是全世界最棒的画家，我已经等不及要去画廊看她的作品了 ;) 我们俩还超爱一起解谜。说真的，没了她我都不知道该怎么办，毕竟也就跟她在一起，再久我都不嫌烦哈哈 Iris 你要是看到了这篇，我爱你呀呀呀呀 一辈子的勺子搭档（spoon buddies 4 lyfe）。
+六年级那年，我们的妈妈在小区游泳池认识了，我俩也就成了朋友。从那时起，我们每天都要聊天。Iris 总能逗我笑，脑袋还超超超聪明（我写作业她总会帮我）。她是全世界最棒的画家，我已经等不及要去画廊看她的作品了 ;) 我们俩还超爱一起解谜。说真的，没了她我都不知道该怎么办，毕竟也就跟她在一起，再久我都不嫌烦哈哈 Iris 你要是看到了这篇，我<sprite name=""party"">你呀呀呀呀 一辈子的勺子搭档。
 
-讲个故事吧。七年级那会儿，我和 Iris 拿气球做的剑比武，总把气球戳爆，惹得她妈妈老冲我们发火。我就想了个主意，干脆换勺子打！我俩争了半天也没分出谁赢了（明明就是我），最后决定以后站在同一边，一起当勺子搭档（spoon <sprite name=""alien"">uddies）。从那以后我俩就这么叫对方啦。
+讲个故事吧。七年级那会儿，我和 Iris 拿气球做的剑比武，总把气球戳爆，惹得她妈妈老冲我们发火。我就想了个主意，干脆换勺子打！我俩争了半天也没分出谁赢了（明明就是我），最后决定以后站在同一边，一起当勺子搭档。从那以后我俩就这么叫对方啦。
 
-最近我俩做了时间胶囊，约好等长大成人了再打开！快来看看吧，chec<sprite name=""watermelon"">  it out！
+最近我俩做了时间胶囊，约好等长大成人了再打开！快来看看吧！
 "
 level2:33622,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/IrisNewsletter (1)/PostThree/White/ScrollParent/Scroll View/Viewport/Content/GameObject/PostHeader/PostTitle,handoff,text,231,,Am I worthy?,我够格吗？
 level2:33623,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/5StarReddit/5StarVent5/ScrollParentNew/NewScroll View/Viewport/Content/5StarBeauty/GameObject/Banner (1)/Logo/Text (TMP),handoff,keep,381,,5star,
@@ -2328,13 +2328,13 @@ we’ve been friends since 6th grade when our moms met at our community pool. ev
 Story time: when iris and I were in 7th grade, we were fighting with balloon swords, but her mom kept getting mad at us for popping the balloons. i had the idea of battling with spoons instead! we couldn’t decide who was the winner (it was me) so we decided to fight on the same side from now on and be spoon <sprite name=""alien"">uddies – that’s why we call each other that.
 
 recently we made time capsules to open when we’re adults! chec<sprite name=""watermelon"">  it out!
-","嗨呀呀呀，我的小博客！今天想跟大家说说我最好的朋友 Iris。以后好多篇博文里都会有她，得先好好介绍一下才行
+","嗨呀呀呀，我的小博客！今天想跟大家说说我<sprite name=""alien"">好的朋友 Iris。以后好多篇博文里都会有她，得先好好介绍一下才行
 
-六年级那年，我们的妈妈在小区泳池认识了，我俩就成了朋友。从那天起，我们每天都聊天。Iris 总能逗我笑，人也聪明得不得了（虽然成绩还有待提高哈哈哈）。她画画天下第一！！真想快点在画廊里看到她的作品呀 ;) 我俩还超爱一起解谜。说真的，要是没了她我都不知道怎么办。除了她，我跟谁待久了都会烦哈哈。Iris 你要是看到这篇，我爱你啊啊啊，一辈子的勺子搭档，spoons buddies 4 lyfe
+六年级那年，我们的妈妈在小区泳池认识了，我俩就成了朋友。从那天起，我们每天都聊天。Iris 总能逗我笑，人也聪明得不得了（虽然成绩还有待提高哈哈哈）。她画画天下第一！！真想快点在画廊里看到她的作品呀 ;) 我俩还超爱一起解谜。说真的，要是没了她我都不知道怎么办。除了她，我跟谁待久了都会烦哈哈。Iris 你要是看到这篇，我<sprite name=""party"">你啊啊啊，一辈子的勺子搭档
 
-来讲个故事吧。七年级的时候，我和 Iris 拿气球做的剑比武，气球一爆，她妈妈就冲我们发火。我灵机一动，干脆改用勺子打！可我俩谁也不服谁，都说自己赢了（明明是我赢了），最后决定从今往后并肩作战，当一对勺子搭档（spoon <sprite name=""alien"">uddies）。所以我们才这么叫对方。
+来讲个故事吧。七年级的时候，我和 Iris 拿气球做的剑比武，气球一爆，她妈妈就冲我们发火。我灵机一动，干脆改用勺子打！可我俩谁也不服谁，都说自己赢了（明明是我赢了），最后决定从今往后并肩作战，当一对勺子搭档。所以我们才这么叫对方。
 
-最近我们还做了时间胶囊，约好长大了再打开！快来看看，chec<sprite name=""watermelon"">  it out！
+最近我们还做了时间胶囊，约好长大了再打开！快来看看吧！
 "
 level2:33721,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/ImageTweet/GameObject/Name,handoff,keep,182,,Melanie Green,
 level2:33722,Canvases/SettingsCanvas/SettingsParent/TopBar/WebBrowserText,localize,i2,38,Settings,Settings,设置
@@ -2353,9 +2353,9 @@ level2:33734,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/Melan
 level2:33735,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultAbout/Scroll View/Viewport/Content/CultAboutPage/ButtomOfPage/RadiantPathIG/Copyright (1),localize,i2,,@TheRadiantPath_,@TheRadiantPath_,@TheRadiantPath_
 level2:33736,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog/Blog/PostsPage/ScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post1/PostText,localize,i2,,"HELLO PEEPS! i m lily, and this is my first blog post! on here, i ll be posting my fav music, pictures of me, and my thoughts on random life things. I m gonna look back on this when im older and see how much i ve changed (hello future lily! hope ur rich and famous) i like going on the computer, playing games, dwnloading music off lemonwire, reading yeah that's pretty much it lolz","HELLO PEEPS! i’m lily, and this is my first blog post! on here, i’ll be posting my fav music, pictures of me, and my thoughts on random life things. I’m gonna look back on this when im older and see how much i’ve changed (hello future lily! hope ur rich and famous) 
 
-i like going on the computer, playing games, d<sprite name=""party"">wnloading music off lemonwire, reading…yeah that's pretty much it lolz","大家好哇！我是 Lily，这是我的第一篇博文！以后我会在这里贴我最喜欢的音乐、自己的照片，再随便写写生活里的各种小事和感想。等我长大了要翻回来看看，到底变了多少（嗨，未来的 Lily！希望你已经又有钱又有名啦） 
+i like going on the computer, playing games, d<sprite name=""party"">wnloading music off lemonwire, reading…yeah that's pretty much it lolz","大家好哇！我是 Lily，这是我的第一篇博文！以后我会在这里贴我<sprite name=""alien"">喜欢的音乐、自己的照片，再随便写写生活里的各种小事和感想。等我长大了要翻回来看看，到底变了多少（嗨，未来的 Lily！希望你已经又有钱又有名啦） 
 
-我喜欢玩电脑、打游戏、上 lemonwire 下歌（d<sprite name=""party"">wnloading）、看书……嗯，好像就这些了哈哈"
+我<sprite name=""party"">玩电脑、打游戏、上 lemonwire 下歌、看<sprite name=""watermelon"">……嗯，好像就这些了哈哈"
 level2:33737,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet7 (18)/GameObject/Icons/CommentNum,handoff,keep,170,,14,
 level2:33738,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FindRealPeople/Evelyn/White/ScrollParentNew Variant/NewScroll View/Viewport/Content/GameObject/Panel/GameObject/FamilyHistory/Desc (1),handoff,text,481,,"Trevor Tan
 Age 80
@@ -2405,13 +2405,13 @@ RE not having a bf, maybe it sounds really dumb and stuff but i still believe in
 
 am i along in thinking this?","大家做好心理准备啊啊啊，我现在真是气死了 -_-
 
-soo<sprite name=""party"">ooo 就是说呢，我的初吻还在。我知道好多人可能觉得这事挺丢人的。我跟中文课上的一个男生聊天，不知怎么就聊到了谈恋爱。我说我没交过男朋友，初吻也还在。他居然来了一句，“你怎么到现在都没跟人接过吻啊？真没亲过？一次都没？你没事吧？” 
+就是说呢，我的初吻还在。我知道好多人可能觉得这事挺丢人的。我跟中文课上的一个男生聊天，不知怎么就聊到了谈恋<sprite name=""party"">。我说我没交过男朋友，初吻也还在。他居然来了一句，“你怎么到现在都没跟人接过吻啊？真没亲过？一次都没？你没事吧？” 
 
-我知道不该把他的话放在心上，可我就是在意。我还装得特轻松，说“就是还没碰到喜欢的人嘛”，但（<sprite name=""alien"">ut）不瞒你们说，我当时浑身的刺都竖起来了。就因为没亲过谁，也没被谁亲过，难道我就有毛病吗？
+我知道不该把他的话放在心上，可我就是在意。我还装得特轻松，说“就是还没碰到喜欢的人嘛”，但不瞒你们说，我当时浑身的刺都竖起来了。就因为没亲过谁，也没被谁亲过，难道我就有毛病吗？
 
 我就在想，这些破规矩怎么在咱们眼里就这么要紧呢。15 岁就该有过初吻，16 岁就该有过第一次，不然你就是个失败者。凭什么啊？其实好多“这个年纪该干的事”我都没干过，像开派对啊、偷偷溜出去玩啊、跟男生乱搞啊。喝醉什么的我倒是没啥兴趣（别人喜欢也没关系啦），可有时候我也会想，我是不是错过了什么？难道我这样的青春就不算“真正的”青春吗？ 
 
-说回没男朋友这事，听起来可能有点傻，可我还是相信浪漫的呀。(^_^) 我好想把初吻（first <sprite name=""watermelon"">iss）留给一个我真心喜欢的人，不想在什么派对上随随便便就没了。也许是跟 a***（打个码，万一他找到这个博客，看到自己名字就糟了嘿嘿）
+说回没男朋友这事，听起来可能有点傻，可我还是相信浪漫的呀。(^_^) 我好想把初吻留给一个我真心喜欢的人，不想在什么派对上随随便便就没了。也许是跟 a***（打个码，万一他找到这个博客，看到自己名字就糟了嘿嘿）
 
 就我一个人这么想吗？"
 level2:33755,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/PostsPage/ScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post4/PostText,localize,i2,,"Brace yourselves guyssss cuz im frickin PISSED -_- sooooo i havent had my first kiss yet, which i know a lot of people might think is embarrassing. i was talking to this guy from my chinese class and somehow we got on the topic of relationships. i told him i d never had a bf had my first kiss and his reaction was, how have you not kissed anyone yet? like, you actually haven't. not once. are you okay or something? i know i shouldn t care but i did. i tried to play it off i just haven t really found anyone i like ut i can t lie, i got really defensive. like, is there something wrong with me bc i haven t kissed anyone or been kissed or whatevr and it just got me thinking about why these stupid expectations seem so big to us. Gotta have ur first kiss by 15, lose your virginity by 16, or else you re a loser. why does it matter? honestly, i haven t done a lot of teenager things like partying or sneaking out or hooking up with guys. i dont really care about things like getting drunk (its cool if other ppl do) but i sometimes do wonder if im missing out on being a real teenager. RE not having a bf, maybe it sounds really dumb and stuff but i still believe in romance. (^_^) i rly want my first iss to be with someone i really like and not some throwaway at a party. maybe with a*** (censored bc i dont want him finding this blog and seeing his name heheh) am i along in thinking this?","Brace yourselves guyssss cuz im frickin PISSED -_-
@@ -2426,13 +2426,13 @@ RE not having a bf, maybe it sounds really dumb and stuff but i still believe in
 
 am i along in thinking this?","大家做好心理准备啊啊啊，我现在真是气死了 -_-
 
-soo<sprite name=""party"">ooo 就是说呢，我的初吻还在。我知道好多人可能觉得这事挺丢人的。我跟中文课上的一个男生聊天，不知怎么就聊到了谈恋爱。我说我没交过男朋友，初吻也还在。他居然来了一句，“你怎么到现在都没跟人接过吻啊？真没亲过？一次都没？你没事吧？” 
+就是说呢，我的初吻还在。我知道好多人可能觉得这事挺丢人的。我跟中文课上的一个男生聊天，不知怎么就聊到了谈恋<sprite name=""party"">。我说我没交过男朋友，初吻也还在。他居然来了一句，“你怎么到现在都没跟人接过吻啊？真没亲过？一次都没？你没事吧？” 
 
-我知道不该把他的话放在心上，可我就是在意。我还装得特轻松，说“就是还没碰到喜欢的人嘛”，但（<sprite name=""alien"">ut）不瞒你们说，我当时浑身的刺都竖起来了。就因为没亲过谁，也没被谁亲过，难道我就有毛病吗？
+我知道不该把他的话放在心上，可我就是在意。我还装得特轻松，说“就是还没碰到喜欢的人嘛”，但不瞒你们说，我当时浑身的刺都竖起来了。就因为没亲过谁，也没被谁亲过，难道我就有毛病吗？
 
 我就在想，这些破规矩怎么在咱们眼里就这么要紧呢。15 岁就该有过初吻，16 岁就该有过第一次，不然你就是个失败者。凭什么啊？其实好多“这个年纪该干的事”我都没干过，像开派对啊、偷偷溜出去玩啊、跟男生乱搞啊。喝醉什么的我倒是没啥兴趣（别人喜欢也没关系啦），可有时候我也会想，我是不是错过了什么？难道我这样的青春就不算“真正的”青春吗？ 
 
-说回没男朋友这事，听起来可能有点傻，可我还是相信浪漫的呀。(^_^) 我好想把初吻（first <sprite name=""watermelon"">iss）留给一个我真心喜欢的人，不想在什么派对上随随便便就没了。也许是跟 a***（打个码，万一他找到这个博客，看到自己名字就糟了嘿嘿）
+说回没男朋友这事，听起来可能有点傻，可我还是相信浪漫的呀。(^_^) 我好想把初吻留给一个我真心喜欢的人，不想在什么派对上随随便便就没了。也许是跟 a***（打个码，万一他找到这个博客，看到自己名字就糟了嘿嘿）
 
 就我一个人这么想吗？"
 level2:33756,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet (13)/Username,handoff,text,486,,"@irislovesdogs · May 11, 2026",@irislovesdogs · 2026年5月11日
@@ -2492,7 +2492,7 @@ level2:33798,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Seekle/Radian
 level2:33799,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SeraphineBlog/BlogPosts/ScrollParent/Scroll View/Viewport/Content/GameObject/Post3/end,handoff,text,499,,"Posted by <color=#002DE0><b>Evelyn Tan</b><color=""black""> on December 23, 2001
 ","由 <color=#002DE0><b>Evelyn Tan</b><color=""black""> 发布于 2001年12月23日"
 level2:33800,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat Variant/UnlockedSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessageBatch2/Pair (1)/LilyMessage/Text (TMP),localize,i2,,good,good,挺好的
-level2:33801,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog/Blog/SecretPage/IntroText,localize,i2,,My favorite,"My favorite <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">","我最喜欢的 <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">"
+level2:33801,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog/Blog/SecretPage/IntroText,localize,i2,,My favorite,"My favorite <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">","我<sprite name=""alien""><sprite name=""party"">的<sprite name=""watermelon"">"
 level2:33802,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/VoiceTweet/GameObject/TweetText,handoff,text,500,,was trying to fall asleep and i heard this outside my window,正要睡着，就听见窗外有这声音
 level2:33803,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CalabasasChronicle/SimonBoydArticle/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Greenbar/Homebutton/THE CALABASAS CHRONICLE,handoff,text,203,,"<size=78%>THE CALABASAS
 <size=100%>CHRONICLE",卡拉巴萨斯纪事报
@@ -2523,7 +2523,7 @@ level2:33820,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArch
 welcome to my happy place :) i like singing, reading, and my cat, and i HATE sch<sprite name=""party"">ol!!!
 
 if you know me irl no u dont xD "," ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ 
-欢迎来到我的快乐小天地 :) 我喜欢唱歌、看书，还有我家猫。我最讨厌上学（sch<sprite name=""party"">ol）了！！！
+欢迎来到我的快乐小天地 :) 我<sprite name=""party"">唱歌、看<sprite name=""watermelon"">，还有我家猫。我<sprite name=""alien"">讨厌上学了！！！
 
 要是你在现实里认识我，就当不认识哈 xD "
 level2:33821,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/EventBrite/Hosty/HostyHome/White/Categories/Food/Square/Text (TMP),handoff,text,505,,Food & Drink,美食饮品
@@ -2565,9 +2565,9 @@ level2:33840,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/5StarReddit/5
 level2:33841,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet7 (14)/GameObject/TweetText,handoff,text,228,,"after enough bullying from my friends, i have made an account on a dating app. wish me luck.",在朋友们的百般威逼下，我终于在交友软件上注册了个账号。祝我好运。
 level2:33842,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post3/PostText (2),disabled,text,59,"some of you might be wondering, lily, why did you start a blog? today, i will answer that! (>.<) my dream job is to be an author and a blog is a way for me to practice more casual writing. iris keeps begging me to show my stories to others since she s the only person who s read them. hence, i started lily s world XD! i m just a girl who lives with her mom in a boring ol town. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So lie, basically immortality )","some of you might be wondering, “lily, why did you start a blog?” today, i will answer that! my dream job is to be an author and a  <sprite name=""alien"">log is a way for me to practice more casual writing. hence, i started lily’s world XD!
 
-i'm so tired of living in my suburban town where nothing happens. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So li<sprite name=""watermelon"">e, basically immortality ;)","你们中间可能有人想问：“Lily，你为什么要开博客呀？”今天就来回答这个问题！我的梦想是当作家，写博客（<sprite name=""alien"">log）正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
+i'm so tired of living in my suburban town where nothing happens. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So li<sprite name=""watermelon"">e, basically immortality ;)","你们中间可能有人想问：“Lily，你为什么要开博客呀？”亲<sprite name=""party"">的读者们，今天就来回答这个问题！我<sprite name=""alien"">大的梦想就是当作家、出<sprite name=""watermelon"">，写博客正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
 
-我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单。我能创造出一个个世界，等我死了，它们还会活下去。所以嘛（So li<sprite name=""watermelon"">e），四舍五入我也算长生不老了吧 ;)"
+我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单。我能创造出一个个世界，等我死了，它们还会活下去。所以嘛，四舍五入我也算长生不老了吧 ;)"
 level2:33843,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/5StarReddit/5StarRadiantPath5/ScrollParentNew/NewScroll View/Viewport/Content/5StarBeauty/GameObject/Comments/Comment (4)/Username,handoff,text,516,,"<b>lovergirl23</b><color=""grey""> | 6 days ago","<b>lovergirl23</b><color=""grey""> | 6天前"
 level2:33844,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultRetreat/Scroll View/Viewport/Content/CultRetreatPage/TopOfPage/GameObject/HomeButton/Text (TMP),localize,i2,236,HOME,HOME,首页
 level2:33845,Canvases/LilyCat/LilyCatParent/TopBar (1)/WebBrowserText,disabled,text,630,Audio Player,Video Player,视频播放器
@@ -2610,7 +2610,7 @@ level2:33871,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog/Blog/Hom
 welcome to my happy place :) i like singing, reading, and my cat, and i HATE sch<sprite name=""party"">ol!!!
 
 if you know me irl pls go away xD "," ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ 
-欢迎来到我的快乐小天地 :) 我喜欢唱歌，喜欢看书，喜欢我家猫，最最最讨厌的就是上学（sch<sprite name=""party"">ol）！！！
+欢迎来到我的快乐小天地 :) 我<sprite name=""party"">唱歌，<sprite name=""party"">看<sprite name=""watermelon"">，<sprite name=""party"">我家猫，<sprite name=""alien""><sprite name=""alien""><sprite name=""alien"">讨厌的就是上学！！！
 
 现实里认识我的话，拜托你快走开 xD "
 level2:33872,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Therapy/TherapyAbout/WhiteBg/AboutHeaderText,handoff,text,184,,About,关于
@@ -2643,7 +2643,7 @@ level2:33882,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/LilyP
 <b>Female, 16, Single</b>
 <b>Location</b>: Agoura Hills, California
 <b>Your URL</b>:
-http://palster.com/profiles/lilyh","“为你，千千万万遍。”——《追风筝的人》（The Kite Runner）
+http://palster.com/profiles/lilyh","“为你，千千万万遍。”——《追风筝的人》
 
 
 <b>女，16 岁，单身</b>
@@ -2818,8 +2818,8 @@ level2:33980,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/IrisP
 level2:33981,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWAboutMe/ScrollParent (1)/Scroll View/Viewport/Content/AboutPage/IntroText,localize,text,65,"HI!!!! if u found this ur a kool kat hehe its lily and i listen to music and smetimes i even sleep(do i really???). this is where you can learn more about my life and what i like!! if you like what you see, you can follow :) if you dont lie what you see, go away because i don t like you.","<color=""blue"">HI!!!! if u found this ur cool
 its lily and i listen to music and s<sprite name=""party"">metimes i even sleep(do i really???). this is where you can learn more about my life and what i like!!
 if you like what you see, you can follow :) if you dont li<sprite name=""watermelon"">e what you see, go away because i don’t like you.","<color=""blue"">嗨！！！！能找到这儿，算你酷
-我是 Lily，我平时听听歌，偶尔（s<sprite name=""party"">metimes）甚至还睡个觉（我真睡过吗？？？）。想知道我平时都干些什么、喜欢些什么，看这里就对啦！！
-喜欢这里的话可以点个关注哦 :) 要是不喜欢（li<sprite name=""watermelon"">e），就走开吧，反正我也不喜欢你。"
+我是 Lily，我平时<sprite name=""party"">听歌，偶尔甚至还睡个觉（我真睡过吗？？？）。想知道我平时都干些什么、<sprite name=""alien"">喜欢什么，看这里就对啦！！
+喜欢这里的话可以点个关注哦 :) 要是不喜欢，就走开吧，反正我也不喜欢你。"
 level2:33982,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/PostsPage/DemoScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post3/PostText (3),localize,text,28,"also, i added the ability for you guys to change the background color of my blog! go try it :)","also, i added the ability for you guys to <b><color=""blue"">change the background color</color></b> of my blog! go try it :)","对了，我还加了个新功能，你们现在可以自己<b><color=""blue"">换博客的背景色</color></b>啦！快去试试 :)"
 level2:33983,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/PostsPage/DemoScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post3/PostText (3),localize,text,28,"also, i added the ability for you guys to change the background color of my blog! go try it :)","also, i added the ability for you guys to <b><color=""blue"">change the background color</color></b> of my blog! go try it :)","对了，我还加了个新功能，你们现在可以自己<b><color=""blue"">换博客的背景色</color></b>啦！快去试试 :)"
 level2:33984,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/MedicalID/LicenseSearch/MedicalIDLookUp/InputField (TMP)/Text Area/Text,handoff,dynamic,22,,​,
@@ -2903,7 +2903,7 @@ level2:34035,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/IrisP
 level2:34036,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/Horoscopes/Row1/Row3/Capricorn/Text (TMP),handoff,text,570,,Capricorn,摩羯座
 level2:34037,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/LifeAfterCults/Home/White/Homebutton/Text (TMP),handoff,i2,236,,HOME,首页
 level2:34038,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet7 (3)/GameObject/Icons/CommentNum,handoff,keep,124,,3,
-level2:34039,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Upgig/HolisticLivingPage/ScrollParentNew Variant/NewScroll View/Viewport/Content/white/holisticliving/information,handoff,text,571,,"Wellness | Calabasas, CA | <10 employees",身心健康 | 加州 Calabasas | 员工 <10 人
+level2:34039,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Upgig/HolisticLivingPage/ScrollParentNew Variant/NewScroll View/Viewport/Content/white/holisticliving/information,handoff,text,571,,"Wellness | Calabasas, CA | <10 employees",身心健康 | 加州卡拉巴萨斯 | 员工 <10 人
 level2:34040,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/IrisNewsletter (1)/PostOne/White/ScrollParent/Scroll View/Viewport/Content/GameObject/PostText/PostTExt (1),handoff,text,572,,"Recently, I’ve been thinking a lot about rage. I don’t express it very much. If you were to ask the vast majority of my co-workers, they would describe me as this: nice. Inoffensive. Easy to work with. “Iris, angry? Never.” But the truth is, I actually have a lot of anger inside me that I keep a secret. Like when this co-worker said this to me, while I felt like telling him off, I actually walked away and cried in the bathroom.
 
 I was taught that rage was not productive. Because I want to be seen as a good person, I should always be reasonable. Calm. But when I look around me, the most successful people I know are absolutely outrageous. Not only that, I don’t think I have it in me anymore to be levelheaded.
@@ -2953,7 +2953,7 @@ My best friend is my dog miso, my boyfriend is cam, and my spoon buddy is lily <
 我是 Iris，16岁的小画家，
 来自加州！我喜欢动漫、看书，还有粉红色（看得出来吗哈哈）。我在《龙与地下城》里的阵营是混乱善良！
 
-我最好的朋友是我家狗狗 Miso，男朋友是 Cam，我的勺子搭档（spoon buddy）是 Lily <3"
+我最好的朋友是我家狗狗 Miso，男朋友是 Cam，我的勺子搭档是 Lily <3"
 level2:34073,Canvases/SecretFileExplorer (1)/SecretFileExplorerParent1/TopBar/WebBrowserText/Cult/CultMemersAddress,handoff,keep,10,,https://theradiantpath.com/members-area,
 level2:34074,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/TopOfPage/GameObject/Memersareabutton/Text (TMP),localize,i2,763,MEMBERS AREA,MEMBERS AREA,会员专区
 level2:34075,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/Quiz/Quiz/Nextbutton/Text (TMP),handoff,context,quiz_next,,Next,下一题
@@ -2993,7 +2993,7 @@ level2:34092,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/C
 level2:34093,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/Melanieprofile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet/Username,handoff,text,312,,"@melanielove19 · May 26, 2025",@melanielove19 · 2025年5月26日
 level2:34094,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/TikTok/Loopster/IrisVideo1/Black/IrisCaption/likes&comments/commentcount,handoff,keep,151,,4,
 level2:34095,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/PhoneCall/CallNow/PhoneCallHome/Gradient/Bottom/Text (TMP) (1),handoff,keep,586,,© CallNow,
-level2:34096,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWSecretDiary/SecretPage/GameObject/IntroText,localize,i2,,My favorite,"My favorite <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">","我最喜欢的 <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">"
+level2:34096,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWSecretDiary/SecretPage/GameObject/IntroText,localize,i2,,My favorite,"My favorite <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">","我<sprite name=""alien""><sprite name=""party"">的<sprite name=""watermelon"">"
 level2:34097,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet/Icons/CommentNum,handoff,keep,241,,10,
 level2:34098,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/LilyPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/LilyPalster (1)/LilysProfile/LilyPhotoGallery/DumplingGallery/DumplingPhotoButton/DumplingTextButton/Text (TMP),handoff,keep,587,,dumpling!,
 level2:34100,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/VoiceTweet (1)/GameObject/Icons/CommentNum,handoff,keep,588,,33,
@@ -3237,10 +3237,10 @@ level2:34221,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/
 
 
 my fav book is kite runner and my favorite artist is the shins <3
-check out mah blog!! <color=#0025DB><u><link=""https://lilysworldxd.com"">https://lilysworldxd.com</link></u>","嗨呀呀呀 ^_^! 我是 Lily，也叫勺子搭档（spoon buddy 是我跟 Iris 之间的梗，看不懂的话就抱歉啦）！！我超爱写东西、吃芒果味冻酸奶，还有跟朋友们一起玩
+check out mah blog!! <color=#0025DB><u><link=""https://lilysworldxd.com"">https://lilysworldxd.com</link></u>","嗨呀呀呀 ^_^! 我是 Lily，也叫勺子搭档（我跟 Iris 之间的梗，看不懂的话就抱歉啦）！！我超爱写东西、吃芒果味冻酸奶，还有跟朋友们一起玩
 
 
-我最喜欢的书是《追风筝的人》（kite runner），最喜欢的乐队是 The Shins <3
+我最爱的书是《追风筝的人》，最喜欢的乐队是 The Shins <3
 来看看我的博客吧！！ <color=#0025DB><u><link=""https://lilysworldxd.com"">https://lilysworldxd.com</link></u>"
 level2:34222,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FindRealPeople/Eddie/White/ScrollParentNew Variant/NewScroll View/Viewport/Content/GameObject/Panel/GameObject/Employment/Desc (1),handoff,text,626,,"Job title
 Accountant
@@ -3485,18 +3485,18 @@ level2:34360,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/P
 
 i’m just a girl who lives with her mom in a boring ol town. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So li<sprite name=""watermelon"">e, basically immortality ;)
 
-","可能有人想问，“Lily，你为什么要开博客呀？”今天就来回答这个问题！(>.<) 我做梦都想当作家，写博客正好能练练怎么写些轻松随意的东西。我写的故事只有 Iris 看过，她老求我也给别人看看。于是就有了 lily's world XD！
+","可能有人想问，“Lily，你为什么要开博客呀？”亲<sprite name=""party"">的读者们，今天就来回答这个问题！(>.<) 我<sprite name=""alien"">大的梦想就是当作家、出<sprite name=""watermelon"">，写博客正好能练练怎么写些轻松随意的东西。我写的故事只有 Iris 看过，她老求我也给别人看看。于是就有了 lily's world XD！
 
-我不过是个跟妈妈住在无聊小镇上的普通女孩。可一动笔，我就能当女巫，念个咒语拯救世界，也能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我能讲故事，逗读者开心，勾起他们的好奇心，让他们觉得自己没那么孤单。我能创造一个又一个世界，就算我死了，它们也会一直活下去。这就像（li<sprite name=""watermelon"">e）……差不多就是永生了嘛 ;)
+我不过是个跟妈妈住在无聊小镇上的普通女孩。可一动笔，我就能当女巫，念个咒语拯救世界，也能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我能讲故事，逗读者开心，勾起他们的好奇心，让他们觉得自己没那么孤单。我能创造一个又一个世界，就算我死了，它们也会一直活下去。这就像……差不多就是永生了嘛 ;)
 
 "
 level2:34361,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/PostsPage/ScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post3/PostText (2),localize,i2,,"some of you might be wondering, lily, why did you start a blog? today, i will answer that! (>.<) my dream job is to be an author and a blog is a way for me to practice more casual writing. iris keeps begging me to show my stories to others since she s the only person who s read them. hence, i started lily s world XD! i m just a girl who lives with her mom in a boring ol town. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So lie, basically immortality )","some of you might be wondering, “lily, why did you start a blog?” today, i will answer that! (>.<) my dream job is to be an author and a blog is a way for me to practice more casual writing. iris keeps begging me to show my stories to others since she’s the only person who’s read them. hence, i started lily’s world XD!
 
 i’m just a girl who lives with her mom in a boring ol town. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So li<sprite name=""watermelon"">e, basically immortality ;)
 
-","可能有人想问，“Lily，你为什么要开博客呀？”今天就来回答这个问题！(>.<) 我做梦都想当作家，写博客正好能练练怎么写些轻松随意的东西。我写的故事只有 Iris 看过，她老求我也给别人看看。于是就有了 lily's world XD！
+","可能有人想问，“Lily，你为什么要开博客呀？”亲<sprite name=""party"">的读者们，今天就来回答这个问题！(>.<) 我<sprite name=""alien"">大的梦想就是当作家、出<sprite name=""watermelon"">，写博客正好能练练怎么写些轻松随意的东西。我写的故事只有 Iris 看过，她老求我也给别人看看。于是就有了 lily's world XD！
 
-我不过是个跟妈妈住在无聊小镇上的普通女孩。可一动笔，我就能当女巫，念个咒语拯救世界，也能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我能讲故事，逗读者开心，勾起他们的好奇心，让他们觉得自己没那么孤单。我能创造一个又一个世界，就算我死了，它们也会一直活下去。这就像（li<sprite name=""watermelon"">e）……差不多就是永生了嘛 ;)
+我不过是个跟妈妈住在无聊小镇上的普通女孩。可一动笔，我就能当女巫，念个咒语拯救世界，也能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我能讲故事，逗读者开心，勾起他们的好奇心，让他们觉得自己没那么孤单。我能创造一个又一个世界，就算我死了，它们也会一直活下去。这就像……差不多就是永生了嘛 ;)
 
 "
 level2:34362,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/5StarReddit/5StarVent2/ScrollParentNew/NewScroll View/Viewport/Content/5StarBeauty/GameObject/Comment/Username,handoff,text,436,,"<b>throwawayyy23940</b> <color=""blue"">OP<color=""black""><color=""grey""> | 1 month ago","<b>throwawayyy23940</b> <color=""blue"">楼主<color=""black""><color=""grey""> | 1 个月前"
@@ -3789,7 +3789,7 @@ u were OBSESSED with this retreat. wat happened","……
 你之前满脑子都是这个静修营。到底怎么了"
 level2:34529,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CalabasasChronicle/About/White/Text (TMP),handoff,text,682,,"Since 1917, The Calabasas Chronicle has covered local news, events, and topics. The paper is currently published online and in print issues.
 
-Around 4,000 copies of each print issue are distributed at dozens of locations around Calabasas. Every reporter, writer, editor, and designer is a resident of Calabasas.","《卡拉巴萨斯纪事报》（The Calabasas Chronicle）自1917年创刊以来，一直关注本地新闻、活动和热点话题。目前同时发行网络版和纸质版。
+Around 4,000 copies of each print issue are distributed at dozens of locations around Calabasas. Every reporter, writer, editor, and designer is a resident of Calabasas.","《卡拉巴萨斯纪事报》自1917年创刊以来，一直关注本地新闻、活动和热点话题。目前同时发行网络版和纸质版。
 
 纸质版每期发行约4,000份，分发至卡拉巴萨斯各地数十个发行点。所有记者、撰稿人、编辑和设计师都住在卡拉巴萨斯。"
 level2:34530,Canvases/MinigameCanvas (1)/RealMinigameParent/Mingame7/Button/Text (TMP),handoff,keep,683,,Instapix,
@@ -3817,7 +3817,7 @@ level2:34550,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/IrisP
 level2:34551,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultLilyLogin/Panel/Text (TMP),handoff,text,687,,Please contact an admin to reinstate access.,请联系管理员恢复访问权限。
 level2:34552,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog/Blog/PostsPage/DemoScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post3/PostText (3),localize,text,28,"also, i added the ability for you guys to change the background color of my blog! go try it :)","also, i added the ability for you guys to <b><color=""blue"">change the background color</color></b> of my blog! go try it :)","对了，我还加了个新功能，你们现在可以自己<b><color=""blue"">换博客的背景色</color></b>啦！快去试试 :)"
 level2:34553,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/IrisNewsletter (1)/PostTwo/White/ScrollParent/Scroll View/Viewport/Content/GameObject/SeeMorePosts/SeeMorePosts/Text (TMP),handoff,text,688,,See more posts,查看更多文章
-level2:34554,Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song2Button/TitleArtistText,localize,keep,82,Everything,Excellent,
+level2:34554,Canvases/MusicPlayerCanvas/MusicPlayerParent/Content/SongsList/Song2Button/TitleArtistText,localize,context,music_excellent,Everything,Excellent,太棒了
 level2:34555,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultHome/Scroll View/Viewport/Content/CultHomePage/EbookButton/Text (TMP),handoff,text,689,,"CLICK HERE TO DOWNLOAD
 OUR INTRO COURSE EBOOK",点击下载入门课程电子书
 level2:34556,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/5StarReddit/5StarVent4/ScrollParentNew/NewScroll View/Viewport/Content/5StarBeauty/GameObject/Comment/commenttext,handoff,text,315,,"I lied in this post. The Radiant Path is a wellness group that helps people transform people, inside and out. They do this through healthy means, and they never encouraged me to do the gastric bypass surgery. I’ve decided to stay with them.",我在这篇帖子里撒了谎。光明之路是一个帮助人们从内到外蜕变的身心健康团体。他们采用的都是健康的方式，从来没有鼓动我去做胃旁路手术。我已经决定留下来了。
@@ -3951,14 +3951,14 @@ level2:34651,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/H
 welcome to my happy place :) i like singing, reading, and my cat, and i HATE sch<sprite name=""party"">ol!!!
 
 if you know me irl pls go away xD "," ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ 
-欢迎来到我的快乐小天地 :) 我喜欢唱歌，喜欢看书，喜欢我家猫，最最最讨厌的就是上学（sch<sprite name=""party"">ol）！！！
+欢迎来到我的快乐小天地 :) 我<sprite name=""party"">唱歌，<sprite name=""party"">看<sprite name=""watermelon"">，<sprite name=""party"">我家猫，<sprite name=""alien""><sprite name=""alien""><sprite name=""alien"">讨厌的就是上学！！！
 
 现实里认识我的话，拜托你快走开 xD "
 level2:34652,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/HomePage/Text (TMP),localize,text,61,"welcome to my happy place :) i like radiohead, reading, and manga, and i HATE schol!!! if you know me irl no u dont xD"," ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ 
 welcome to my happy place :) i like singing, reading, and my cat, and i HATE sch<sprite name=""party"">ol!!!
 
 if you know me irl pls go away xD "," ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ 
-欢迎来到我的快乐小天地 :) 我喜欢唱歌，喜欢看书，喜欢我家猫，最最最讨厌的就是上学（sch<sprite name=""party"">ol）！！！
+欢迎来到我的快乐小天地 :) 我<sprite name=""party"">唱歌，<sprite name=""party"">看<sprite name=""watermelon"">，<sprite name=""party"">我家猫，<sprite name=""alien""><sprite name=""alien""><sprite name=""alien"">讨厌的就是上学！！！
 
 现实里认识我的话，拜托你快走开 xD "
 level2:34653,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/Horoscopes/Capricorn/description,handoff,text,711,,"People will notice you more than usual. Today is a good day to request something you’ve been scared to ask for: a promotion at your job, a date, or a favor from a friend.",今天的你会比平时更引人注目。平时不敢提的请求，今天不妨试着开口。申请升职、约心上人出门，或是请朋友帮个忙，都正合适。
@@ -3988,9 +3988,9 @@ level2:34666,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/Radia
 level2:34667,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/5StarReddit/5StarRadiantPath1/ScrollParentNew/NewScroll View/Viewport/Content/5StarBeauty/GameObject/Banner/Logo/Text (TMP),handoff,keep,381,,5star,
 level2:34668,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post1/PostText,disabled,i2,,"HELLO PEEPS! i m lily, and this is my first blog post! on here, i ll be posting my fav music, pictures of me, and my thoughts on random life things. I m gonna look back on this when im older and see how much i ve changed (hello future lily! hope ur rich and famous) i like going on the computer, playing games, dwnloading music off lemonwire, reading yeah that's pretty much it lolz","HELLO PEEPS! i’m lily, and this is my first blog post! on here, i’ll be posting my fav music, pictures of me, and my thoughts on random life things. I’m gonna look back on this when im older and see how much i’ve changed (hello future lily! hope ur rich and famous) 
 
-i like going on the computer, playing games, d<sprite name=""party"">wnloading music off lemonwire, reading…yeah that's pretty much it lolz","大家好哇！我是 Lily，这是我的第一篇博文！以后我会在这里贴我最喜欢的音乐、自己的照片，再随便写写生活里的各种小事和感想。等我长大了要翻回来看看，到底变了多少（嗨，未来的 Lily！希望你已经又有钱又有名啦） 
+i like going on the computer, playing games, d<sprite name=""party"">wnloading music off lemonwire, reading…yeah that's pretty much it lolz","大家好哇！我是 Lily，这是我的第一篇博文！以后我会在这里贴我<sprite name=""alien"">喜欢的音乐、自己的照片，再随便写写生活里的各种小事和感想。等我长大了要翻回来看看，到底变了多少（嗨，未来的 Lily！希望你已经又有钱又有名啦） 
 
-我喜欢玩电脑、打游戏、上 lemonwire 下歌（d<sprite name=""party"">wnloading）、看书……嗯，好像就这些了哈哈"
+我<sprite name=""party"">玩电脑、打游戏、上 lemonwire 下歌、看<sprite name=""watermelon"">……嗯，好像就这些了哈哈"
 level2:34669,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FindRealPeople/Ethan/White/ScrollParentNew Variant/NewScroll View/Viewport/Content/GameObject/Panel/GameObject/FamilyHistory/AlsoseenasText,handoff,text,180,,Family history,亲属关系
 level2:34670,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/UnlockedSecretChat/NewDemo/Scroll View/Viewport/Content/DontWant/MessageBatch2/IrisMessage/TextContainer/Text (TMP),disabled,text,80,lmk when u find this chat ), lily ur moving? i saw ur email.,Lily 你要搬家了？我看到你的邮件了
 level2:34671,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/RadiantPathTweet Variant/Text,handoff,text,714,,"“How does The Radiant Path feel about plastic surgery?” We do not support any sort of plastic surgery, including botox or filler. These enhancements are cheating. We champion a natural rise in beauty.",“光明之路怎么看待整形？”我们不支持任何形式的整形，包括注射肉毒素或填充剂。靠这些手段变美就是作弊。我们提倡自然地变美。
@@ -4106,8 +4106,8 @@ level2:34752,Canvases/MinigameCanvas (1)/RealMinigameParent/Mingame7.5/Comment,h
 level2:34753,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/UnlockedSecretChat/[DONTUSE]Olddemo/Scroll View/Viewport/Content/SecretChat (1)/MessagesBatch1 (1)/Pair (2)/LilyMessage (1)/Text (TMP),localize,i2,,it was all my fault.,it was all my fault. ,都怪我。
 level2:34754,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/HomePage/BlogBanner (2)/HomeButton/Home,localize,i2,205,home,home,首页
 level2:34755,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/HomePage/BlogBanner (2)/HomeButton/Home,localize,i2,205,home,home,首页
-level2:34756,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/SecretPage/IntroText,localize,i2,,My favorite,"My favorite <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">","我最喜欢的 <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">"
-level2:34757,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/SecretPage/IntroText,localize,i2,,My favorite,"My favorite <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">","我最喜欢的 <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">"
+level2:34756,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/SecretPage/IntroText,localize,i2,,My favorite,"My favorite <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">","我<sprite name=""alien""><sprite name=""party"">的<sprite name=""watermelon"">"
+level2:34757,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/SecretPage/IntroText,localize,i2,,My favorite,"My favorite <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">","我<sprite name=""alien""><sprite name=""party"">的<sprite name=""watermelon"">"
 level2:34758,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/EventBrite/Hosty/RadiantPathRetreat/ScrollParent/Scroll View/Viewport/Content/Content/White/GameObject/Content/moneytext,handoff,keep,733,,"$9,999",
 level2:34759,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/AlexPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/Alex Palster (1)/AlexComments/AlexCommentsText/IrisComment/Iris,localize,i2,1167,IRIS,IRIS,IRIS
 level2:34760,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/MedicalID/Whitmoreprofile/LicenseDescText,handoff,text,734,,"<b>License Number</b>: 35.739-284
@@ -4172,13 +4172,13 @@ RE not having a bf, maybe it sounds really dumb and stuff but i still believe in
 
 am i along in thinking this?","大家做好心理准备啊啊啊，我现在真是气死了 -_-
 
-soo<sprite name=""party"">ooo 就是说呢，我的初吻还在。我知道好多人可能觉得这事挺丢人的。我跟中文课上的一个男生聊天，不知怎么就聊到了谈恋爱。我说我没交过男朋友，初吻也还在。他居然来了一句，“你怎么到现在都没跟人接过吻啊？真没亲过？一次都没？你没事吧？” 
+就是说呢，我的初吻还在。我知道好多人可能觉得这事挺丢人的。我跟中文课上的一个男生聊天，不知怎么就聊到了谈恋<sprite name=""party"">。我说我没交过男朋友，初吻也还在。他居然来了一句，“你怎么到现在都没跟人接过吻啊？真没亲过？一次都没？你没事吧？” 
 
-我知道不该把他的话放在心上，可我就是在意。我还装得特轻松，说“就是还没碰到喜欢的人嘛”，但（<sprite name=""alien"">ut）不瞒你们说，我当时浑身的刺都竖起来了。就因为没亲过谁，也没被谁亲过，难道我就有毛病吗？
+我知道不该把他的话放在心上，可我就是在意。我还装得特轻松，说“就是还没碰到喜欢的人嘛”，但不瞒你们说，我当时浑身的刺都竖起来了。就因为没亲过谁，也没被谁亲过，难道我就有毛病吗？
 
 我就在想，这些破规矩怎么在咱们眼里就这么要紧呢。15 岁就该有过初吻，16 岁就该有过第一次，不然你就是个失败者。凭什么啊？其实好多“这个年纪该干的事”我都没干过，像开派对啊、偷偷溜出去玩啊、跟男生乱搞啊。喝醉什么的我倒是没啥兴趣（别人喜欢也没关系啦），可有时候我也会想，我是不是错过了什么？难道我这样的青春就不算“真正的”青春吗？ 
 
-说回没男朋友这事，听起来可能有点傻，可我还是相信浪漫的呀。(^_^) 我好想把初吻（first <sprite name=""watermelon"">iss）留给一个我真心喜欢的人，不想在什么派对上随随便便就没了。也许是跟 a***（打个码，万一他找到这个博客，看到自己名字就糟了嘿嘿）
+说回没男朋友这事，听起来可能有点傻，可我还是相信浪漫的呀。(^_^) 我好想把初吻留给一个我真心喜欢的人，不想在什么派对上随随便便就没了。也许是跟 a***（打个码，万一他找到这个博客，看到自己名字就糟了嘿嘿）
 
 就我一个人这么想吗？"
 level2:34785,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/VoiceTweet/Icons/CommentNum,handoff,keep,151,,4,
@@ -4223,13 +4223,13 @@ we’ve been friends since 6th grade when our moms met at our community pool. ev
 Story time: when iris and I were in 7th grade, we were fighting with balloon swords, but her mom kept getting mad at us for popping the balloons. i had the idea of battling with spoons instead! we couldn’t decide who was the winner (it was me) so we decided to fight on the same side from now on and be spoon <sprite name=""alien"">uddies – that’s why we call each other that.
 
 recently we made time capsules to open when we’re adults! chec<sprite name=""watermelon"">  it out!
-","嗨呀呀呀，我的小博客！今天想跟大家说说我最好的朋友 Iris。以后好多篇博文里都会有她，得先好好介绍一下才行
+","嗨呀呀呀，我的小博客！今天想跟大家说说我<sprite name=""alien"">好的朋友 Iris。以后好多篇博文里都会有她，得先好好介绍一下才行
 
-六年级那年，我们的妈妈在小区泳池认识了，我俩就成了朋友。从那天起，我们每天都聊天。Iris 总能逗我笑，人也聪明得不得了（虽然成绩还有待提高哈哈哈）。她画画天下第一！！真想快点在画廊里看到她的作品呀 ;) 我俩还超爱一起解谜。说真的，要是没了她我都不知道怎么办。除了她，我跟谁待久了都会烦哈哈。Iris 你要是看到这篇，我爱你啊啊啊，一辈子的勺子搭档，spoons buddies 4 lyfe
+六年级那年，我们的妈妈在小区泳池认识了，我俩就成了朋友。从那天起，我们每天都聊天。Iris 总能逗我笑，人也聪明得不得了（虽然成绩还有待提高哈哈哈）。她画画天下第一！！真想快点在画廊里看到她的作品呀 ;) 我俩还超爱一起解谜。说真的，要是没了她我都不知道怎么办。除了她，我跟谁待久了都会烦哈哈。Iris 你要是看到这篇，我<sprite name=""party"">你啊啊啊，一辈子的勺子搭档
 
-来讲个故事吧。七年级的时候，我和 Iris 拿气球做的剑比武，气球一爆，她妈妈就冲我们发火。我灵机一动，干脆改用勺子打！可我俩谁也不服谁，都说自己赢了（明明是我赢了），最后决定从今往后并肩作战，当一对勺子搭档（spoon <sprite name=""alien"">uddies）。所以我们才这么叫对方。
+来讲个故事吧。七年级的时候，我和 Iris 拿气球做的剑比武，气球一爆，她妈妈就冲我们发火。我灵机一动，干脆改用勺子打！可我俩谁也不服谁，都说自己赢了（明明是我赢了），最后决定从今往后并肩作战，当一对勺子搭档。所以我们才这么叫对方。
 
-最近我们还做了时间胶囊，约好长大了再打开！快来看看，chec<sprite name=""watermelon"">  it out！
+最近我们还做了时间胶囊，约好长大了再打开！快来看看吧！
 "
 level2:34819,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/PostsPage/ScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post2/PostText,localize,i2,,"haiiiiii blog! today I want to tell you a little about my best friend, iris. she ll be in a lot of future posts so she deserves a proper introduction we ve been friends since 6th grade when our moms met at our community pool. ever since, we ve talked everyday. iris always makes me laugh and is soooo smart (even tho her grades could use some work LOL). she IS THE BEST ARTIST EVER and i can't wait to see her work in art galleries ). we looooove doing puzzles together too. i honestly don t know what i d do without her because she s like the one person i can tolerate for long periods of time lol iris if u read this i luv uuuuuu spoons buddies 4 lyfe Story time: when iris and I were in 7th grade, we were fighting with balloon swords, but her mom kept getting mad at us for popping the balloons. i had the idea of battling with spoons instead! we couldn t decide who was the winner (it was me) so we decided to fight on the same side from now on and be spoon uddies that s why we call each other that. recently we made time capsules to open when we re adults! chec it out!","haiiiiii blog! today I want to tell you a little about my best friend, iris. she’ll be in a lot of future posts so she deserves a proper introduction
 
@@ -4238,13 +4238,13 @@ we’ve been friends since 6th grade when our moms met at our community pool. ev
 Story time: when iris and I were in 7th grade, we were fighting with balloon swords, but her mom kept getting mad at us for popping the balloons. i had the idea of battling with spoons instead! we couldn’t decide who was the winner (it was me) so we decided to fight on the same side from now on and be spoon <sprite name=""alien"">uddies – that’s why we call each other that.
 
 recently we made time capsules to open when we’re adults! chec<sprite name=""watermelon"">  it out!
-","嗨呀呀呀，我的小博客！今天想跟大家说说我最好的朋友 Iris。以后好多篇博文里都会有她，得先好好介绍一下才行
+","嗨呀呀呀，我的小博客！今天想跟大家说说我<sprite name=""alien"">好的朋友 Iris。以后好多篇博文里都会有她，得先好好介绍一下才行
 
-六年级那年，我们的妈妈在小区泳池认识了，我俩就成了朋友。从那天起，我们每天都聊天。Iris 总能逗我笑，人也聪明得不得了（虽然成绩还有待提高哈哈哈）。她画画天下第一！！真想快点在画廊里看到她的作品呀 ;) 我俩还超爱一起解谜。说真的，要是没了她我都不知道怎么办。除了她，我跟谁待久了都会烦哈哈。Iris 你要是看到这篇，我爱你啊啊啊，一辈子的勺子搭档，spoons buddies 4 lyfe
+六年级那年，我们的妈妈在小区泳池认识了，我俩就成了朋友。从那天起，我们每天都聊天。Iris 总能逗我笑，人也聪明得不得了（虽然成绩还有待提高哈哈哈）。她画画天下第一！！真想快点在画廊里看到她的作品呀 ;) 我俩还超爱一起解谜。说真的，要是没了她我都不知道怎么办。除了她，我跟谁待久了都会烦哈哈。Iris 你要是看到这篇，我<sprite name=""party"">你啊啊啊，一辈子的勺子搭档
 
-来讲个故事吧。七年级的时候，我和 Iris 拿气球做的剑比武，气球一爆，她妈妈就冲我们发火。我灵机一动，干脆改用勺子打！可我俩谁也不服谁，都说自己赢了（明明是我赢了），最后决定从今往后并肩作战，当一对勺子搭档（spoon <sprite name=""alien"">uddies）。所以我们才这么叫对方。
+来讲个故事吧。七年级的时候，我和 Iris 拿气球做的剑比武，气球一爆，她妈妈就冲我们发火。我灵机一动，干脆改用勺子打！可我俩谁也不服谁，都说自己赢了（明明是我赢了），最后决定从今往后并肩作战，当一对勺子搭档。所以我们才这么叫对方。
 
-最近我们还做了时间胶囊，约好长大了再打开！快来看看，chec<sprite name=""watermelon"">  it out！
+最近我们还做了时间胶囊，约好长大了再打开！快来看看吧！
 "
 level2:34820,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat Variant/HomeSecretChat/InputFieldSecretCode/IncorrectCodeText,localize,i2,,Incorrect code.,Incorrect code.,暗号错误。
 level2:34821,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/TopOfPage/GameObject/HomeButton/Text (TMP),localize,i2,236,HOME,HOME,首页
@@ -4262,14 +4262,14 @@ she knew i hung out w alex last weeknd when i told her i was going to the mall w
 level2:34827,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/AlexPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/Alex Palster (1)/AlexsProfile/AlexMeme/Text (TMP),handoff,text,532,,Me at school,在学校的我
 level2:34828,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/PostsPage/ScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post1/PostText,localize,i2,,"HELLO PEEPS! i m lily, and this is my first blog post! on here, i ll be posting my fav music, pictures of me, and my thoughts on random life things. I m gonna look back on this when im older and see how much i ve changed (hello future lily! hope ur rich and famous) i like going on the computer, playing games, dwnloading music off lemonwire, reading yeah that's pretty much it lolz","HELLO PEEPS! i’m lily, and this is my first blog post! on here, i’ll be posting my fav music, pictures of me, and my thoughts on random life things. I’m gonna look back on this when im older and see how much i’ve changed (hello future lily! hope ur rich and famous) 
 
-i like going on the computer, playing games, d<sprite name=""party"">wnloading music off lemonwire, reading…yeah that's pretty much it lolz","大家好哇！我是 Lily，这是我的第一篇博文！以后我会在这里贴我最喜欢的音乐、自己的照片，再随便写写生活里的各种小事和感想。等我长大了要翻回来看看，到底变了多少（嗨，未来的 Lily！希望你已经又有钱又有名啦） 
+i like going on the computer, playing games, d<sprite name=""party"">wnloading music off lemonwire, reading…yeah that's pretty much it lolz","大家好哇！我是 Lily，这是我的第一篇博文！以后我会在这里贴我<sprite name=""alien"">喜欢的音乐、自己的照片，再随便写写生活里的各种小事和感想。等我长大了要翻回来看看，到底变了多少（嗨，未来的 Lily！希望你已经又有钱又有名啦） 
 
-我喜欢玩电脑、打游戏、上 lemonwire 下歌（d<sprite name=""party"">wnloading）、看书……嗯，好像就这些了哈哈"
+我<sprite name=""party"">玩电脑、打游戏、上 lemonwire 下歌、看<sprite name=""watermelon"">……嗯，好像就这些了哈哈"
 level2:34829,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/PostsPage/ScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post1/PostText,localize,i2,,"HELLO PEEPS! i m lily, and this is my first blog post! on here, i ll be posting my fav music, pictures of me, and my thoughts on random life things. I m gonna look back on this when im older and see how much i ve changed (hello future lily! hope ur rich and famous) i like going on the computer, playing games, dwnloading music off lemonwire, reading yeah that's pretty much it lolz","HELLO PEEPS! i’m lily, and this is my first blog post! on here, i’ll be posting my fav music, pictures of me, and my thoughts on random life things. I’m gonna look back on this when im older and see how much i’ve changed (hello future lily! hope ur rich and famous) 
 
-i like going on the computer, playing games, d<sprite name=""party"">wnloading music off lemonwire, reading…yeah that's pretty much it lolz","大家好哇！我是 Lily，这是我的第一篇博文！以后我会在这里贴我最喜欢的音乐、自己的照片，再随便写写生活里的各种小事和感想。等我长大了要翻回来看看，到底变了多少（嗨，未来的 Lily！希望你已经又有钱又有名啦） 
+i like going on the computer, playing games, d<sprite name=""party"">wnloading music off lemonwire, reading…yeah that's pretty much it lolz","大家好哇！我是 Lily，这是我的第一篇博文！以后我会在这里贴我<sprite name=""alien"">喜欢的音乐、自己的照片，再随便写写生活里的各种小事和感想。等我长大了要翻回来看看，到底变了多少（嗨，未来的 Lily！希望你已经又有钱又有名啦） 
 
-我喜欢玩电脑、打游戏、上 lemonwire 下歌（d<sprite name=""party"">wnloading）、看书……嗯，好像就这些了哈哈"
+我<sprite name=""party"">玩电脑、打游戏、上 lemonwire 下歌、看<sprite name=""watermelon"">……嗯，好像就这些了哈哈"
 level2:34830,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/ImageTweet3/GameObject/Icons/LikeNum,handoff,keep,451,,20,
 level2:34831,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/LifeAfterCults/About/White/pink/am i in a cult title,handoff,text,747,,Am I in a cult?,我是不是进了邪教？
 level2:34832,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FindRealPeople/Evelyn/White/ScrollParentNew Variant/NewScroll View/Viewport/Content/GameObject/Panel/GameObject/Also SeenAs/Desc,handoff,keep,748,,Evelyn Santos Tan,
@@ -4298,7 +4298,7 @@ level2:34851,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/FixedPalster/
 <b>Female, 16, Single</b>
 <b>Location</b>: Agoura Hills, California
 <b>Your URL</b>:
-http://palster.com/profiles/lilyh","“为你，千千万万遍。”——《追风筝的人》（The Kite Runner）
+http://palster.com/profiles/lilyh","“为你，千千万万遍。”——《追风筝的人》
 
 
 <b>女，16 岁，单身</b>
@@ -4381,7 +4381,7 @@ Iris has started a nonprofit The Lily Foundation that offers peer support for te
 
 “收到 Lily 旧账号发来的消息时，我还以为是谁在恶作剧，”Iris 说，“后来才知道，有个陌生人偶然找到了她以前的笔记本电脑。”在这位匿名人士的帮助下，Iris 翻遍了 Lily 年少时那台电脑里的资料，揭开了光明之路令人震惊的内幕。他们疯狂追求外貌之美，实施金融诈骗，滥用药物，还会残酷惩罚不服从的成员。遗憾的是，Iris 最终查明，Lily 在未经本人同意的情况下接受了鼻整形手术，术后因未得到应有的医疗照护而死亡。检方尚未决定以一级谋杀罪还是二级谋杀罪提起公诉。
 
-警方已查封光明之路位于俄亥俄州（Ohio）的公社。此前，数十名成员在此居住，专职传播 Evelyn 的教义。记者联系到曾在公社生活的前成员 Crystal。她说：“朋友起初劝我加入光明之路时，我以为这是个骗局……可不知不觉间，我每天都要花好几个小时践行 Evelyn 的教诲。为了参加他们的静修营，我甚至动用了退休积蓄。就在那次静修营里，我收到了搬进公社的邀请。Evelyn 能看出我的潜力，我深感荣幸，就抓住了这次机会。”
+警方已查封光明之路位于俄亥俄州的公社。此前，数十名成员在此居住，专职传播 Evelyn 的教义。记者联系到曾在公社生活的前成员 Crystal。她说：“朋友起初劝我加入光明之路时，我以为这是个骗局……可不知不觉间，我每天都要花好几个小时践行 Evelyn 的教诲。为了参加他们的静修营，我甚至动用了退休积蓄。就在那次静修营里，我收到了搬进公社的邀请。Evelyn 能看出我的潜力，我深感荣幸，就抓住了这次机会。”
 
 Crystal 原以为公社的生活光鲜美好，能抚平心里的创伤。现实却是，成员们挤在狭小的宿舍里，每天干上好几个小时的体力活，分到的食物只够勉强填饱肚子。谁敢流露出不满，就会被送进惩戒室，直到尊奉 Evelyn 为神圣领袖，才获准离开。他们生活中的每分每秒都由 Evelyn 支配。Crystal 虽已察觉事情很不对劲，却不愿承认自己把几千美元花在了一场骗局上。“我不停地告诉自己，要相信 Evelyn 为我安排的每一步。到最后，我被彻底洗了脑，连什么是真的、什么是假的都分不清了。”
 
@@ -4621,9 +4621,9 @@ level2:34964,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog/Blog/Pos
 
 i’m just a girl who lives with her mom in a boring ol town. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So li<sprite name=""watermelon"">e, basically immortality ;)
 
-","可能有人想问，“Lily，你为什么要开博客呀？”今天就来回答这个问题！(>.<) 我做梦都想当作家，写博客正好能练练怎么写些轻松随意的东西。我写的故事只有 Iris 看过，她老求我也给别人看看。于是就有了 lily's world XD！
+","可能有人想问，“Lily，你为什么要开博客呀？”亲<sprite name=""party"">的读者们，今天就来回答这个问题！(>.<) 我<sprite name=""alien"">大的梦想就是当作家、出<sprite name=""watermelon"">，写博客正好能练练怎么写些轻松随意的东西。我写的故事只有 Iris 看过，她老求我也给别人看看。于是就有了 lily's world XD！
 
-我不过是个跟妈妈住在无聊小镇上的普通女孩。可一动笔，我就能当女巫，念个咒语拯救世界，也能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我能讲故事，逗读者开心，勾起他们的好奇心，让他们觉得自己没那么孤单。我能创造一个又一个世界，就算我死了，它们也会一直活下去。这就像（li<sprite name=""watermelon"">e）……差不多就是永生了嘛 ;)
+我不过是个跟妈妈住在无聊小镇上的普通女孩。可一动笔，我就能当女巫，念个咒语拯救世界，也能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我能讲故事，逗读者开心，勾起他们的好奇心，让他们觉得自己没那么孤单。我能创造一个又一个世界，就算我死了，它们也会一直活下去。这就像……差不多就是永生了嘛 ;)
 
 "
 level2:34965,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/HistoryPage/Home/ScrollParent/Scroll View/Viewport/Content/Historytitle,handoff,text,200,,History,历史
@@ -4990,7 +4990,7 @@ level2:35156,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat Va
 level2:35157,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/Melanieprofile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet7 (14)/GameObject/Username,handoff,text,828,,"@melanielove19 · February 20, 2025",@melanielove19 · 2025年2月20日
 level2:35158,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/TikTok/Loopster/Home/Black/Title,handoff,text,829,,Discover <color=#F27A3C>what’s<color=#4DCBE6> possible.,探索<color=#F27A3C>无限<color=#4DCBE6>可能。
 level2:35159,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/5StarReddit/5StarVentPage/5StarVEnt/ScrollParentNew/NewScroll View/Viewport/Content/5StarVent/PostTwo/GameObject/Name,handoff,text,830,,"<b>lanalovesicecream</b><color=""grey""> | 1 hr. ago","<b>lanalovesicecream</b><color=""grey""> | 1 小时前"
-level2:35160,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Upgig/RetreatCoordinator Posting/ScrollParentNew Variant/NewScroll View/Viewport/Content/white/Whiterectangle/information,handoff,text,831,,"Calabasas, CA | 1 month ago | 100+ applications",加州 Calabasas | 1 个月前 | 已有 100 多人申请
+level2:35160,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Upgig/RetreatCoordinator Posting/ScrollParentNew Variant/NewScroll View/Viewport/Content/white/Whiterectangle/information,handoff,text,831,,"Calabasas, CA | 1 month ago | 100+ applications",加州卡拉巴萨斯 | 1 个月前 | 100 多人申请
 level2:35161,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/TikTok/Loopster/IrisVideo2/Black/IrisCaption/likes&comments/likecount,handoff,keep,832,,501,
 level2:35162,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/5StarReddit/5StarRadiantPathPage/5StarRadiantPath/ScrollParentNew/NewScroll View/Viewport/Content/5StarRadiantPath/PostOne/GameObject/Description,handoff,text,833,,"When I started this journey, I was impatient. I wanted fast results. Like many of you, I was going through a dark time in my life, and I had so much room to grow. As someone who has made it out of the other side, I wanted to tell you that the effort is worth it. Stop chasing easy validation, whether that’s from social...",刚踏上这条路时，我很心急，恨不得马上就能看到成效。和你们中的许多人一样，那时的我正处在人生低谷，有太多地方需要改变。如今我走出来了，我想告诉大家，付出的努力都是值得的。别再一味地寻求唾手可得的认同了，无论它来自社交……
 level2:35163,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/ImageTweet8/GameObject/Icons/CommentNum,handoff,keep,241,,10,
@@ -5269,10 +5269,10 @@ level2:35250,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Palster/LilyP
 
 
 my fav book is kite runner and my favorite artist is the shins <3
-check out mah blog!! <color=#0025DB><u><link=""https://lilysworldxd.com"">https://lilysworldxd.com</link></u>","嗨呀呀呀 ^_^! 我是 Lily，也叫勺子搭档（spoon buddy 是我跟 Iris 之间的梗，看不懂的话就抱歉啦）！！我超爱写东西、吃芒果味冻酸奶，还有跟朋友们一起玩
+check out mah blog!! <color=#0025DB><u><link=""https://lilysworldxd.com"">https://lilysworldxd.com</link></u>","嗨呀呀呀 ^_^! 我是 Lily，也叫勺子搭档（我跟 Iris 之间的梗，看不懂的话就抱歉啦）！！我超爱写东西、吃芒果味冻酸奶，还有跟朋友们一起玩
 
 
-我最喜欢的书是《追风筝的人》（kite runner），最喜欢的乐队是 The Shins <3
+我最爱的书是《追风筝的人》，最喜欢的乐队是 The Shins <3
 来看看我的博客吧！！ <color=#0025DB><u><link=""https://lilysworldxd.com"">https://lilysworldxd.com</link></u>"
 level2:35251,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Seekle/RadiantPath/white/RadiantPathSearch/Title,handoff,text,849,,The Radiant Path | Healing From Within,光明之路 | 由内而外的疗愈
 level2:35252,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultHome/Scroll View/Viewport/Content/CultHomePage/Blue/Text (TMP),disabled,i2,,Find your true power.,Find your true power.,找到你真正的力量。
@@ -5917,7 +5917,7 @@ level2:35565,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat/Un
 level2:35566,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/IrisNewsletter (1)/PostTwo/White/ScrollParent/Scroll View/Viewport/Content/GameObject/PostHeader/PostTitle,handoff,text,700,,My past,我的过去
 level2:35567,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Therapy/TherapyTeam/WhiteBg/ProfileOne/Name,handoff,keep,910,,Callum Baker,
 level2:35568,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultMembersArea/Scroll View/Viewport/Content/CultMembersPage/Login/Username,disabled,context,member_email,Username,Email,邮箱
-level2:35569,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet (8)/TweetText,handoff,text,911,,"one day, i was dreaming about what superpowers i'd have with my childhood best friend (teleportation for the both of us). the next, i don’t even know where she is ",好像就在昨天，我还和从小最要好的朋友一起做着超能力的白日梦（我俩都想要 teleportation，也就是瞬间移动）。一转眼，我连她在哪儿都不知道了
+level2:35569,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet (8)/TweetText,handoff,text,911,,"one day, i was dreaming about what superpowers i'd have with my childhood best friend (teleportation for the both of us). the next, i don’t even know where she is ",好像就在昨天，我还和从小最要好的朋友一起做着超能力的白日梦（我俩都想要瞬间移动）。一转眼，我连她在哪儿都不知道了
 level2:35570,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/5StarReddit/5StarIsRadiantPath3/ScrollParentNew/NewScroll View/Viewport/Content/5StarCult (1)/GameObject/Comments/Comment (2)/commenttext,handoff,text,912,,The Radiant Path does not tell people to get gastric bypass surgery. Stop spreading fake news.,光明之路从来没叫人去做胃旁路手术。别再造谣了。
 level2:35572,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/5StarReddit/5StarIsRadiantPath3/ScrollParentNew/NewScroll View/Viewport/Content/5StarCult (1)/GameObject/Comments/Comment (4)/Username,handoff,text,913,,"<b>horrorstarboy</b><color=""grey""> | 2 days ago","<b>horrorstarboy</b><color=""grey""> | 2 天前"
 level2:35573,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultAbout/Scroll View/Viewport/Content/CultAboutPage/TopOfPage/Buttons/Memersareabutton/Text (TMP),localize,i2,763,MEMBERS AREA,MEMBERS AREA,会员专区
@@ -5945,7 +5945,7 @@ level2:35584,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/SecretChat Va
 level2:35585,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/CultWebsite/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/SecurityQuestionLIly/ErrorMsg,disabled,text,36,Invalid username or password.,Incorrect answer. Please try again,回答错误，请重试
 level2:35586,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/Melanieprofile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/ImageTweet6/GameObject/Icons/CommentNum,handoff,keep,170,,14,
 level2:35587,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/5StarReddit/5StarVent2/ScrollParentNew/NewScroll View/Viewport/Content/5StarBeauty/GameObject/Post/Username,handoff,keep,915,,lanalovesicecream,
-level2:35588,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/LilyQuestion,disabled,text,99,F16 am i ugly? be brutally honest. i m not feeling well...what can i do to make myself prettier?,F16 am i ugly? be brutally honest. what can i do to be prettier? sometimes i wish i had the power of teleportation so i could teleport myself to a universe where looks don't matter,女，16 岁，我丑吗？请说实话，多难听都行。我要怎么做才能变漂亮点？有时候真希望自己会瞬间移动（teleportation），这样我就能瞬移到一个长相根本不重要的宇宙里去
+level2:35588,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/LilyQuestion,disabled,text,99,F16 am i ugly? be brutally honest. i m not feeling well...what can i do to make myself prettier?,F16 am i ugly? be brutally honest. what can i do to be prettier? sometimes i wish i had the power of teleportation so i could teleport myself to a universe where looks don't matter,女，16 岁，我丑吗？请说实话，多难听都行。我要怎么做才能变漂亮点？有时候真希望自己会瞬间移动，这样我就能瞬移到一个长相根本不重要的宇宙里去
 level2:35589,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog/Blog/PostsPage/ScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post3/Date,localize,i2,,"Saturday, January 24, 2004","Saturday, January 24, 2004",2004年1月24日，星期六
 level2:35590,Canvases/ScaryMazeAdvancedCanvas/ScaryMazeAdvancedParent/GameObject/MazePopUpThreeParent (1)/BeigeBG/Inside/OKButton/Text (TMP),localize,i2,,OK,OK,确定
 level2:35591,Canvases/SecretFileExplorer (1)/SecretFileExplorerParent1/SecretPhoto2/Text,disabled,text,100,1-5,outside,外面
@@ -6153,8 +6153,8 @@ level2:35741,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Therapy/Thera
 level2:35742,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog/Blog/AboutPage/IntroText,localize,i2,,"HI!!!! if u found this ur a kool kat hehe its lily and i listen to music and smetimes i even sleep(do i really???). this is where you can learn more about my life and what i like!! if you like what you see, you can follow :) if you dont lie what you see, go away because i don t like you.","<color=""blue"">HI!!!! if u found this ur a kool kat hehe
 its lily and i listen to music and s<sprite name=""party"">metimes i even sleep(do i really???). this is where you can learn more about my life and what i like!!
 if you like what you see, you can follow :) if you dont li<sprite name=""watermelon"">e what you see, go away because i don’t like you.","<color=""blue"">嗨！！！！能找到这里的你很酷嘛嘿嘿
-我是 Lily，平时听听歌，偶尔（s<sprite name=""party"">metimes）还睡个觉（我真的有睡过吗？？？）。在这儿可以多了解一下我的生活，还有我喜欢的东西！！
-看得开心就关注我吧 :) 要是不喜欢（li<sprite name=""watermelon"">e）就走开，反正我也不喜欢你。"
+我是 Lily，平时<sprite name=""party"">听歌，偶尔还睡个觉（我真的有睡过吗？？？）。在这儿可以多了解一下我的生活，还有我<sprite name=""alien"">喜欢的东西！！
+看得开心就关注我吧 :) 要是不喜欢就走开，反正我也不喜欢你。"
 level2:35743,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/RadiantPathTweet Variant/Icons/RTNum,handoff,keep,86,,5,
 level2:35744,Canvases/SecretFileExplorer (1)/SecretFileExplorerParent1/SecretPhoto3/Text,disabled,text,102,3-4,flash,闪光
 level2:35745,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/5StarReddit/5StarRadiantPathPage/5StarRadiantPath/ScrollParentNew/NewScroll View/Viewport/Content/5StarRadiantPath/RadiantPathDescription/Text (TMP) (1),handoff,text,936,,A place for Radiant Path members to discuss their journey.,这里是光明之路会员分享成长经历的地方。
@@ -6371,18 +6371,18 @@ level2:35886,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/P
 
 i'm so tired of living in my suburban town where nothing happens. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and ma<sprite name=""watermelon"">e them feel less alone. the sheer concept of reading is like magic, you get enter new worlds through reading scribbles on paper??
 
-","你们中间可能有人想问：“Lily，你为什么要开博客呀？”今天就来回答这个问题！我的梦想是当作家，写博客（<sprite name=""alien"">log）正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
+","你们中间可能有人想问：“Lily，你为什么要开博客呀？”亲<sprite name=""party"">的读者们，今天就来回答这个问题！我<sprite name=""alien"">大的梦想就是当作家、出<sprite name=""watermelon"">，写博客正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
 
-我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单（ma<sprite name=""watermelon"">e them feel less alone）。光是读书这件事就跟魔法一样，看看纸上那些弯弯曲曲的笔画，居然就能走进一个个新世界？？
+我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单。光是读<sprite name=""watermelon"">这件事就跟魔法一样，看看纸上那些弯弯曲曲的笔画，居然就能走进一个个新世界？？
 
 "
 level2:35887,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Blog 1/Blog/PostsPage/DemoScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post3/PostText (2),localize,text,49,"some of you might be wondering, lily, why did you start a blog? today, i will answer that! my dream job is to be an author and a log is a way for me to practice more casual writing. hence, i started lily s world XD! i'm so tired of living in my suburban town where nothing happens. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So lie, basically immortality )","some of you might be wondering, “lily, why did you start a blog?” today, i will answer that! my dream job is to be an author and a  <sprite name=""alien"">log is a way for me to practice more casual writing. hence, i started lily’s world XD!
 
 i'm so tired of living in my suburban town where nothing happens. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and ma<sprite name=""watermelon"">e them feel less alone. the sheer concept of reading is like magic, you get enter new worlds through reading scribbles on paper??
 
-","你们中间可能有人想问：“Lily，你为什么要开博客呀？”今天就来回答这个问题！我的梦想是当作家，写博客（<sprite name=""alien"">log）正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
+","你们中间可能有人想问：“Lily，你为什么要开博客呀？”亲<sprite name=""party"">的读者们，今天就来回答这个问题！我<sprite name=""alien"">大的梦想就是当作家、出<sprite name=""watermelon"">，写博客正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
 
-我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单（ma<sprite name=""watermelon"">e them feel less alone）。光是读书这件事就跟魔法一样，看看纸上那些弯弯曲曲的笔画，居然就能走进一个个新世界？？
+我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单。光是读<sprite name=""watermelon"">这件事就跟魔法一样，看看纸上那些弯弯曲曲的笔画，居然就能走进一个个新世界？？
 
 "
 level2:35888,Canvases/BrowserCanvas/BrowserParent/Websitecontainer/Flutter/Melanieprofile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet7 (2)/GameObject/Name,handoff,keep,182,,Melanie Green,
@@ -6708,7 +6708,7 @@ RE not having a bf, maybe it sounds really dumb and stuff but i still believe in
 
 am i alone in thinking this?","<color=""black"">大家做好心理准备啊啊啊，我现在真是气死了 -_-
 
-那个（soo<color=#00FF11>0<color=""black"">o），我的初吻还在。我知道好多人可能会觉得（th<color=#00FF11>1<color=""black"">nk）这事很丢人。我跟中文课上的一个男生聊天，不知怎么的（some<color=#00FF11>4<color=""black"">ow），就聊到了谈恋爱（relati<color=#00FF11>0<color=""black"">nships）。我说我没交过男朋友，初吻也还在，结果他来了一句：“你怎么到现在还没跟人接过吻啊？就，真的没有？一次都没有？你没什么毛病吧？” 
+那个，我的接吻经验是<color=#00FF11>0<color=""black"">，初吻还在。我知道好多人可能会觉得这事有<color=#00FF11>1<color=""black"">点丢人。我跟中文课上的一个男生聊天，不知怎么的，就聊到了谈恋爱这件<color=#00FF11>4<color=""black"">。我说我交过的男朋友是<color=#00FF11>0<color=""black"">个，初吻也还在，结果他来了一句：“你怎么到现在还没跟人接过吻啊？就，真的没有？一次都没有？你没什么毛病吧？” 
 
 我知道自己不该在意，可我就是在意。我还想装得若无其事，说“只是还没遇到特别喜欢的人嘛”，可说实话，我当时一下子就急了。我没亲过别人，也没被别人亲过，怎么就成了我有问题啊
 
@@ -7342,7 +7342,7 @@ Iris
 
 你知道今天的化学作业是什么吗？我忘了记下来
 
-回头聊，勺子搭档（spoon buddy）！！
+回头聊，勺子搭档！！
 Lily
 "
 level4:25024,Canvases/EmailCanvasExpose/ExposeEmailParent/Inboxes&Drafts/UserDrafts/Text (TMP),localize,i2,,You have no drafts.,You have no drafts.,草稿箱为空。
@@ -7479,7 +7479,7 @@ Iris
 
 你知道今天的化学作业是什么吗？我忘了记下来
 
-回头聊，勺子搭档（spoon buddy）！！
+回头聊，勺子搭档！！
 Lily
 "
 level4:25054,Canvases/EmailCanvasExpose/ExposeEmailParent/LilysEmails/ImMovingEmail/Heading/HeadingText,localize,i2,,From: irislovesdogs6@hotmail.com To: lilypad088@hotmail.com Subject line: Re: im moving...,"<b>From</b>: irislovesdogs6@hotmail.com 
@@ -7634,8 +7634,8 @@ History",互联网历史
 level4:25112,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Blog 1/Blog/AboutPage/IntroText,localize,i2,,"HI!!!! if u found this ur a kool kat hehe its lily and i listen to music and smetimes i even sleep(do i really???). this is where you can learn more about my life and what i like!! if you like what you see, you can follow :) if you dont lie what you see, go away because i don t like you.","<color=""blue"">HI!!!! if u found this ur a kool kat hehe
 its lily and i listen to music and s<sprite name=""party"">metimes i even sleep(do i really???). this is where you can learn more about my life and what i like!!
 if you like what you see, you can follow :) if you dont li<sprite name=""watermelon"">e what you see, go away because i don’t like you.","<color=""blue"">嗨！！！！能找到这里的你很酷嘛嘿嘿
-我是 Lily，平时听听歌，偶尔（s<sprite name=""party"">metimes）还睡个觉（我真的有睡过吗？？？）。在这儿可以多了解一下我的生活，还有我喜欢的东西！！
-看得开心就关注我吧 :) 要是不喜欢（li<sprite name=""watermelon"">e）就走开，反正我也不喜欢你。"
+我是 Lily，平时<sprite name=""party"">听歌，偶尔还睡个觉（我真的有睡过吗？？？）。在这儿可以多了解一下我的生活，还有我<sprite name=""alien"">喜欢的东西！！
+看得开心就关注我吧 :) 要是不喜欢就走开，反正我也不喜欢你。"
 level4:25113,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/PhoneCall/CallNow/PhoneCallHome/Gradient/Phone/GameObject/9/Text (TMP),handoff,keep,110,,9,
 level4:25114,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/Melanieprofile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/ProfileHeader/Followers/FollowerNumber,handoff,keep,981,,1294,
 level4:25115,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/LilyPic/ShareScreen/Title,handoff,text,1023,,"Share ""Members Area""",分享“会员专区”
@@ -7777,7 +7777,7 @@ RE not having a bf, maybe it sounds really dumb and stuff but i still believe in
 
 am i alone in thinking this?","<color=""black"">大家做好心理准备啊啊啊，我现在真是气死了 -_-
 
-那个（soo<color=#00FF11>0<color=""black"">o），我的初吻还在。我知道好多人可能会觉得（th<color=#00FF11>1<color=""black"">nk）这事很丢人。我跟中文课上的一个男生聊天，不知怎么的（some<color=#00FF11>4<color=""black"">ow），就聊到了谈恋爱（relati<color=#00FF11>0<color=""black"">nships）。我说我没交过男朋友，初吻也还在，结果他来了一句：“你怎么到现在还没跟人接过吻啊？就，真的没有？一次都没有？你没什么毛病吧？” 
+那个，我的接吻经验是<color=#00FF11>0<color=""black"">，初吻还在。我知道好多人可能会觉得这事有<color=#00FF11>1<color=""black"">点丢人。我跟中文课上的一个男生聊天，不知怎么的，就聊到了谈恋爱这件<color=#00FF11>4<color=""black"">。我说我交过的男朋友是<color=#00FF11>0<color=""black"">个，初吻也还在，结果他来了一句：“你怎么到现在还没跟人接过吻啊？就，真的没有？一次都没有？你没什么毛病吧？” 
 
 我知道自己不该在意，可我就是在意。我还想装得若无其事，说“只是还没遇到特别喜欢的人嘛”，可说实话，我当时一下子就急了。我没亲过别人，也没被别人亲过，怎么就成了我有问题啊
 
@@ -8168,7 +8168,7 @@ level4:25445,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 level4:25446,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/5StarReddit/5StarIsRadiantPath3/ScrollParentNew/NewScroll View/Viewport/Content/5StarCult (1)/GameObject/Comments/Comment (4)/Username,handoff,text,913,,"<b>horrorstarboy</b><color=""grey""> | 2 days ago","<b>horrorstarboy</b><color=""grey""> | 2 天前"
 level4:25447,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Therapy/TherapyTeam/WhiteBg/ProfileOne/Name,handoff,keep,910,,Callum Baker,
 level4:25448,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/5StarReddit/5StarIsRadiantPath3/ScrollParentNew/NewScroll View/Viewport/Content/5StarCult (1)/GameObject/Comments/Comment (2)/commenttext,handoff,text,912,,The Radiant Path does not tell people to get gastric bypass surgery. Stop spreading fake news.,光明之路从来没叫人去做胃旁路手术。别再造谣了。
-level4:25449,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet (8)/TweetText,handoff,text,911,,"one day, i was dreaming about what superpowers i'd have with my childhood best friend (teleportation for the both of us). the next, i don’t even know where she is ",好像就在昨天，我还和从小最要好的朋友一起做着超能力的白日梦（我俩都想要 teleportation，也就是瞬间移动）。一转眼，我连她在哪儿都不知道了
+level4:25449,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet (8)/TweetText,handoff,text,911,,"one day, i was dreaming about what superpowers i'd have with my childhood best friend (teleportation for the both of us). the next, i don’t even know where she is ",好像就在昨天，我还和从小最要好的朋友一起做着超能力的白日梦（我俩都想要瞬间移动）。一转眼，我连她在哪儿都不知道了
 level4:25450,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CultRetreat/Scroll View/Viewport/Content/CultRetreatPage/RetreatBody/BodyText,localize,i2,,"Reach your physical limits, and surpass them. Ever look at old photos and think, I miss when I was that skinny? You will not only return to your old body, but you will sculpt a better body. Attend workout classes that go beyond fitness these sessions won t be easy, but they will teach you to unlock your inner resilience.","<b>Reach your physical limits, and surpass them</b>. Ever look at old photos and think, “I miss when I was that skinny?” You will not only return to your old body, but you will sculpt a better body. Attend workout classes that go beyond fitness — these sessions won’t be easy, but they will teach you to unlock your inner resilience.",<b>挑战身体的极限，再超越它</b>。你有没有看着旧照片想过，“真怀念自己那么瘦的时候”？你不仅能重拾往日的身材，更能塑造出比从前更美的体态。我们的锻炼课程远不止健身那么简单。过程绝不轻松，但每一堂课都能教你发掘内心深处的韧性。
 level4:25451,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/5StarReddit/5StarIsRadiantPath3/ScrollParentNew/NewScroll View/Viewport/Content/5StarCult (1)/GameObject/Banner/SearchBar/SearchBarTwo/RadiantPathtext,handoff,keep,217,,RadiantPath,
 level4:25452,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/ImageTweet9/GameObject/Username,handoff,text,268,,"@melaniegreen · March 30, 2025",@melaniegreen · 2025年3月30日
@@ -8389,8 +8389,8 @@ level4:25559,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 level4:25560,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Blog/Blog/AboutPage/IntroText,localize,i2,,"HI!!!! if u found this ur a kool kat hehe its lily and i listen to music and smetimes i even sleep(do i really???). this is where you can learn more about my life and what i like!! if you like what you see, you can follow :) if you dont lie what you see, go away because i don t like you.","<color=""blue"">HI!!!! if u found this ur a kool kat hehe
 its lily and i listen to music and s<sprite name=""party"">metimes i even sleep(do i really???). this is where you can learn more about my life and what i like!!
 if you like what you see, you can follow :) if you dont li<sprite name=""watermelon"">e what you see, go away because i don’t like you.","<color=""blue"">嗨！！！！能找到这里的你很酷嘛嘿嘿
-我是 Lily，平时听听歌，偶尔（s<sprite name=""party"">metimes）还睡个觉（我真的有睡过吗？？？）。在这儿可以多了解一下我的生活，还有我喜欢的东西！！
-看得开心就关注我吧 :) 要是不喜欢（li<sprite name=""watermelon"">e）就走开，反正我也不喜欢你。"
+我是 Lily，平时<sprite name=""party"">听歌，偶尔还睡个觉（我真的有睡过吗？？？）。在这儿可以多了解一下我的生活，还有我<sprite name=""alien"">喜欢的东西！！
+看得开心就关注我吧 :) 要是不喜欢就走开，反正我也不喜欢你。"
 level4:25561,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/RadiantPathTweet Variant/Icons/RTNum,handoff,keep,86,,5,
 level4:25562,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CalabasasChronicle/About/White/Homebutton/THE CALABASAS CHRONICLE,handoff,text,203,,"<size=78%>THE CALABASAS
 <size=100%>CHRONICLE",卡拉巴萨斯纪事报
@@ -8832,7 +8832,7 @@ level4:25808,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 level4:25809,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CultAbout/Scroll View/Viewport/Content/CultAboutPage/TopOfPage/Buttons/HomeButton/Text (TMP),localize,i2,236,HOME,HOME,首页
 level4:25810,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/ImageTweet/GameObject/GameObject/Name,handoff,text,335,,The Radiant Path,光明之路
 level4:25811,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/TikTok/Loopster/IrisVideo2/Black/IrisCaption/likes&comments/likecount,handoff,keep,832,,501,
-level4:25812,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Upgig/RetreatCoordinator Posting/ScrollParentNew Variant/NewScroll View/Viewport/Content/white/Whiterectangle/information,handoff,text,831,,"Calabasas, CA | 1 month ago | 100+ applications",加州 Calabasas | 1 个月前 | 已有 100 多人申请
+level4:25812,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Upgig/RetreatCoordinator Posting/ScrollParentNew Variant/NewScroll View/Viewport/Content/white/Whiterectangle/information,handoff,text,831,,"Calabasas, CA | 1 month ago | 100+ applications",加州卡拉巴萨斯 | 1 个月前 | 100 多人申请
 level4:25813,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/5StarReddit/5StarVentPage/5StarVEnt/ScrollParentNew/NewScroll View/Viewport/Content/5StarVent/PostTwo/GameObject/Name,handoff,text,830,,"<b>lanalovesicecream</b><color=""grey""> | 1 hr. ago","<b>lanalovesicecream</b><color=""grey""> | 1 小时前"
 level4:25814,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/TikTok/Loopster/Home/Black/Title,handoff,text,829,,Discover <color=#F27A3C>what’s<color=#4DCBE6> possible.,探索<color=#F27A3C>无限<color=#4DCBE6>可能。
 level4:25815,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/Melanieprofile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet7 (14)/GameObject/Username,handoff,text,828,,"@melanielove19 · February 20, 2025",@melanielove19 · 2025年2月20日
@@ -8924,13 +8924,13 @@ RE not having a bf, maybe it sounds really dumb and stuff but i still believe in
 
 am i along in thinking this?","大家做好心理准备啊啊啊，我现在真是气死了 -_-
 
-soo<sprite name=""party"">ooo 就是说呢，我的初吻还在。我知道好多人可能觉得这事挺丢人的。我跟中文课上的一个男生聊天，不知怎么就聊到了谈恋爱。我说我没交过男朋友，初吻也还在。他居然来了一句，“你怎么到现在都没跟人接过吻啊？真没亲过？一次都没？你没事吧？” 
+就是说呢，我的初吻还在。我知道好多人可能觉得这事挺丢人的。我跟中文课上的一个男生聊天，不知怎么就聊到了谈恋<sprite name=""party"">。我说我没交过男朋友，初吻也还在。他居然来了一句，“你怎么到现在都没跟人接过吻啊？真没亲过？一次都没？你没事吧？” 
 
-我知道不该把他的话放在心上，可我就是在意。我还装得特轻松，说“就是还没碰到喜欢的人嘛”，但（<sprite name=""alien"">ut）不瞒你们说，我当时浑身的刺都竖起来了。就因为没亲过谁，也没被谁亲过，难道我就有毛病吗？
+我知道不该把他的话放在心上，可我就是在意。我还装得特轻松，说“就是还没碰到喜欢的人嘛”，但不瞒你们说，我当时浑身的刺都竖起来了。就因为没亲过谁，也没被谁亲过，难道我就有毛病吗？
 
 我就在想，这些破规矩怎么在咱们眼里就这么要紧呢。15 岁就该有过初吻，16 岁就该有过第一次，不然你就是个失败者。凭什么啊？其实好多“这个年纪该干的事”我都没干过，像开派对啊、偷偷溜出去玩啊、跟男生乱搞啊。喝醉什么的我倒是没啥兴趣（别人喜欢也没关系啦），可有时候我也会想，我是不是错过了什么？难道我这样的青春就不算“真正的”青春吗？ 
 
-说回没男朋友这事，听起来可能有点傻，可我还是相信浪漫的呀。(^_^) 我好想把初吻（first <sprite name=""watermelon"">iss）留给一个我真心喜欢的人，不想在什么派对上随随便便就没了。也许是跟 a***（打个码，万一他找到这个博客，看到自己名字就糟了嘿嘿）
+说回没男朋友这事，听起来可能有点傻，可我还是相信浪漫的呀。(^_^) 我好想把初吻留给一个我真心喜欢的人，不想在什么派对上随随便便就没了。也许是跟 a***（打个码，万一他找到这个博客，看到自己名字就糟了嘿嘿）
 
 就我一个人这么想吗？"
 level4:25852,Main Camera/DuplicateTaskbarCanvas/SystemTray/TaskbarClock/TimeLabel,handoff,keep,797,,3:42 PM,
@@ -8994,10 +8994,10 @@ level4:25898,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 
 
 my fav book is kite runner and my favorite artist is the shins <3
-check out mah blog!! <color=#0025DB><u><link=""https://lilysworldxd.com"">https://lilysworldxd.com</link></u>","嗨呀呀呀 ^_^! 我是 Lily，也叫勺子搭档（spoon buddy 是我跟 Iris 之间的梗，看不懂的话就抱歉啦）！！我超爱写东西、吃芒果味冻酸奶，还有跟朋友们一起玩
+check out mah blog!! <color=#0025DB><u><link=""https://lilysworldxd.com"">https://lilysworldxd.com</link></u>","嗨呀呀呀 ^_^! 我是 Lily，也叫勺子搭档（我跟 Iris 之间的梗，看不懂的话就抱歉啦）！！我超爱写东西、吃芒果味冻酸奶，还有跟朋友们一起玩
 
 
-我最喜欢的书是《追风筝的人》（kite runner），最喜欢的乐队是 The Shins <3
+我最爱的书是《追风筝的人》，最喜欢的乐队是 The Shins <3
 来看看我的博客吧！！ <color=#0025DB><u><link=""https://lilysworldxd.com"">https://lilysworldxd.com</link></u>"
 level4:25899,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/Melanieprofile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/ImageTweet3/GameObject/Icons/CommentNum,handoff,keep,241,,10,
 level4:25900,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/AmIUgly/Panel/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/ToDelete/BackSoonText,localize,i2,,We'll be back soon!,We'll be back soon!,我们很快就回来！
@@ -9159,7 +9159,7 @@ Iris has started a nonprofit The Lily Foundation that offers peer support for te
 
 “收到 Lily 旧账号发来的消息时，我还以为是谁在恶作剧，”Iris 说，“后来才知道，有个陌生人偶然找到了她以前的笔记本电脑。”在这位匿名人士的帮助下，Iris 翻遍了 Lily 年少时那台电脑里的资料，揭开了光明之路令人震惊的内幕。他们疯狂追求外貌之美，实施金融诈骗，滥用药物，还会残酷惩罚不服从的成员。遗憾的是，Iris 最终查明，Lily 在未经本人同意的情况下接受了鼻整形手术，术后因未得到应有的医疗照护而死亡。检方尚未决定以一级谋杀罪还是二级谋杀罪提起公诉。
 
-警方已查封光明之路位于俄亥俄州（Ohio）的公社。此前，数十名成员在此居住，专职传播 Evelyn 的教义。记者联系到曾在公社生活的前成员 Crystal。她说：“朋友起初劝我加入光明之路时，我以为这是个骗局……可不知不觉间，我每天都要花好几个小时践行 Evelyn 的教诲。为了参加他们的静修营，我甚至动用了退休积蓄。就在那次静修营里，我收到了搬进公社的邀请。Evelyn 能看出我的潜力，我深感荣幸，就抓住了这次机会。”
+警方已查封光明之路位于俄亥俄州的公社。此前，数十名成员在此居住，专职传播 Evelyn 的教义。记者联系到曾在公社生活的前成员 Crystal。她说：“朋友起初劝我加入光明之路时，我以为这是个骗局……可不知不觉间，我每天都要花好几个小时践行 Evelyn 的教诲。为了参加他们的静修营，我甚至动用了退休积蓄。就在那次静修营里，我收到了搬进公社的邀请。Evelyn 能看出我的潜力，我深感荣幸，就抓住了这次机会。”
 
 Crystal 原以为公社的生活光鲜美好，能抚平心里的创伤。现实却是，成员们挤在狭小的宿舍里，每天干上好几个小时的体力活，分到的食物只够勉强填饱肚子。谁敢流露出不满，就会被送进惩戒室，直到尊奉 Evelyn 为神圣领袖，才获准离开。他们生活中的每分每秒都由 Evelyn 支配。Crystal 虽已察觉事情很不对劲，却不愿承认自己把几千美元花在了一场骗局上。“我不停地告诉自己，要相信 Evelyn 为我安排的每一步。到最后，我被彻底洗了脑，连什么是真的、什么是假的都分不清了。”
 
@@ -9229,9 +9229,9 @@ level4:25994,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 
 i’m just a girl who lives with her mom in a boring ol town. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So li<sprite name=""watermelon"">e, basically immortality ;)
 
-","可能有人想问，“Lily，你为什么要开博客呀？”今天就来回答这个问题！(>.<) 我做梦都想当作家，写博客正好能练练怎么写些轻松随意的东西。我写的故事只有 Iris 看过，她老求我也给别人看看。于是就有了 lily's world XD！
+","可能有人想问，“Lily，你为什么要开博客呀？”亲<sprite name=""party"">的读者们，今天就来回答这个问题！(>.<) 我<sprite name=""alien"">大的梦想就是当作家、出<sprite name=""watermelon"">，写博客正好能练练怎么写些轻松随意的东西。我写的故事只有 Iris 看过，她老求我也给别人看看。于是就有了 lily's world XD！
 
-我不过是个跟妈妈住在无聊小镇上的普通女孩。可一动笔，我就能当女巫，念个咒语拯救世界，也能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我能讲故事，逗读者开心，勾起他们的好奇心，让他们觉得自己没那么孤单。我能创造一个又一个世界，就算我死了，它们也会一直活下去。这就像（li<sprite name=""watermelon"">e）……差不多就是永生了嘛 ;)
+我不过是个跟妈妈住在无聊小镇上的普通女孩。可一动笔，我就能当女巫，念个咒语拯救世界，也能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我能讲故事，逗读者开心，勾起他们的好奇心，让他们觉得自己没那么孤单。我能创造一个又一个世界，就算我死了，它们也会一直活下去。这就像……差不多就是永生了嘛 ;)
 
 "
 level4:25995,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/5StarReddit/5StarHome/ScrollParentNew/NewScroll View/Viewport/Content/5StarBeauty/GameObject/Banner/SearchBar/VentText,handoff,text,204,,Vent,吐槽
@@ -9511,13 +9511,13 @@ RE not having a bf, maybe it sounds really dumb and stuff but i still believe in
 
 am i along in thinking this?","大家做好心理准备啊啊啊，我现在真是气死了 -_-
 
-soo<sprite name=""party"">ooo 就是说呢，我的初吻还在。我知道好多人可能觉得这事挺丢人的。我跟中文课上的一个男生聊天，不知怎么就聊到了谈恋爱。我说我没交过男朋友，初吻也还在。他居然来了一句，“你怎么到现在都没跟人接过吻啊？真没亲过？一次都没？你没事吧？” 
+就是说呢，我的初吻还在。我知道好多人可能觉得这事挺丢人的。我跟中文课上的一个男生聊天，不知怎么就聊到了谈恋<sprite name=""party"">。我说我没交过男朋友，初吻也还在。他居然来了一句，“你怎么到现在都没跟人接过吻啊？真没亲过？一次都没？你没事吧？” 
 
-我知道不该把他的话放在心上，可我就是在意。我还装得特轻松，说“就是还没碰到喜欢的人嘛”，但（<sprite name=""alien"">ut）不瞒你们说，我当时浑身的刺都竖起来了。就因为没亲过谁，也没被谁亲过，难道我就有毛病吗？
+我知道不该把他的话放在心上，可我就是在意。我还装得特轻松，说“就是还没碰到喜欢的人嘛”，但不瞒你们说，我当时浑身的刺都竖起来了。就因为没亲过谁，也没被谁亲过，难道我就有毛病吗？
 
 我就在想，这些破规矩怎么在咱们眼里就这么要紧呢。15 岁就该有过初吻，16 岁就该有过第一次，不然你就是个失败者。凭什么啊？其实好多“这个年纪该干的事”我都没干过，像开派对啊、偷偷溜出去玩啊、跟男生乱搞啊。喝醉什么的我倒是没啥兴趣（别人喜欢也没关系啦），可有时候我也会想，我是不是错过了什么？难道我这样的青春就不算“真正的”青春吗？ 
 
-说回没男朋友这事，听起来可能有点傻，可我还是相信浪漫的呀。(^_^) 我好想把初吻（first <sprite name=""watermelon"">iss）留给一个我真心喜欢的人，不想在什么派对上随随便便就没了。也许是跟 a***（打个码，万一他找到这个博客，看到自己名字就糟了嘿嘿）
+说回没男朋友这事，听起来可能有点傻，可我还是相信浪漫的呀。(^_^) 我好想把初吻留给一个我真心喜欢的人，不想在什么派对上随随便便就没了。也许是跟 a***（打个码，万一他找到这个博客，看到自己名字就糟了嘿嘿）
 
 就我一个人这么想吗？"
 level4:26145,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/VoiceTweet/Icons/CommentNum,handoff,keep,151,,4,
@@ -9727,10 +9727,10 @@ level4:26279,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 
 
 my fav book is kite runner and my favorite artist is the shins <3
-check out mah blog!! <color=#0025DB><u><link=""https://lilysworldxd.com"">https://lilysworldxd.com</link></u>","嗨呀呀呀 ^_^! 我是 Lily，也叫勺子搭档（spoon buddy 是我跟 Iris 之间的梗，看不懂的话就抱歉啦）！！我超爱写东西、吃芒果味冻酸奶，还有跟朋友们一起玩
+check out mah blog!! <color=#0025DB><u><link=""https://lilysworldxd.com"">https://lilysworldxd.com</link></u>","嗨呀呀呀 ^_^! 我是 Lily，也叫勺子搭档（我跟 Iris 之间的梗，看不懂的话就抱歉啦）！！我超爱写东西、吃芒果味冻酸奶，还有跟朋友们一起玩
 
 
-我最喜欢的书是《追风筝的人》（kite runner），最喜欢的乐队是 The Shins <3
+我最爱的书是《追风筝的人》，最喜欢的乐队是 The Shins <3
 来看看我的博客吧！！ <color=#0025DB><u><link=""https://lilysworldxd.com"">https://lilysworldxd.com</link></u>"
 level4:26280,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet7 (18)/GameObject/Name,handoff,keep,182,,Melanie Green,
 level4:26281,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/SecretChatVariant/UnlockedSecretChat/Fin/Scroll View/Viewport/Content/DontWant/Date,localize,i2,,"JAN 19, 2004","JAN 19, 2004",2004年1月19日
@@ -9766,14 +9766,14 @@ level4:26311,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 level4:26312,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/Melanieprofile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/VoiceTweet (1)/GameObject/Name,handoff,keep,182,,Melanie Green,
 level4:26313,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CalabasasChronicle/About/White/Text (TMP),handoff,text,682,,"Since 1917, The Calabasas Chronicle has covered local news, events, and topics. The paper is currently published online and in print issues.
 
-Around 4,000 copies of each print issue are distributed at dozens of locations around Calabasas. Every reporter, writer, editor, and designer is a resident of Calabasas.","《卡拉巴萨斯纪事报》（The Calabasas Chronicle）自1917年创刊以来，一直关注本地新闻、活动和热点话题。目前同时发行网络版和纸质版。
+Around 4,000 copies of each print issue are distributed at dozens of locations around Calabasas. Every reporter, writer, editor, and designer is a resident of Calabasas.","《卡拉巴萨斯纪事报》自1917年创刊以来，一直关注本地新闻、活动和热点话题。目前同时发行网络版和纸质版。
 
 纸质版每期发行约4,000份，分发至卡拉巴萨斯各地数十个发行点。所有记者、撰稿人、编辑和设计师都住在卡拉巴萨斯。"
 level4:26314,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/LilyPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/LilyPalster (1)/TopOfPage/Palster,localize,i2,,palster,palster,palster
 level4:26315,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/Melanieprofile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet7 (15)/GameObject/Username,handoff,text,684,,"@melanielove19 · February 8, 2025",@melanielove19 · 2025年2月8日
 level4:26316,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/LifeAfterCults/LilySignUp/White/pink/InputField (TMP)/Text Area/Text (TMP),handoff,keep,655,,Lily Han,
 level4:26317,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/ImageTweet8/GameObject/Username,handoff,text,394,,"@melaniegreen · April 24, 2025",@melaniegreen · 2025年4月24日
-level4:26318,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/UnlockedPW/InputEmailText,handoff,text,1095,,"Your password is ""beautyispain""",你的密码是“beautyispain”
+level4:26318,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/UnlockedPW/InputEmailText,handoff,text,1095,,"Your password is ""beautyispain""",你的密码是“美即是痛”
 level4:26319,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/AlexPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/Alex Palster (1)/AlexsProfile/WebWatchAd/ParentalControlstext,localize,i2,,Parental Controls Made Discreet,"Parental Controls
 Made <color=#FF00ED>Discreet",家长监控<color=#FF00ED>不露痕迹
 level4:26320,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/AmIUgly/Quiz/AloneEnding/Restart Button/Text (TMP),handoff,text,123,,Restart,重新开始
@@ -9865,9 +9865,9 @@ level4:26374,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 
 i’m just a girl who lives with her mom in a boring ol town. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So li<sprite name=""watermelon"">e, basically immortality ;)
 
-","可能有人想问，“Lily，你为什么要开博客呀？”今天就来回答这个问题！(>.<) 我做梦都想当作家，写博客正好能练练怎么写些轻松随意的东西。我写的故事只有 Iris 看过，她老求我也给别人看看。于是就有了 lily's world XD！
+","可能有人想问，“Lily，你为什么要开博客呀？”亲<sprite name=""party"">的读者们，今天就来回答这个问题！(>.<) 我<sprite name=""alien"">大的梦想就是当作家、出<sprite name=""watermelon"">，写博客正好能练练怎么写些轻松随意的东西。我写的故事只有 Iris 看过，她老求我也给别人看看。于是就有了 lily's world XD！
 
-我不过是个跟妈妈住在无聊小镇上的普通女孩。可一动笔，我就能当女巫，念个咒语拯救世界，也能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我能讲故事，逗读者开心，勾起他们的好奇心，让他们觉得自己没那么孤单。我能创造一个又一个世界，就算我死了，它们也会一直活下去。这就像（li<sprite name=""watermelon"">e）……差不多就是永生了嘛 ;)
+我不过是个跟妈妈住在无聊小镇上的普通女孩。可一动笔，我就能当女巫，念个咒语拯救世界，也能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我能讲故事，逗读者开心，勾起他们的好奇心，让他们觉得自己没那么孤单。我能创造一个又一个世界，就算我死了，它们也会一直活下去。这就像……差不多就是永生了嘛 ;)
 
 "
 level4:26375,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet/TweetText,handoff,text,621,,"you know those feelings you can’t quite name? I found a word for one of those! sonder is the realization that every person you see has a life just as complex as your own, with their own dreams, insecurities, and stories.",有些感觉，明明有，却怎么也说不上来，你懂吧？我找到一个词，刚好能形容其中一种！sonder，就是你突然意识到，眼前每一个人都过着和你一样复杂的人生，有自己的梦想、不安，还有自己的故事。
@@ -10069,7 +10069,7 @@ level4:26454,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 level4:26455,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Blog 1/Blog/PostsPage/ScrollParent/Scroll View/Viewport/Content/GameObject/BlogBanner/HomeButton/Home,localize,i2,205,home,home,首页
 level4:26456,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/BusinessEntitySearch/HolisticLiving/Cream/Text (TMP),handoff,keep,519,,Holistic Living,
 level4:26457,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/IrisPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/IrisPalster (1)/IrisProfile/BioPanel/Iris,localize,i2,1167,IRIS,IRIS,IRIS
-level4:26458,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/UnlockedPWLily/InputEmailText,handoff,text,1106,,"Your password is ""comefindme123""",你的密码是“comefindme123”
+level4:26458,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CultWhitmoreForgotPW/Scroll View/Viewport/Content/CultMembersPage/UnlockedPWLily/InputEmailText,handoff,text,1106,,"Your password is ""comefindme123""",你的密码是“来找我123”
 level4:26459,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/AlexPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/Alex Palster (1)/AlexsProfile/WebWatchAd/Web,localize,i2,1009,Web Watch,Web Watch,Web Watch
 level4:26460,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/IrisPortfolio/Home/ScrollParentNew Variant/NewScroll View/Viewport/Content/OffWhite/GameObject/Myrecentworktext,handoff,text,710,,My recent work,近期作品
 level4:26461,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/AmIUgly/Quiz/BFFEnding/BFFtext,handoff,text,669,,"You’re birds of a feather, partners in crime, and thick as thieves! You and your bestie have a special bond. She’s truly your BFFL (Best friend for life)!",你们俩兴趣相投，连捣蛋都要一起，好得跟一个人似的！你和闺蜜之间的这份默契，别人可比不了。她绝对是你的 BFFL（一辈子最好的朋友）！
@@ -10090,9 +10090,9 @@ level4:26475,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 ",完成
 level4:26476,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post1/PostText,disabled,i2,,"HELLO PEEPS! i m lily, and this is my first blog post! on here, i ll be posting my fav music, pictures of me, and my thoughts on random life things. I m gonna look back on this when im older and see how much i ve changed (hello future lily! hope ur rich and famous) i like going on the computer, playing games, dwnloading music off lemonwire, reading yeah that's pretty much it lolz","HELLO PEEPS! i’m lily, and this is my first blog post! on here, i’ll be posting my fav music, pictures of me, and my thoughts on random life things. I’m gonna look back on this when im older and see how much i’ve changed (hello future lily! hope ur rich and famous) 
 
-i like going on the computer, playing games, d<sprite name=""party"">wnloading music off lemonwire, reading…yeah that's pretty much it lolz","大家好哇！我是 Lily，这是我的第一篇博文！以后我会在这里贴我最喜欢的音乐、自己的照片，再随便写写生活里的各种小事和感想。等我长大了要翻回来看看，到底变了多少（嗨，未来的 Lily！希望你已经又有钱又有名啦） 
+i like going on the computer, playing games, d<sprite name=""party"">wnloading music off lemonwire, reading…yeah that's pretty much it lolz","大家好哇！我是 Lily，这是我的第一篇博文！以后我会在这里贴我<sprite name=""alien"">喜欢的音乐、自己的照片，再随便写写生活里的各种小事和感想。等我长大了要翻回来看看，到底变了多少（嗨，未来的 Lily！希望你已经又有钱又有名啦） 
 
-我喜欢玩电脑、打游戏、上 lemonwire 下歌（d<sprite name=""party"">wnloading）、看书……嗯，好像就这些了哈哈"
+我<sprite name=""party"">玩电脑、打游戏、上 lemonwire 下歌、看<sprite name=""watermelon"">……嗯，好像就这些了哈哈"
 level4:26477,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/5StarReddit/5StarRadiantPath1/ScrollParentNew/NewScroll View/Viewport/Content/5StarBeauty/GameObject/Banner/Logo/Text (TMP),handoff,keep,381,,5star,
 level4:26478,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet (3)/GameObject/Icons/CommentNum,handoff,keep,215,,21,
 level4:26479,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/AmIUgly/Crush/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/description,handoff,text,679,,"We know how nerve wracking it can be wondering if your crush likes you back. To help you navigate this tricky situation, we made a guide so you can determine if he likes you back! The more of these you notice, the more he likes you.",暗恋一个人，猜不透他喜不喜欢你，心里有多忐忑，我们都懂。所以我们准备了这份指南，帮你看出他是不是也喜欢你！下面这些迹象，中了越多条，就说明他越喜欢你。
@@ -10305,7 +10305,7 @@ level4:26603,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 welcome to my happy place :) i like singing, reading, and my cat, and i HATE sch<sprite name=""party"">ol!!!
 
 if you know me irl pls go away xD "," ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ 
-欢迎来到我的快乐小天地 :) 我喜欢唱歌，喜欢看书，喜欢我家猫，最最最讨厌的就是上学（sch<sprite name=""party"">ol）！！！
+欢迎来到我的快乐小天地 :) 我<sprite name=""party"">唱歌，<sprite name=""party"">看<sprite name=""watermelon"">，<sprite name=""party"">我家猫，<sprite name=""alien""><sprite name=""alien""><sprite name=""alien"">讨厌的就是上学！！！
 
 现实里认识我的话，拜托你快走开 xD "
 level4:26604,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet (10)/Icons/CommentNum,handoff,keep,229,,13,
@@ -10408,7 +10408,7 @@ level4:26678,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 level4:26679,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet/Icons/CommentNum,handoff,keep,547,,11,
 level4:26680,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/TopOfPage/Palster,localize,i2,,palster,palster,palster
 level4:26681,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/AnswersText,localize,i2,,Answers (3),Answers (3),回答（3）
-level4:26682,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Upgig/HolisticLivingPage/ScrollParentNew Variant/NewScroll View/Viewport/Content/white/holisticliving/information,handoff,text,571,,"Wellness | Calabasas, CA | <10 employees",身心健康 | 加州 Calabasas | 员工 <10 人
+level4:26682,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Upgig/HolisticLivingPage/ScrollParentNew Variant/NewScroll View/Viewport/Content/white/holisticliving/information,handoff,text,571,,"Wellness | Calabasas, CA | <10 employees",身心健康 | 加州卡拉巴萨斯 | 员工 <10 人
 level4:26683,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/IrisNewsletter (1)/PostOne/White/ScrollParent/Scroll View/Viewport/Content/GameObject/PostText/PostTExt (1),handoff,text,572,,"Recently, I’ve been thinking a lot about rage. I don’t express it very much. If you were to ask the vast majority of my co-workers, they would describe me as this: nice. Inoffensive. Easy to work with. “Iris, angry? Never.” But the truth is, I actually have a lot of anger inside me that I keep a secret. Like when this co-worker said this to me, while I felt like telling him off, I actually walked away and cried in the bathroom.
 
 I was taught that rage was not productive. Because I want to be seen as a good person, I should always be reasonable. Calm. But when I look around me, the most successful people I know are absolutely outrageous. Not only that, I don’t think I have it in me anymore to be levelheaded.
@@ -10439,7 +10439,7 @@ level4:26702,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 level4:26704,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/VoiceTweet (1)/GameObject/Icons/CommentNum,handoff,keep,588,,33,
 level4:26705,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/LilyPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/LilyPalster (1)/LilysProfile/LilyPhotoGallery/DumplingGallery/DumplingPhotoButton/DumplingTextButton/Text (TMP),handoff,keep,587,,dumpling!,
 level4:26706,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet/Icons/CommentNum,handoff,keep,241,,10,
-level4:26707,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/ThrowBackArchive/TALWSecretDiary/SecretPage/GameObject/IntroText,localize,i2,,My favorite,"My favorite <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">","我最喜欢的 <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">"
+level4:26707,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/ThrowBackArchive/TALWSecretDiary/SecretPage/GameObject/IntroText,localize,i2,,My favorite,"My favorite <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">","我<sprite name=""alien""><sprite name=""party"">的<sprite name=""watermelon"">"
 level4:26708,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/PhoneCall/CallNow/PhoneCallHome/Gradient/Bottom/Text (TMP) (1),handoff,keep,586,,© CallNow,
 level4:26709,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/AmIUgly/Panel/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/Profile4/ThumbsUpDown/5,handoff,keep,109,,2,
 level4:26710,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CultRetreat/Scroll View/Viewport/Content/CultRetreatPage/RetreatFood/FoodText,localize,i2,,"Let s be real, you ve been consuming junk. At The Radiant Retreat, purify your body of its waste. With our personalized meal plans and exclusive superfoods, revitalize your strength and beauty to become the best you there is.","Let’s be real, you’ve been consuming junk. At The Radiant Retreat, <b>purify your body of its waste</b>. With our personalized meal plans and exclusive superfoods, revitalize your strength and beauty to become the best you there is.",说实话，你一直在往肚子里塞垃圾。来光明静修营，<b>彻底清除体内的废物</b>。我们为你量身定制膳食计划，搭配独家超级食物，让你重拾活力与美丽，成为最好的自己。
@@ -10451,7 +10451,7 @@ level4:26715,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 level4:26716,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/LifeAfterCults/LilyForum/White/pink/LilyPanel1/Text (TMP),handoff,keep,424,,lotus23,
 level4:26717,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet/GameObject/Icons/RTNum,handoff,keep,129,,1,
 level4:26718,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FindRealPeople/Eddie/White/ScrollParentNew Variant/NewScroll View/Viewport/Content/GameObject/Panel/GameObject/Employment/AlsoseenasText,handoff,text,195,,Education and employment,教育与工作经历
-level4:26719,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Blog 1/Blog/SecretPage/IntroText,localize,i2,,My favorite,"My favorite <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">","我最喜欢的 <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">"
+level4:26719,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Blog 1/Blog/SecretPage/IntroText,localize,i2,,My favorite,"My favorite <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">","我<sprite name=""alien""><sprite name=""party"">的<sprite name=""watermelon"">"
 level4:26720,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet (4)/GameObject/Icons/RTNum,handoff,keep,124,,3,
 level4:26721,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/LifeAfterCults/About/White/Forum button/Text (TMP),handoff,text,413,,FORUM,论坛
 level4:26722,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/LilyPic/ShareScreen/description,handoff,text,1042,,This action cannot be undone. ,此操作无法撤销。
@@ -10555,13 +10555,13 @@ we’ve been friends since 6th grade when our moms met at our community pool. ev
 Story time: when iris and I were in 7th grade, we were fighting with balloon swords, but her mom kept getting mad at us for popping the balloons. i had the idea of battling with spoons instead! we couldn’t decide who was the winner (it was me) so we decided to fight on the same side from now on and be spoon <sprite name=""alien"">uddies – that’s why we call each other that.
 
 recently we made time capsules to open when we’re adults! chec<sprite name=""watermelon"">  it out!
-","嗨呀呀呀，我的小博客！今天想跟大家说说我最好的朋友 Iris。以后好多篇博文里都会有她，得先好好介绍一下才行
+","嗨呀呀呀，我的小博客！今天想跟大家说说我<sprite name=""alien"">好的朋友 Iris。以后好多篇博文里都会有她，得先好好介绍一下才行
 
-六年级那年，我们的妈妈在小区泳池认识了，我俩就成了朋友。从那天起，我们每天都聊天。Iris 总能逗我笑，人也聪明得不得了（虽然成绩还有待提高哈哈哈）。她画画天下第一！！真想快点在画廊里看到她的作品呀 ;) 我俩还超爱一起解谜。说真的，要是没了她我都不知道怎么办。除了她，我跟谁待久了都会烦哈哈。Iris 你要是看到这篇，我爱你啊啊啊，一辈子的勺子搭档，spoons buddies 4 lyfe
+六年级那年，我们的妈妈在小区泳池认识了，我俩就成了朋友。从那天起，我们每天都聊天。Iris 总能逗我笑，人也聪明得不得了（虽然成绩还有待提高哈哈哈）。她画画天下第一！！真想快点在画廊里看到她的作品呀 ;) 我俩还超爱一起解谜。说真的，要是没了她我都不知道怎么办。除了她，我跟谁待久了都会烦哈哈。Iris 你要是看到这篇，我<sprite name=""party"">你啊啊啊，一辈子的勺子搭档
 
-来讲个故事吧。七年级的时候，我和 Iris 拿气球做的剑比武，气球一爆，她妈妈就冲我们发火。我灵机一动，干脆改用勺子打！可我俩谁也不服谁，都说自己赢了（明明是我赢了），最后决定从今往后并肩作战，当一对勺子搭档（spoon <sprite name=""alien"">uddies）。所以我们才这么叫对方。
+来讲个故事吧。七年级的时候，我和 Iris 拿气球做的剑比武，气球一爆，她妈妈就冲我们发火。我灵机一动，干脆改用勺子打！可我俩谁也不服谁，都说自己赢了（明明是我赢了），最后决定从今往后并肩作战，当一对勺子搭档。所以我们才这么叫对方。
 
-最近我们还做了时间胶囊，约好长大了再打开！快来看看，chec<sprite name=""watermelon"">  it out！
+最近我们还做了时间胶囊，约好长大了再打开！快来看看吧！
 "
 level4:26778,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/ImageTweet7/GameObject/TweetText,handoff,text,591,,"i probably shouldn’t do this lol but i gotta protect my girls. stay away from this man. he'll shower you with gifts, and then stand you up multiple times. god i love dating so much!",我发这个可能不太好哈哈，但得给姐妹们提个醒。离这男的远点。他会先送你一大堆礼物，再一次又一次放你鸽子。天哪我可真是太爱约会了！
 level4:26779,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/Melanieprofile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet7 (19)/GameObject/Icons/LikeNum,handoff,keep,240,,15,
@@ -10580,9 +10580,9 @@ level4:26785,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 level4:26786,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/LilyGalleryFashion/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/LilyPalster (1)/Text (TMP),localize,i2,,Fashion,Fashion,时尚
 level4:26787,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Blog 1/Blog/PostsPage/ScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post1/PostText,localize,i2,,"HELLO PEEPS! i m lily, and this is my first blog post! on here, i ll be posting my fav music, pictures of me, and my thoughts on random life things. I m gonna look back on this when im older and see how much i ve changed (hello future lily! hope ur rich and famous) i like going on the computer, playing games, dwnloading music off lemonwire, reading yeah that's pretty much it lolz","HELLO PEEPS! i’m lily, and this is my first blog post! on here, i’ll be posting my fav music, pictures of me, and my thoughts on random life things. I’m gonna look back on this when im older and see how much i’ve changed (hello future lily! hope ur rich and famous) 
 
-i like going on the computer, playing games, d<sprite name=""party"">wnloading music off lemonwire, reading…yeah that's pretty much it lolz","大家好哇！我是 Lily，这是我的第一篇博文！以后我会在这里贴我最喜欢的音乐、自己的照片，再随便写写生活里的各种小事和感想。等我长大了要翻回来看看，到底变了多少（嗨，未来的 Lily！希望你已经又有钱又有名啦） 
+i like going on the computer, playing games, d<sprite name=""party"">wnloading music off lemonwire, reading…yeah that's pretty much it lolz","大家好哇！我是 Lily，这是我的第一篇博文！以后我会在这里贴我<sprite name=""alien"">喜欢的音乐、自己的照片，再随便写写生活里的各种小事和感想。等我长大了要翻回来看看，到底变了多少（嗨，未来的 Lily！希望你已经又有钱又有名啦） 
 
-我喜欢玩电脑、打游戏、上 lemonwire 下歌（d<sprite name=""party"">wnloading）、看书……嗯，好像就这些了哈哈"
+我<sprite name=""party"">玩电脑、打游戏、上 lemonwire 下歌、看<sprite name=""watermelon"">……嗯，好像就这些了哈哈"
 level4:26788,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/LifeAfterCults/ForumLogin/White/Panel/logintext (1),handoff,i2,431,,Login,登录
 level4:26789,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/LilyQuiz/Quiz/QuizItself/incorrecttext,handoff,text,1034,,Incorrect answer.,答案错误。
 level4:26790,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet (9)/TweetText,handoff,text,595,,been reflecting on some things lately and have been feeling a bit down. growing up is hard.,最近回想了些以前的事，心情有点低落。长大真难啊。
@@ -10618,7 +10618,7 @@ level4:26809,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 <b>Female, 16, Single</b>
 <b>Location</b>: Agoura Hills, California
 <b>Your URL</b>:
-http://palster.com/profiles/lilyh","“为你，千千万万遍。”——《追风筝的人》（The Kite Runner）
+http://palster.com/profiles/lilyh","“为你，千千万万遍。”——《追风筝的人》
 
 
 <b>女，16 岁，单身</b>
@@ -10681,7 +10681,7 @@ level4:26842,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 welcome to my happy place :) i like singing, reading, and my cat, and i HATE sch<sprite name=""party"">ol!!!
 
 if you know me irl pls go away xD "," ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ 
-欢迎来到我的快乐小天地 :) 我喜欢唱歌，喜欢看书，喜欢我家猫，最最最讨厌的就是上学（sch<sprite name=""party"">ol）！！！
+欢迎来到我的快乐小天地 :) 我<sprite name=""party"">唱歌，<sprite name=""party"">看<sprite name=""watermelon"">，<sprite name=""party"">我家猫，<sprite name=""alien""><sprite name=""alien""><sprite name=""alien"">讨厌的就是上学！！！
 
 现实里认识我的话，拜托你快走开 xD "
 level4:26843,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/AmIUgly/Horoscopes/Capricorn/Backbutton/Text (TMP),handoff,i2,55,,Back,返回
@@ -10692,7 +10692,7 @@ level4:26845,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 <b>Female, 16, Single</b>
 <b>Location</b>: Agoura Hills, California
 <b>Your URL</b>:
-http://palster.com/profiles/lilyh","“为你，千千万万遍。”——《追风筝的人》（The Kite Runner）
+http://palster.com/profiles/lilyh","“为你，千千万万遍。”——《追风筝的人》
 
 
 <b>女，16 岁，单身</b>
@@ -11020,8 +11020,8 @@ level4:27003,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 level4:27004,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/ThrowBackArchive/TALWAboutMe/ScrollParent (1)/Scroll View/Viewport/Content/AboutPage/IntroText,localize,text,65,"HI!!!! if u found this ur a kool kat hehe its lily and i listen to music and smetimes i even sleep(do i really???). this is where you can learn more about my life and what i like!! if you like what you see, you can follow :) if you dont lie what you see, go away because i don t like you.","<color=""blue"">HI!!!! if u found this ur cool
 its lily and i listen to music and s<sprite name=""party"">metimes i even sleep(do i really???). this is where you can learn more about my life and what i like!!
 if you like what you see, you can follow :) if you dont li<sprite name=""watermelon"">e what you see, go away because i don’t like you.","<color=""blue"">嗨！！！！能找到这儿，算你酷
-我是 Lily，我平时听听歌，偶尔（s<sprite name=""party"">metimes）甚至还睡个觉（我真睡过吗？？？）。想知道我平时都干些什么、喜欢些什么，看这里就对啦！！
-喜欢这里的话可以点个关注哦 :) 要是不喜欢（li<sprite name=""watermelon"">e），就走开吧，反正我也不喜欢你。"
+我是 Lily，我平时<sprite name=""party"">听歌，偶尔甚至还睡个觉（我真睡过吗？？？）。想知道我平时都干些什么、<sprite name=""alien"">喜欢什么，看这里就对啦！！
+喜欢这里的话可以点个关注哦 :) 要是不喜欢，就走开吧，反正我也不喜欢你。"
 level4:27005,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/AmIUgly/Quiz/AloneEnding/HomeButton/Text (TMP),handoff,text,197,,Home,首页
 level4:27006,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/VoiceTweet (2)/GameObject/Icons/LikeNum,handoff,keep,560,,75,
 level4:27007,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/MissingPeople/GetHelp/White/reachout,handoff,text,1140,,Reach out to the missing person’s social circle.,联系失踪者身边的人。
@@ -11193,13 +11193,13 @@ we’ve been friends since 6th grade when our moms met at our community pool. ev
 Story time: when iris and I were in 7th grade, we were fighting with balloon swords, but her mom kept getting mad at us for popping the balloons. i had the idea of battling with spoons instead! we couldn’t decide who was the winner (it was me) so we decided to fight on the same side from now on and be spoon <sprite name=""alien"">uddies – that’s why we call each other that.
 
 recently we made time capsules to open when we’re adults! chec<sprite name=""watermelon"">  it out!
-","嗨呀呀呀，我的小博客！今天想跟大家说说我最好的朋友 Iris。以后好多篇博文里都会有她，得先好好介绍一下才行
+","嗨呀呀呀，我的小博客！今天想跟大家说说我<sprite name=""alien"">好的朋友 Iris。以后好多篇博文里都会有她，得先好好介绍一下才行
 
-六年级那年，我们的妈妈在小区泳池认识了，我俩就成了朋友。从那天起，我们每天都聊天。Iris 总能逗我笑，人也聪明得不得了（虽然成绩还有待提高哈哈哈）。她画画天下第一！！真想快点在画廊里看到她的作品呀 ;) 我俩还超爱一起解谜。说真的，要是没了她我都不知道怎么办。除了她，我跟谁待久了都会烦哈哈。Iris 你要是看到这篇，我爱你啊啊啊，一辈子的勺子搭档，spoons buddies 4 lyfe
+六年级那年，我们的妈妈在小区泳池认识了，我俩就成了朋友。从那天起，我们每天都聊天。Iris 总能逗我笑，人也聪明得不得了（虽然成绩还有待提高哈哈哈）。她画画天下第一！！真想快点在画廊里看到她的作品呀 ;) 我俩还超爱一起解谜。说真的，要是没了她我都不知道怎么办。除了她，我跟谁待久了都会烦哈哈。Iris 你要是看到这篇，我<sprite name=""party"">你啊啊啊，一辈子的勺子搭档
 
-来讲个故事吧。七年级的时候，我和 Iris 拿气球做的剑比武，气球一爆，她妈妈就冲我们发火。我灵机一动，干脆改用勺子打！可我俩谁也不服谁，都说自己赢了（明明是我赢了），最后决定从今往后并肩作战，当一对勺子搭档（spoon <sprite name=""alien"">uddies）。所以我们才这么叫对方。
+来讲个故事吧。七年级的时候，我和 Iris 拿气球做的剑比武，气球一爆，她妈妈就冲我们发火。我灵机一动，干脆改用勺子打！可我俩谁也不服谁，都说自己赢了（明明是我赢了），最后决定从今往后并肩作战，当一对勺子搭档。所以我们才这么叫对方。
 
-最近我们还做了时间胶囊，约好长大了再打开！快来看看，chec<sprite name=""watermelon"">  it out！
+最近我们还做了时间胶囊，约好长大了再打开！快来看看吧！
 "
 level4:27087,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/ImageTweet/GameObject/Name,handoff,keep,182,,Melanie Green,
 level4:27088,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet/Icons/LikeNum,handoff,keep,86,,5,
@@ -11210,9 +11210,9 @@ level4:27092,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 level4:27093,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/SimonPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SimonPalster/SimonProfile/BioPanel/SimonName,disabled,keep,78,ALEX,Simon,
 level4:27094,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Blog/Blog/PostsPage/ScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post1/PostText,localize,i2,,"HELLO PEEPS! i m lily, and this is my first blog post! on here, i ll be posting my fav music, pictures of me, and my thoughts on random life things. I m gonna look back on this when im older and see how much i ve changed (hello future lily! hope ur rich and famous) i like going on the computer, playing games, dwnloading music off lemonwire, reading yeah that's pretty much it lolz","HELLO PEEPS! i’m lily, and this is my first blog post! on here, i’ll be posting my fav music, pictures of me, and my thoughts on random life things. I’m gonna look back on this when im older and see how much i’ve changed (hello future lily! hope ur rich and famous) 
 
-i like going on the computer, playing games, d<sprite name=""party"">wnloading music off lemonwire, reading…yeah that's pretty much it lolz","大家好哇！我是 Lily，这是我的第一篇博文！以后我会在这里贴我最喜欢的音乐、自己的照片，再随便写写生活里的各种小事和感想。等我长大了要翻回来看看，到底变了多少（嗨，未来的 Lily！希望你已经又有钱又有名啦） 
+i like going on the computer, playing games, d<sprite name=""party"">wnloading music off lemonwire, reading…yeah that's pretty much it lolz","大家好哇！我是 Lily，这是我的第一篇博文！以后我会在这里贴我<sprite name=""alien"">喜欢的音乐、自己的照片，再随便写写生活里的各种小事和感想。等我长大了要翻回来看看，到底变了多少（嗨，未来的 Lily！希望你已经又有钱又有名啦） 
 
-我喜欢玩电脑、打游戏、上 lemonwire 下歌（d<sprite name=""party"">wnloading）、看书……嗯，好像就这些了哈哈"
+我<sprite name=""party"">玩电脑、打游戏、上 lemonwire 下歌、看<sprite name=""watermelon"">……嗯，好像就这些了哈哈"
 level4:27095,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/Melanieprofile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet7 (13)/GameObject/Icons/RTNum,handoff,keep,480,,34,
 level4:27096,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FindRealPeople/HomeFindPeople/White/Title,handoff,keep,479,,<color=#2F61A3>Find<color=#899EB9>Real<color=#B1C5DE>People,
 level4:27097,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/LilyGalleryDumpling/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/LilyPalster (1)/TopOfPage/Palster,localize,i2,,palster,palster,palster
@@ -11232,7 +11232,7 @@ level4:27110,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 level4:27111,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/Profile3/JennAnswerText,localize,i2,,your facial symmetry is off (your left eye is bigger than your right) which you can fix through surgery when you re 18. you are slim but your body could be toned more (focus on chest and ab exercises). you have nice full lips which you could accentuate through lipstick.,your facial symmetry is off (your left eye is bigger than your right) which you can fix through surgery when you’re 18. you are slim but your body could be toned more (focus on chest and ab exercises). you have nice full lips which you could accentuate through lipstick.,你的脸不太对称（左眼比右眼大），满 18 岁可以去做手术矫正。你挺瘦的，不过身上的肉还可以再练紧实点（重点练胸和腹部）。你的嘴唇很饱满，挺好看的，可以涂口红突出一下。
 level4:27112,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/Melanieprofile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet/Icons/CommentNum,handoff,keep,107,,7,
 level4:27113,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/Melanieprofile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet7 (17)/GameObject/Name,handoff,keep,182,,Melanie Green,
-level4:27114,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Blog/Blog/SecretPage/IntroText,localize,i2,,My favorite,"My favorite <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">","我最喜欢的 <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">"
+level4:27114,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Blog/Blog/SecretPage/IntroText,localize,i2,,My favorite,"My favorite <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">","我<sprite name=""alien""><sprite name=""party"">的<sprite name=""watermelon"">"
 level4:27115,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/SeraphineBlog/BlogPosts/ScrollParent/Scroll View/Viewport/Content/GameObject/Post3/end,handoff,text,499,,"Posted by <color=#002DE0><b>Evelyn Tan</b><color=""black""> on December 23, 2001
 ","由 <color=#002DE0><b>Evelyn Tan</b><color=""black""> 发布于 2001年12月23日"
 level4:27116,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Seekle/RadiantPath/white/5Star/5Starinfo,handoff,text,498,,"5Star | b/TheRadiantPath
@@ -11302,9 +11302,9 @@ level4:27167,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 level4:27168,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/VoiceTweet (2)/GameObject/Username,handoff,text,511,,"@melaniegreen · May 8, 2025",@melaniegreen · 2025年5月8日
 level4:27169,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/ThrowBackArchive/TALWPosts/ScrollParent/Scroll View/Viewport/Content/Posts/GameObject/PurplebG/Posts/Post3/PostText (2),disabled,text,59,"some of you might be wondering, lily, why did you start a blog? today, i will answer that! (>.<) my dream job is to be an author and a blog is a way for me to practice more casual writing. iris keeps begging me to show my stories to others since she s the only person who s read them. hence, i started lily s world XD! i m just a girl who lives with her mom in a boring ol town. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So lie, basically immortality )","some of you might be wondering, “lily, why did you start a blog?” today, i will answer that! my dream job is to be an author and a  <sprite name=""alien"">log is a way for me to practice more casual writing. hence, i started lily’s world XD!
 
-i'm so tired of living in my suburban town where nothing happens. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So li<sprite name=""watermelon"">e, basically immortality ;)","你们中间可能有人想问：“Lily，你为什么要开博客呀？”今天就来回答这个问题！我的梦想是当作家，写博客（<sprite name=""alien"">log）正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
+i'm so tired of living in my suburban town where nothing happens. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So li<sprite name=""watermelon"">e, basically immortality ;)","你们中间可能有人想问：“Lily，你为什么要开博客呀？”亲<sprite name=""party"">的读者们，今天就来回答这个问题！我<sprite name=""alien"">大的梦想就是当作家、出<sprite name=""watermelon"">，写博客正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
 
-我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单。我能创造出一个个世界，等我死了，它们还会活下去。所以嘛（So li<sprite name=""watermelon"">e），四舍五入我也算长生不老了吧 ;)"
+我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单。我能创造出一个个世界，等我死了，它们还会活下去。所以嘛，四舍五入我也算长生不老了吧 ;)"
 level4:27170,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet7 (14)/GameObject/TweetText,handoff,text,228,,"after enough bullying from my friends, i have made an account on a dating app. wish me luck.",在朋友们的百般威逼下，我终于在交友软件上注册了个账号。祝我好运。
 level4:27171,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/5StarReddit/5StarVentPage/5StarVEnt/ScrollParentNew/NewScroll View/Viewport/Content/5StarVent/PostThree/GameObject/Description,handoff,text,515,,"I’m a high school senior trying to decide where I should go to college. For some background, I spent all of high school being the “perfect” student: all A’s, honors classes, and tons of extracurriculars. I did this because I thought it’d make my parents happy. I wanted to seem smart to my friends, so I spent all of my...",我读高三，最近在纠结该去哪儿上大学。先说说我的情况吧。整个高中我都在当一个“完美”的学生，门门拿 A，上荣誉课程，还参加了一大堆课外活动。我这么做，是觉得爸妈会高兴。我也想让朋友们觉得我聪明，所以我把所有的……
 level4:27172,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/SeraphineBlog/BlogPosts/ScrollParent/Scroll View/Viewport/Content/GameObject/Post2/blogtext,handoff,text,514,,"Today’s post is about how to love the most important person: yourself.
@@ -11358,7 +11358,7 @@ level4:27186,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 welcome to my happy place :) i like singing, reading, and my cat, and i HATE sch<sprite name=""party"">ol!!!
 
 if you know me irl no u dont xD "," ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ 
-欢迎来到我的快乐小天地 :) 我喜欢唱歌、看书，还有我家猫。我最讨厌上学（sch<sprite name=""party"">ol）了！！！
+欢迎来到我的快乐小天地 :) 我<sprite name=""party"">唱歌、看<sprite name=""watermelon"">，还有我家猫。我<sprite name=""alien"">讨厌上学了！！！
 
 要是你在现实里认识我，就当不认识哈 xD "
 level4:27187,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/RadiantPathTweet (5)/Icons/CommentNum,handoff,keep,151,,4,
@@ -11378,9 +11378,9 @@ level4:27201,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 
 i'm so tired of living in my suburban town where nothing happens. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and ma<sprite name=""watermelon"">e them feel less alone. the sheer concept of reading is like magic, you get enter new worlds through reading scribbles on paper??
 
-","你们中间可能有人想问：“Lily，你为什么要开博客呀？”今天就来回答这个问题！我的梦想是当作家，写博客（<sprite name=""alien"">log）正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
+","你们中间可能有人想问：“Lily，你为什么要开博客呀？”亲<sprite name=""party"">的读者们，今天就来回答这个问题！我<sprite name=""alien"">大的梦想就是当作家、出<sprite name=""watermelon"">，写博客正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
 
-我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单（ma<sprite name=""watermelon"">e them feel less alone）。光是读书这件事就跟魔法一样，看看纸上那些弯弯曲曲的笔画，居然就能走进一个个新世界？？
+我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单。光是读<sprite name=""watermelon"">这件事就跟魔法一样，看看纸上那些弯弯曲曲的笔画，居然就能走进一个个新世界？？
 
 "
 level4:27202,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/FixedPalster/AlexPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/Alex Palster (1)/AlexComments/AlexCommentsText/LilyComment/LilyCommentText,localize,i2,,HAIIII <3,HAIIII <3 ,嗨呀呀呀 <3
@@ -11654,13 +11654,13 @@ we’ve been friends since 6th grade when our moms met at our community pool. ev
 Story time: when iris and I were in 7th grade, we were fighting with balloon swords, but her mom kept getting mad at us for popping the balloons. i had the idea of battling with spoons instead! we couldn’t decide who was the winner (it was me) so we decided to fight on the same side from now on and be spoon <sprite name=""alien"">uddies – that’s why we call each other that.
 
 recently we made time capsules to open when we’re adults! chec<sprite name=""watermelon"">  it out!
-","嗨——我的小博客！今天想跟你聊聊我最好的朋友 Iris。以后她肯定会在我的帖子里反复登场，当然得先好好介绍一下她啦。
+","嗨——我的小博客！今天想跟你聊聊我<sprite name=""alien"">好的朋友 Iris。以后她肯定会在我的帖子里反复登场，当然得先好好介绍一下她啦。
 
-六年级那年，我们的妈妈在小区游泳池认识了，我俩也就成了朋友。从那时起，我们每天都要聊天。Iris 总能逗我笑，脑袋还超超超聪明（我写作业她总会帮我）。她是全世界最棒的画家，我已经等不及要去画廊看她的作品了 ;) 我们俩还超爱一起解谜。说真的，没了她我都不知道该怎么办，毕竟也就跟她在一起，再久我都不嫌烦哈哈 Iris 你要是看到了这篇，我爱你呀呀呀呀 一辈子的勺子搭档（spoon buddies 4 lyfe）。
+六年级那年，我们的妈妈在小区游泳池认识了，我俩也就成了朋友。从那时起，我们每天都要聊天。Iris 总能逗我笑，脑袋还超超超聪明（我写作业她总会帮我）。她是全世界最棒的画家，我已经等不及要去画廊看她的作品了 ;) 我们俩还超爱一起解谜。说真的，没了她我都不知道该怎么办，毕竟也就跟她在一起，再久我都不嫌烦哈哈 Iris 你要是看到了这篇，我<sprite name=""party"">你呀呀呀呀 一辈子的勺子搭档。
 
-讲个故事吧。七年级那会儿，我和 Iris 拿气球做的剑比武，总把气球戳爆，惹得她妈妈老冲我们发火。我就想了个主意，干脆换勺子打！我俩争了半天也没分出谁赢了（明明就是我），最后决定以后站在同一边，一起当勺子搭档（spoon <sprite name=""alien"">uddies）。从那以后我俩就这么叫对方啦。
+讲个故事吧。七年级那会儿，我和 Iris 拿气球做的剑比武，总把气球戳爆，惹得她妈妈老冲我们发火。我就想了个主意，干脆换勺子打！我俩争了半天也没分出谁赢了（明明就是我），最后决定以后站在同一边，一起当勺子搭档。从那以后我俩就这么叫对方啦。
 
-最近我俩做了时间胶囊，约好等长大成人了再打开！快来看看吧，chec<sprite name=""watermelon"">  it out！
+最近我俩做了时间胶囊，约好等长大成人了再打开！快来看看吧！
 "
 level4:27356,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/IrisNewsletter (1)/PostThree/White/ScrollParent/Scroll View/Viewport/Content/GameObject/PostHeader/PostTitle,handoff,text,231,,Am I worthy?,我够格吗？
 level4:27357,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/5StarReddit/5StarIsRadiantPath3/ScrollParentNew/NewScroll View/Viewport/Content/5StarCult (1)/GameObject/Banner/Logo/Text (TMP),handoff,keep,381,,5star,
@@ -11718,7 +11718,7 @@ level4:27406,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 level4:27407,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/SecretChatVariant/UnlockedSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessageBatch2/Pair/LilyMessage/Text (TMP),localize,i2,,yea,yea,嗯
 level4:27408,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/ThrowBackArchive/TALWSecretDiary/SecretPage/GameObject/HomeButton/Home,localize,i2,205,home,home,首页
 level4:27409,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/404Error/WhiteBG/PageNotFound,localize,i2,,Page not found,Page not found,找不到网页
-level4:27410,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/LilyQuestion,disabled,text,99,F16 am i ugly? be brutally honest. i m not feeling well...what can i do to make myself prettier?,F16 am i ugly? be brutally honest. what can i do to be prettier? sometimes i wish i had the power of teleportation so i could teleport myself to a universe where looks don't matter,女，16 岁，我丑吗？请说实话，多难听都行。我要怎么做才能变漂亮点？有时候真希望自己会瞬间移动（teleportation），这样我就能瞬移到一个长相根本不重要的宇宙里去
+level4:27410,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/AmIUgly/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/LilyQuestion,disabled,text,99,F16 am i ugly? be brutally honest. i m not feeling well...what can i do to make myself prettier?,F16 am i ugly? be brutally honest. what can i do to be prettier? sometimes i wish i had the power of teleportation so i could teleport myself to a universe where looks don't matter,女，16 岁，我丑吗？请说实话，多难听都行。我要怎么做才能变漂亮点？有时候真希望自己会瞬间移动，这样我就能瞬移到一个长相根本不重要的宇宙里去
 level4:27411,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/PalsterLogin/Members/Join/LightGrayBG/JoinPalster,localize,i2,,Join Palster,Join Palster,加入 Palster
 level4:27412,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/SecretChatVariant/UnlockedSecretChat/Fin/Scroll View/Viewport/Content/DontWant/MessageBatch2/Pair/LilyMessage (1)/Text (TMP),localize,i2,,i cant tell you,"i cant tell you
 ",我不能告诉你
@@ -12239,9 +12239,9 @@ level4:27698,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 
 i'm so tired of living in my suburban town where nothing happens. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and ma<sprite name=""watermelon"">e them feel less alone. the sheer concept of reading is like magic, you get enter new worlds through reading scribbles on paper??
 
-","你们中间可能有人想问：“Lily，你为什么要开博客呀？”今天就来回答这个问题！我的梦想是当作家，写博客（<sprite name=""alien"">log）正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
+","你们中间可能有人想问：“Lily，你为什么要开博客呀？”亲<sprite name=""party"">的读者们，今天就来回答这个问题！我<sprite name=""alien"">大的梦想就是当作家、出<sprite name=""watermelon"">，写博客正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
 
-我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单（ma<sprite name=""watermelon"">e them feel less alone）。光是读书这件事就跟魔法一样，看看纸上那些弯弯曲曲的笔画，居然就能走进一个个新世界？？
+我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单。光是读<sprite name=""watermelon"">这件事就跟魔法一样，看看纸上那些弯弯曲曲的笔画，居然就能走进一个个新世界？？
 
 "
 level4:27699,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/AlexPalster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/Alex Palster (1)/AlexsProfile/WebWatchAd/ParentalControlstext (1),localize,i2,,Access your kid's web history and monitor their computer usage without them knowing,"Access your kid's web history
@@ -12415,7 +12415,7 @@ level4:27842,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websiteco
 radiantlilyhan@hotmail.com
 Password: comefindme123","我只好改了密码。
 radiantlilyhan@hotmail.com
-密码：comefindme123"
+密码：来找我123"
 level4:27843,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/ThrowBackArchive/TALWAboutMe/ScrollParent (1)/Scroll View/Viewport/Content/AboutPage/BlogBanner (1)/PostsButton/Posts,localize,i2,,posts,posts,博文
 level4:27844,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/IrisProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/[PLACEHOLDER]TextTweet7 (12)/GameObject/Name,handoff,keep,182,,Melanie Green,
 level4:27845,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/IrisNewsletter (1)/PostOne/White/ScrollParent/Scroll View/Viewport/Content/GameObject/Post3Button (2)/Postcontent/Text/PostTitle,handoff,text,231,,Am I worthy?,我够格吗？
@@ -12459,7 +12459,7 @@ Those who break the rules must attend an <link=""theradiantpath.com/lilyhan/acco
  - 不得化妆。
 
 违规者必须参加<link=""theradiantpath.com/lilyhan/accountability""><color=#0000FF><u>问责会</u></color></link>。屡次违规者将被逐出静修营，情节严重者可能被光明之路永久除名。"
-level4:27856,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CalabasasChronicle/Home/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Button (3)/Article2 (1)/Description,handoff,text,218,,"Calabasas High School is preparing for their annual New York trip, now in its 6th year.",卡拉巴萨斯（Calabasas）高中正在筹备一年一度的纽约之旅，今年已是第六年。
+level4:27856,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CalabasasChronicle/Home/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Button (3)/Article2 (1)/Description,handoff,text,218,,"Calabasas High School is preparing for their annual New York trip, now in its 6th year.",卡拉巴萨斯高中正在筹备一年一度的纽约之旅，今年已是第六年。
 level4:27857,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/CultWebsite Variant/CultMembersArea/Scroll View/Viewport/Content/CultMembersPage/Login/Password,localize,i2,528,Password,Password,密码
 level4:27858,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Palster/Seraphine Palster/ScrollLilyPalsterProfile/Scroll View/Viewport/Content/SeraphineProfile/TopOfPage/Palster,localize,i2,,palster,palster,palster
 level4:27859,Canvases/BrowserCanvasVariant/DuplicateSceneBrowserParent/Websitecontainer/Flutter/RadiantPathProfile/ScrollParentNew Variant/NewScroll View/Viewport/Content/White/Content/Tweets/TextTweet7 (8)/GameObject/Name,handoff,keep,182,,Melanie Green,
@@ -12611,8 +12611,8 @@ sharedassets2.assets:4427,GOFixed/Panel/ScrollParent/Scroll View/Viewport/Conten
 sharedassets2.assets:4428,Blog 1/Blog/AboutPage/IntroText,localize,i2,,"HI!!!! if u found this ur a kool kat hehe its lily and i listen to music and smetimes i even sleep(do i really???). this is where you can learn more about my life and what i like!! if you like what you see, you can follow :) if you dont lie what you see, go away because i don t like you.","<color=""blue"">HI!!!! if u found this ur a kool kat hehe
 its lily and i listen to music and s<sprite name=""party"">metimes i even sleep(do i really???). this is where you can learn more about my life and what i like!!
 if you like what you see, you can follow :) if you dont li<sprite name=""watermelon"">e what you see, go away because i don’t like you.","<color=""blue"">嗨！！！！能找到这里的你很酷嘛嘿嘿
-我是 Lily，平时听听歌，偶尔（s<sprite name=""party"">metimes）还睡个觉（我真的有睡过吗？？？）。在这儿可以多了解一下我的生活，还有我喜欢的东西！！
-看得开心就关注我吧 :) 要是不喜欢（li<sprite name=""watermelon"">e）就走开，反正我也不喜欢你。"
+我是 Lily，平时<sprite name=""party"">听歌，偶尔还睡个觉（我真的有睡过吗？？？）。在这儿可以多了解一下我的生活，还有我<sprite name=""alien"">喜欢的东西！！
+看得开心就关注我吧 :) 要是不喜欢就走开，反正我也不喜欢你。"
 sharedassets2.assets:4434,Blog 1/Blog/AboutPage/SecretLinkButton/StudyGuideLinkButton,localize,i2,,lilysworldxd.com studyguidepassword,"<link=""lilysworldxd.com/studyguidepassword"">lilysworldxd.com/studyguidepassword</link>","<link=""lilysworldxd.com/studyguidepassword"">lilysworldxd.com/studyguidepassword</link>"
 sharedassets2.assets:4437,GOFixed/Panel/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/Profile4/Text (TMP),localize,i2,,leoluver2,leoluver2,leoluver2
 sharedassets2.assets:4438,Blog 1/Blog/PostsPage/ScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post3/PostText (1),localize,i2,,Posted by Lily at 5:21 PM No comments,"<color=""black"">Posted by</color> Lily <color=""black"">at</color> 5:21 PM		No comments","<color=""black"">作者</color> Lily <color=""black"">发表于</color> 5:21 PM		暂无评论"
@@ -12724,13 +12724,13 @@ RE not having a bf, maybe it sounds really dumb and stuff but i still believe in
 
 am i along in thinking this?","大家做好心理准备啊啊啊，我现在真是气死了 -_-
 
-soo<sprite name=""party"">ooo 就是说呢，我的初吻还在。我知道好多人可能觉得这事挺丢人的。我跟中文课上的一个男生聊天，不知怎么就聊到了谈恋爱。我说我没交过男朋友，初吻也还在。他居然来了一句，“你怎么到现在都没跟人接过吻啊？真没亲过？一次都没？你没事吧？” 
+就是说呢，我的初吻还在。我知道好多人可能觉得这事挺丢人的。我跟中文课上的一个男生聊天，不知怎么就聊到了谈恋<sprite name=""party"">。我说我没交过男朋友，初吻也还在。他居然来了一句，“你怎么到现在都没跟人接过吻啊？真没亲过？一次都没？你没事吧？” 
 
-我知道不该把他的话放在心上，可我就是在意。我还装得特轻松，说“就是还没碰到喜欢的人嘛”，但（<sprite name=""alien"">ut）不瞒你们说，我当时浑身的刺都竖起来了。就因为没亲过谁，也没被谁亲过，难道我就有毛病吗？
+我知道不该把他的话放在心上，可我就是在意。我还装得特轻松，说“就是还没碰到喜欢的人嘛”，但不瞒你们说，我当时浑身的刺都竖起来了。就因为没亲过谁，也没被谁亲过，难道我就有毛病吗？
 
 我就在想，这些破规矩怎么在咱们眼里就这么要紧呢。15 岁就该有过初吻，16 岁就该有过第一次，不然你就是个失败者。凭什么啊？其实好多“这个年纪该干的事”我都没干过，像开派对啊、偷偷溜出去玩啊、跟男生乱搞啊。喝醉什么的我倒是没啥兴趣（别人喜欢也没关系啦），可有时候我也会想，我是不是错过了什么？难道我这样的青春就不算“真正的”青春吗？ 
 
-说回没男朋友这事，听起来可能有点傻，可我还是相信浪漫的呀。(^_^) 我好想把初吻（first <sprite name=""watermelon"">iss）留给一个我真心喜欢的人，不想在什么派对上随随便便就没了。也许是跟 a***（打个码，万一他找到这个博客，看到自己名字就糟了嘿嘿）
+说回没男朋友这事，听起来可能有点傻，可我还是相信浪漫的呀。(^_^) 我好想把初吻留给一个我真心喜欢的人，不想在什么派对上随随便便就没了。也许是跟 a***（打个码，万一他找到这个博客，看到自己名字就糟了嘿嘿）
 
 就我一个人这么想吗？"
 sharedassets2.assets:4683,GOFixed/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/Banner (1)/GirlsOnly.Com,localize,i2,,GirlsOnly.Com,GirlsOnly.Com,GirlsOnly.Com
@@ -12772,7 +12772,7 @@ sharedassets2.assets:4736,LilyQuiz/Quiz/Congratsanswer,handoff,text,1174,,"I had
 radiantlilyhan@hotmail.com
 Password: comefindme123","我只好改了密码。
 radiantlilyhan@hotmail.com
-密码：comefindme123"
+密码：来找我123"
 sharedassets2.assets:4738,GOFixed/Quiz/Quiz/Nextbutton/Text (TMP),handoff,context,quiz_next,,Next,下一题
 sharedassets2.assets:4739,MissingPeople/Home/White/Orange/gethelpbutton/Text (TMP),handoff,text,1046,,GET HELP,获取帮助
 sharedassets2.assets:4748,Blog 1/Blog/PostsPage/DemoScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post3/PostText (3),localize,text,28,"also, i added the ability for you guys to change the background color of my blog! go try it :)","also, i added the ability for you guys to <b><color=""blue"">change the background color</color></b> of my blog! go try it :)","对了，我还加了个新功能，你们现在可以自己<b><color=""blue"">换博客的背景色</color></b>啦！快去试试 :)"
@@ -12799,9 +12799,9 @@ sharedassets2.assets:4841,Blog 1/Blog/PostsPage/ScrollParent/Scroll View/Viewpor
 
 i’m just a girl who lives with her mom in a boring ol town. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and make them feel less alone. i can create worlds that live even when i die. So li<sprite name=""watermelon"">e, basically immortality ;)
 
-","可能有人想问，“Lily，你为什么要开博客呀？”今天就来回答这个问题！(>.<) 我做梦都想当作家，写博客正好能练练怎么写些轻松随意的东西。我写的故事只有 Iris 看过，她老求我也给别人看看。于是就有了 lily's world XD！
+","可能有人想问，“Lily，你为什么要开博客呀？”亲<sprite name=""party"">的读者们，今天就来回答这个问题！(>.<) 我<sprite name=""alien"">大的梦想就是当作家、出<sprite name=""watermelon"">，写博客正好能练练怎么写些轻松随意的东西。我写的故事只有 Iris 看过，她老求我也给别人看看。于是就有了 lily's world XD！
 
-我不过是个跟妈妈住在无聊小镇上的普通女孩。可一动笔，我就能当女巫，念个咒语拯救世界，也能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我能讲故事，逗读者开心，勾起他们的好奇心，让他们觉得自己没那么孤单。我能创造一个又一个世界，就算我死了，它们也会一直活下去。这就像（li<sprite name=""watermelon"">e）……差不多就是永生了嘛 ;)
+我不过是个跟妈妈住在无聊小镇上的普通女孩。可一动笔，我就能当女巫，念个咒语拯救世界，也能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我能讲故事，逗读者开心，勾起他们的好奇心，让他们觉得自己没那么孤单。我能创造一个又一个世界，就算我死了，它们也会一直活下去。这就像……差不多就是永生了嘛 ;)
 
 "
 sharedassets2.assets:4843,GOFixed/Horoscopes/Scorpio/description,handoff,text,253,,You’ve been busy. Take today to spend some time by yourself so you are replenished for tomorrow. This day of self-reflection may give you insight into your relationships with others.,你最近一直忙个不停。今天花点时间独处，养足精神，明天好重新出发。静下心来想一想，也许你会对自己与他人的关系有新的认识。
@@ -12865,7 +12865,7 @@ sharedassets2.assets:4918,Blog 1/Blog/HomePage/Text (TMP),localize,text,61,"welc
 welcome to my happy place :) i like singing, reading, and my cat, and i HATE sch<sprite name=""party"">ol!!!
 
 if you know me irl pls go away xD "," ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ 
-欢迎来到我的快乐小天地 :) 我喜欢唱歌，喜欢看书，喜欢我家猫，最最最讨厌的就是上学（sch<sprite name=""party"">ol）！！！
+欢迎来到我的快乐小天地 :) 我<sprite name=""party"">唱歌，<sprite name=""party"">看<sprite name=""watermelon"">，<sprite name=""party"">我家猫，<sprite name=""alien""><sprite name=""alien""><sprite name=""alien"">讨厌的就是上学！！！
 
 现实里认识我的话，拜托你快走开 xD "
 sharedassets2.assets:4927,GOFixed/Horoscopes/Sagittarius/Title,handoff,text,928,,Sagittarius,射手座
@@ -12877,7 +12877,7 @@ sharedassets2.assets:4942,MissingPeople/GetHelp/White/GetHelp/Text (TMP) (4),han
 sharedassets2.assets:4943,GOFixed/Quiz/AloneEnding/BFFtext,handoff,text,409,,"You two are acquaintances or distant friends. Don’t worry, we’re sure your BFF is out there somewhere!",你们俩算是点头之交，或是交情不深的朋友。别担心，我们相信，总有个能和你成为挚友的人在等着你！
 sharedassets2.assets:4949,MissingPeople/SimonBoyd/White/Orange/Logo/Text (TMP) (2),handoff,text,1022,,PEOPLE,人员
 sharedassets2.assets:4953,Blog 1/Blog/HomePage/BlogBanner (2)/HomeButton/Home,localize,i2,205,home,home,首页
-sharedassets2.assets:4954,Blog 1/Blog/SecretPage/IntroText,localize,i2,,My favorite,"My favorite <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">","我最喜欢的 <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">"
+sharedassets2.assets:4954,Blog 1/Blog/SecretPage/IntroText,localize,i2,,My favorite,"My favorite <sprite name=""alien""><sprite name=""party""><sprite name=""party""><sprite name=""watermelon"">","我<sprite name=""alien""><sprite name=""party"">的<sprite name=""watermelon"">"
 sharedassets2.assets:4955,GOFixed/Horoscopes/Virgo/Title,handoff,text,870,,Virgo,处女座
 sharedassets2.assets:4960,MissingPeople/LoginMissingPeople/White/Logo/Text (TMP) (1),handoff,text,1030,,"MISSING
 ",失踪
@@ -12892,19 +12892,19 @@ we’ve been friends since 6th grade when our moms met at our community pool. ev
 Story time: when iris and I were in 7th grade, we were fighting with balloon swords, but her mom kept getting mad at us for popping the balloons. i had the idea of battling with spoons instead! we couldn’t decide who was the winner (it was me) so we decided to fight on the same side from now on and be spoon <sprite name=""alien"">uddies – that’s why we call each other that.
 
 recently we made time capsules to open when we’re adults! chec<sprite name=""watermelon"">  it out!
-","嗨呀呀呀，我的小博客！今天想跟大家说说我最好的朋友 Iris。以后好多篇博文里都会有她，得先好好介绍一下才行
+","嗨呀呀呀，我的小博客！今天想跟大家说说我<sprite name=""alien"">好的朋友 Iris。以后好多篇博文里都会有她，得先好好介绍一下才行
 
-六年级那年，我们的妈妈在小区泳池认识了，我俩就成了朋友。从那天起，我们每天都聊天。Iris 总能逗我笑，人也聪明得不得了（虽然成绩还有待提高哈哈哈）。她画画天下第一！！真想快点在画廊里看到她的作品呀 ;) 我俩还超爱一起解谜。说真的，要是没了她我都不知道怎么办。除了她，我跟谁待久了都会烦哈哈。Iris 你要是看到这篇，我爱你啊啊啊，一辈子的勺子搭档，spoons buddies 4 lyfe
+六年级那年，我们的妈妈在小区泳池认识了，我俩就成了朋友。从那天起，我们每天都聊天。Iris 总能逗我笑，人也聪明得不得了（虽然成绩还有待提高哈哈哈）。她画画天下第一！！真想快点在画廊里看到她的作品呀 ;) 我俩还超爱一起解谜。说真的，要是没了她我都不知道怎么办。除了她，我跟谁待久了都会烦哈哈。Iris 你要是看到这篇，我<sprite name=""party"">你啊啊啊，一辈子的勺子搭档
 
-来讲个故事吧。七年级的时候，我和 Iris 拿气球做的剑比武，气球一爆，她妈妈就冲我们发火。我灵机一动，干脆改用勺子打！可我俩谁也不服谁，都说自己赢了（明明是我赢了），最后决定从今往后并肩作战，当一对勺子搭档（spoon <sprite name=""alien"">uddies）。所以我们才这么叫对方。
+来讲个故事吧。七年级的时候，我和 Iris 拿气球做的剑比武，气球一爆，她妈妈就冲我们发火。我灵机一动，干脆改用勺子打！可我俩谁也不服谁，都说自己赢了（明明是我赢了），最后决定从今往后并肩作战，当一对勺子搭档。所以我们才这么叫对方。
 
-最近我们还做了时间胶囊，约好长大了再打开！快来看看，chec<sprite name=""watermelon"">  it out！
+最近我们还做了时间胶囊，约好长大了再打开！快来看看吧！
 "
 sharedassets2.assets:4972,Blog 1/Blog/PostsPage/ScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post1/PostText,localize,i2,,"HELLO PEEPS! i m lily, and this is my first blog post! on here, i ll be posting my fav music, pictures of me, and my thoughts on random life things. I m gonna look back on this when im older and see how much i ve changed (hello future lily! hope ur rich and famous) i like going on the computer, playing games, dwnloading music off lemonwire, reading yeah that's pretty much it lolz","HELLO PEEPS! i’m lily, and this is my first blog post! on here, i’ll be posting my fav music, pictures of me, and my thoughts on random life things. I’m gonna look back on this when im older and see how much i’ve changed (hello future lily! hope ur rich and famous) 
 
-i like going on the computer, playing games, d<sprite name=""party"">wnloading music off lemonwire, reading…yeah that's pretty much it lolz","大家好哇！我是 Lily，这是我的第一篇博文！以后我会在这里贴我最喜欢的音乐、自己的照片，再随便写写生活里的各种小事和感想。等我长大了要翻回来看看，到底变了多少（嗨，未来的 Lily！希望你已经又有钱又有名啦） 
+i like going on the computer, playing games, d<sprite name=""party"">wnloading music off lemonwire, reading…yeah that's pretty much it lolz","大家好哇！我是 Lily，这是我的第一篇博文！以后我会在这里贴我<sprite name=""alien"">喜欢的音乐、自己的照片，再随便写写生活里的各种小事和感想。等我长大了要翻回来看看，到底变了多少（嗨，未来的 Lily！希望你已经又有钱又有名啦） 
 
-我喜欢玩电脑、打游戏、上 lemonwire 下歌（d<sprite name=""party"">wnloading）、看书……嗯，好像就这些了哈哈"
+我<sprite name=""party"">玩电脑、打游戏、上 lemonwire 下歌、看<sprite name=""watermelon"">……嗯，好像就这些了哈哈"
 sharedassets2.assets:4976,Blog 1/Blog/AboutPage/BlogBanner (1)/AboutMeButton/AboutMe,localize,i2,697,about me,about me,关于我
 sharedassets2.assets:4979,TaskbarButton 1/Label,handoff,i2,676,,Email,邮件
 sharedassets2.assets:4980,GOFixed/Quiz/BFFEnding/HomeButton/Text (TMP),handoff,text,197,,Home,首页
@@ -13050,9 +13050,9 @@ sharedassets2.assets:5257,Blog 1/Blog/PostsPage/DemoScrollParent/Scroll View/Vie
 
 i'm so tired of living in my suburban town where nothing happens. When i write, i can be a witch with a spell that saves the world, a detective solving a century old mystery, or a famous artist! i can tell stories that delight readers, pique their curiosity, and ma<sprite name=""watermelon"">e them feel less alone. the sheer concept of reading is like magic, you get enter new worlds through reading scribbles on paper??
 
-","你们中间可能有人想问：“Lily，你为什么要开博客呀？”今天就来回答这个问题！我的梦想是当作家，写博客（<sprite name=""alien"">log）正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
+","你们中间可能有人想问：“Lily，你为什么要开博客呀？”亲<sprite name=""party"">的读者们，今天就来回答这个问题！我<sprite name=""alien"">大的梦想就是当作家、出<sprite name=""watermelon"">，写博客正好能让我练习用轻松随意的口吻写东西。所以就有了 lily's world XD！
 
-我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单（ma<sprite name=""watermelon"">e them feel less alone）。光是读书这件事就跟魔法一样，看看纸上那些弯弯曲曲的笔画，居然就能走进一个个新世界？？
+我真的受够这个郊区小镇了，这里永远什么事都不会发生。可只要一动笔，我就能当女巫，念句咒语拯救世界，能当侦探，解开百年谜案，还能当个大名鼎鼎的艺术家！我写的故事能逗读者开心，勾起他们的好奇心，还能让他们不再那么孤单。光是读<sprite name=""watermelon"">这件事就跟魔法一样，看看纸上那些弯弯曲曲的笔画，居然就能走进一个个新世界？？
 
 "
 sharedassets2.assets:5261,GOFixed/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/Profile2/ThumbsUpDown/5,handoff,keep,86,,5,
@@ -13073,7 +13073,7 @@ sharedassets2.assets:5287,Blog 1/Blog/PostsPage/DemoScrollParent/Scroll View/Vie
 sharedassets2.assets:5295,MissingPeople/GetHelp/White/GetHelp,handoff,text,1171,,Get help from others.,向他人求助。
 sharedassets2.assets:5311,GOFixed/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/Profile4/Text (TMP),localize,i2,,leoluver2,leoluver2,leoluver2
 sharedassets2.assets:5315,GOFixed/Horoscopes/Row1/Title,handoff,text,546,,Horoscopes,星座运势
-sharedassets2.assets:5318,GOFixed/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/LilyQuestion,disabled,text,99,F16 am i ugly? be brutally honest. i m not feeling well...what can i do to make myself prettier?,F16 am i ugly? be brutally honest. what can i do to be prettier? sometimes i wish i had the power of teleportation so i could teleport myself to a universe where looks don't matter,女，16 岁，我丑吗？请说实话，多难听都行。我要怎么做才能变漂亮点？有时候真希望自己会瞬间移动（teleportation），这样我就能瞬移到一个长相根本不重要的宇宙里去
+sharedassets2.assets:5318,GOFixed/AmIUgly/ScrollParent/Scroll View/Viewport/Content/GirlsOnlyForum (1)/LilyQuestion,disabled,text,99,F16 am i ugly? be brutally honest. i m not feeling well...what can i do to make myself prettier?,F16 am i ugly? be brutally honest. what can i do to be prettier? sometimes i wish i had the power of teleportation so i could teleport myself to a universe where looks don't matter,女，16 岁，我丑吗？请说实话，多难听都行。我要怎么做才能变漂亮点？有时候真希望自己会瞬间移动，这样我就能瞬移到一个长相根本不重要的宇宙里去
 sharedassets2.assets:5319,Blog 1/Blog/SecretPage/BlogBanner (1)/PostsButton/Posts,localize,i2,,posts,posts,博文
 sharedassets2.assets:5320,GOFixed/Horoscopes/Row1/Aries/Text (TMP),handoff,text,986,,Aries,白羊座
 sharedassets2.assets:5321,Blog 1/Blog/PostsPage/DemoScrollParent/Scroll View/Viewport/Content/GameObject/PurplebG/Post3/Title,localize,i2,,My biggest dream! :3,My biggest dream! :3,我最大的梦想！:3

@@ -384,6 +384,24 @@ namespace LilyCN
                 if(parent)d.CenterX(t,parent,6);
                 return d;
             }
+            // A recovered password must not break at the end of a line. The page beside
+            // the box is empty, so let the line run wider at the original size.
+            if(Ends("/UnlockedPW/InputEmailText") || Ends("/UnlockedPWLily/InputEmailText"))
+            {
+                float full=t.enableAutoSizing?t.fontSizeMax:t.fontSize;
+                var d=Fit(full,full*.7f);
+                bool left=((int)t.alignment & 0xFF)==1;
+                d.target.z-=left?260:130;
+                if(!left)d.target.x-=130;
+                return d;
+            }
+            // The second playlist row has a much narrower title box than the others.
+            if(Ends("/MusicPlayerParent/Content/SongsList/Song2Button/TitleArtistText"))
+            {
+                var d=Fit(t.fontSizeMax,t.fontSizeMin);
+                d.target.z-=170;
+                return d;
+            }
             if((path.Contains("/VoicePlayerParent/Content/SongsList/") ||
                 path.Contains("/VoicePlayerIrisApology/IrisParent/Content/SongsList/") ||
                 path.Contains("/ActualSecretDiaryParent/Content/SongsList/")) &&

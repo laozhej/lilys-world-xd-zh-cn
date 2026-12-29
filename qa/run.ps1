@@ -48,6 +48,9 @@ Copy-Item -LiteralPath "$root\out\audit.json" -Destination $checks -Force
 if($Mode.StartsWith('feedback')){
     Copy-Item -LiteralPath "$root\qa\feedback2.txt","$root\qa\feedback4.txt" -Destination $checks -Force
 }
+if($Mode.StartsWith('assist')){
+    Copy-Item -LiteralPath "$root\qa\clues2.txt","$root\qa\clues4.txt" -Destination $checks -Force
+}
 if($Mode.StartsWith('layoutpages')){
     Copy-Item -LiteralPath "$root\qa\pages2.txt","$root\qa\pages4.txt" -Destination $checks -Force
 }

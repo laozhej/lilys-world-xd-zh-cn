@@ -29,6 +29,27 @@ def validate(key,en,zh):
     checks['rich_tags']+=sum(t.startswith('<') for t in a)
     checks['linebreaks']+=sum(t[0] in '\n\r' for t in a)
     checks['protected']+=sum(t[0] in '[{' for t in a)
+# The workbooks hold the bilingual wording shown in assist mode. clues.csv lists the
+# fragments that differ in the default Chinese-only wording. swap() returns the default
+# text; the pair goes into the catalog so the plugin can show the bilingual one.
+clues=defaultdict(list)
+for r in read('data/clues.csv'):clues[r['id']].append((r['assist'],r['plain']))
+clue_total=sum(map(len,clues.values()))
+used,assist,makers=set(),{},defaultdict(set)
+PUZZLE_EMOJI=re.compile(r'<sprite name="(?:alien|party|watermelon)">')
+def markup(s):return TOKEN.findall(PUZZLE_EMOJI.sub('',s))
+def swap(key,zh,whole=True):
+    plain=zh
+    for a,b in clues.get(key,()):
+        require(a!=b and plain.count(a)==1,('clue fragment',key,plain.count(a),a[:40]))
+        plain=plain.replace(a,b)
+    if key in clues:
+        require(plain!=zh and markup(plain)==markup(zh),('clue markup',key))
+        used.add(key)
+        if whole:
+            require(assist.setdefault(plain,zh)==zh,('two assist texts',key))
+    if whole:makers[plain].add(key)
+    return plain
 def original(name,book,n):
     rs=read(f'data/{name}.csv')
     base=read(src/f'handoff_{book}.csv')
@@ -46,8 +67,9 @@ for r in i2:
     if r['term_type']!='0':
         require(not r['zh'],('translated resource',r['idx']));continue
     validate(row_key('i2',r),r['en'] or key,r['zh'])
-    c['i2'][key]=r['zh']
-    if r['en']:eng[r['en']]=r['zh']
+    zh=swap(row_key('i2',r),r['zh'])
+    c['i2'][key]=zh
+    if r['en']:eng[r['en']]=zh
 stats['i2']={'text':len(c['i2']),'english':sum(bool(r['en']) and r['term_type']=='0' for r in i2),'unchanged':sum((r['en'] or r['term'])==r['zh'] for r in i2 if r['term_type']=='0')}
 # Match both the exact text and the owning control. An application name,
 # a login field and a track name can share the same English word.
@@ -63,7 +85,9 @@ for r in context:
     pair=(r['suffix'],r['en'])
     require(r['suffix'].startswith('/') and pair not in context_paths,pair)
     context_paths.add(pair)
-    c['contexts'].append({k:r[k] for k in ('suffix','en','zh')})
+    # Song titles share words with other labels, so a context keeps its own pair.
+    zh=swap(row_key('context',r),r['zh'],False)
+    c['contexts'].append(dict(suffix=r['suffix'],en=r['en'],zh=zh,**({'assist':r['zh']} if zh!=r['zh'] else {})))
 stats['contexts']=len(context)
 for r in original('yarn','yarn_lines',739):
     d=c['yarn'].setdefault(r['project'],{})
@@ -72,7 +96,11 @@ for r in original('yarn','yarn_lines',739):
     validate(row_key('yarn',r),r['en'],r['zh'])
     for p in ['Me:', 'Them:', 'Friend:']:
         require(r['en'].startswith(p)==r['zh'].startswith(p),('speaker',k))
-    d[k]=r['zh']
+    d[k]=swap(row_key('yarn',r),r['zh'])
+    # Chat bubbles and reply buttons show a line without its speaker prefix.
+    if d[k]!=r['zh']:
+        for p in ['Me:','Them:','Friend:']:
+            if d[k].startswith(p):assist[d[k][len(p):].lstrip()]=r['zh'][len(p):].lstrip()
 stats['yarn']={k:len(v) for k,v in c['yarn'].items()}
 for name,book,n in [('video','video_subtitles',232),('phone','phone_voicemail',18),('code','code_subtitles',152)]:
     for r in original(name,book,n):
@@ -83,7 +111,7 @@ for name,book,n in [('video','video_subtitles',232),('phone','phone_voicemail',1
         validate(row_key(name,r),en,r['zh'])
         d=c['subs'].setdefault(k,[])
         if name!='code':require(idx==len(d),('order',k,idx))
-        d.append(dict(id=idx,start=float(a.rstrip('f')),end=float(b.rstrip('f')),source=sha(en),zh=r['zh']))
+        d.append(dict(id=idx,start=float(a.rstrip('f')),end=float(b.rstrip('f')),source=sha(en),zh=swap(row_key(name,r),r['zh'])))
     stats[name]=n
 tmp=read('data/tmp_source.csv')
 work=sum((read(f'data/tmp_{x}.csv') for x in [0,450,820]),[])
@@ -105,8 +133,10 @@ for r in work+more:
         require(en==original_row['en'],r['id'])
         r['zh']=original_row['zh']
     if k in ('text','i2'):
-        validate(row_key('extra' if 'ref' in r else 'tmp',r),en,r['zh'])
-        eng[en]=r['zh']
+        source_key=row_key('extra' if 'ref' in r else 'tmp',r)
+        validate(source_key,en,r['zh'])
+        # Rows that reuse an i2 term follow that term's clue pair.
+        eng[en]=swap(row_key('i2',original_row) if k=='i2' else source_key,r['zh'])
     else:
         require(k in ('keep','dynamic') and not r['zh'],('kind',r['id']))
         eng.pop(en,None)
@@ -146,7 +176,8 @@ for r in scan:
     matches=[x for x in context if x['en']==en and r['path'].endswith(x['suffix'])]
     if matches:
         require(len(matches)==1,('ambiguous context',obj))
-        kind,entry,zh='context',matches[0]['id'],matches[0]['zh']
+        kind,entry='context',matches[0]['id']
+        zh=next(x['zh'] for x in c['contexts'] if x['suffix']==matches[0]['suffix'] and x['en']==en)
     all_rows.append({'key':obj,'path':r['path'],'source':origin,'decision':kind,'id':entry,'term':r['term'],'en':en,'zh':zh})
 require(len(units)==len(seen)==4652,'incomplete TMP path set')
 stats['tmp_instances']=dict(audit)
@@ -158,7 +189,7 @@ if not partial or Path('data/ui.csv').exists():
     for r in read('data/ui.csv'):
         validate(row_key('ui',r),r['en'],r['zh'])
         require(r['id'] not in c['ui'],r['id'])
-        c['ui'][r['id']]={'en':r['en'],'zh':r['zh'],'scope':r['scope']}
+        c['ui'][r['id']]={'en':r['en'],'zh':swap(row_key('ui',r),r['zh']),'scope':r['scope']}
 stats['ui']=len(c['ui'])
 for r in read("data/hints.csv"):
     validate(row_key('hints',r),r['en'],r['zh'])
@@ -186,6 +217,13 @@ for r in read('data/answers.csv'):
     answer_ids.add(r['id'])
     c['answers'].append({'scope':r['scope'],'en':r['en'].strip(),'zh':aliases})
 stats['answers']=len(c['answers'])
+# The plugin finds the assist text by the whole default text, so no other record may
+# produce the same text.
+require(used==set(clues),('unused clues',set(clues)-used))
+for plain,keys in makers.items():
+    if plain in assist:require(keys<=used,('default text shared with',keys-used,plain[:40]))
+c['clues']=assist
+stats['clues']={'pairs':clue_total,'records':len(clues),'texts':len(assist),'contexts':sum('assist' in x for x in c['contexts'])}
 def strings(o):
     if isinstance(o,str):yield o
     elif isinstance(o,list):

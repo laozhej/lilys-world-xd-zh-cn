@@ -141,48 +141,35 @@ def write_markdown(rows):
     lines = [
         "# lily’s world XD　英中翻译对照",
         '',
-        f"简体中文补丁 0.3.1　·　{len(rows):,} 条记录　·　**含完整剧情、谜题线索和结局剧透**",
+        f"简体中文补丁 0.4.0　·　{len(rows):,} 条记录　·　**含完整剧情、谜题线索和结局剧透**",
         '',
-        '0.3.1 完成全量 3,042 条文案复核与 91 张实机截图排版巡检，修正 213 条译文与格式细节、新增 1 条分场景译名，并补齐多处实机对齐、边距与字体子集。',
+        '0.4.0 让解谜线索默认只显示中文，并加入按 F6 开关的辅助模式。右栏是默认显示的文字。',
         '',
-        '先看[截图对应条目](#focus)，或从[目录](#contents)跳到具体界面。按 Ctrl+F 可以查原文、译文或编号。',
+        '先看[解谜线索](#focus)，或从[目录](#contents)跳到具体界面。按 Ctrl+F 可以查原文、译文或编号。',
         '',
         '可在最后一栏填写建议，或直接发来编号和改法。例如 \x60i2:157 → 复习指南\x60。长对话按消息拆行，编号后的“第 3 行”可用于定位。修改本文档不会改动游戏。',
         '',
-        '<a id="focus"></a>', '', '## 0.2.2 玩家反馈对应条目', '',
-        '| 反馈 | 英文或界面 | 本版处理 | 对照位置 |', '|---|---|---|---|',
+        '<a id="focus"></a>', '', '## 解谜线索的两种显示', '',
+        '默认只显示中文。游戏中按 F6 开启辅助模式后，线索旁显示英文原词。两种模式下，中文和英文答案都有效。下表列出两种模式文字不同的地方。', '',
+        '| 谜题 | 默认 | 辅助模式 | 对照位置 |', '|---|---|---|---|',
     ]
-    def find(en):
-        hits = [r['id'] for r in rows if r['en'].strip() == en]
-        assert hits, en
-        return hits[0]
-    focus = [
-        ('答案','Post-Operative Instructions for Liposuction','标题补出 Liposuction。回复 Iris 时英文和“吸脂”等中文说法都能识别。',[('tmp:145','术后须知标题'),('hints:Hint.5','求助提示')]),
-        ('答案','E. Tan','人物查询接受 E.Tan、E Tan、全角 ＥＴａｎ 等写法。',[('yarn:PhoneChatProgram:line:57609cc1','Iris 的搜索提示'),('hints:Hint.6','求助提示')]),
-        ('未翻译','Door / Window / Polaroid','房间里门、窗和拍立得的说明改为中文。',[('ui:inspect_door','门'),('ui:inspect_window','窗户'),('ui:inspect_polaroid','拍立得')]),
-        ('排版','Notes on Rage / My Past','正文在原文框内自动缩小，停在配图和“查看更多帖子”上方。',[('tmp:484','谈谈愤怒'),('tmp:358','我的过去，结尾'),('tmp:564','我的过去，中段')]),
-        ('排版','Visual Development','标题缩短为两行，不再被作品图遮住。',[('tmp:397','作品页标题')]),
-        ('排版','What I’ve Learned','帖子正文不再压到评论。',[('tmp:941','帖子正文')]),
-        ('排版','This is The Radiant Path','标题缩小，正文下移，二者分开。',[(find('This is The Radiant Path'),'标题')]),
-        ('排版','FAQ','左侧按钮用“问答”，不再压到图标。页面标题仍为“常见问题”。',[('context:faq_button','按钮'),('tmp:346','页面标题')]),
-        ('排版','Holistic Living','企业信息在卡片内自动缩小，董事会名单不再出框。',[('tmp:286','企业信息')]),
-        ('排版','Seraphine','职责列表在“历史”标题上方结束。',[('tmp:1047','职责')]),
-        ('线索','Calabasas','公司页和招聘页保留英文城市名，新闻里补出原文。',[('tmp:571','公司页'),('tmp:831','招聘页'),('tmp:218','新闻')]),
-    ]
-    for no, item, change, links in focus:
-        assert all(k in index for k, label in links)
-        lines.append(f'| {no} | {item} | {change} | '+ ' · '.join(link(k, label) for k, label in links) + ' |')
+    pairs = defaultdict(list)
+    for r in rows:
+        for c in r['clues']:
+            pairs[(c['note'], c['plain'], c['assist'])].append(r['id'])
+    for (note, plain, both), ids in pairs.items():
+        lines.append(f'| {cell(note)} | {cell(txt(plain)) or "（不显示）"} | {cell(txt(both))} | ' + ' · '.join(link(k, k) for k in ids) + ' |')
     lines.extend([
-        '', '### 0.3.1 全量校对改译', '',
-        f'0.3.1 修订了 {len(changes)} 条原有文案，另新增 {sum(bool(r["added"]) for r in rows)} 条。搜“改译”或“新增”可逐条核对。',
-        '', '| 编号 | 英文 | 0.3.0 | 0.3.1 |', '|---|---|---|---|',
+        '', '### 0.4.0 改译', '',
+        f'0.4.0 修订了 {len(changes)} 条原有文案，另新增 {sum(bool(r["added"]) for r in rows)} 条。搜“改译”或“新增”可逐条核对。',
+        '', '| 编号 | 英文 | 0.3.1 | 0.4.0 |', '|---|---|---|---|',
     ])
     for r in changes:
         k = r['id']
         lines.append('| ' + link(k, k) + ' | ' + ' | '.join(cell(txt(r[f])) for f in ('en','old','zh')) + ' |')
     lines.extend([
         '', '### 建议重点看', '',
-        '- 需要打字的谜题仍以英文答案为准，原有英文答案全部有效。补丁另外识别 data/answers.csv 列出的中文说法、全角字母数字、中文标点和“1968年4月8日”式日期，'+link('hints:Hint.2','求助提示')+'末尾也加了说明。',
+        '- 需要打字的谜题可以直接用中文回答，原有英文答案全部有效。可用的中文说法见 data/answers.csv，另外识别全角字母数字、中文标点和“1968年4月8日”式日期。'+link('hints:Hint.2','求助提示')+'末尾说明了 F6。',
         '- 房间里的'+link('ui:inspect_door','门')+'、'+link('ui:inspect_window','窗户')+'和'+link('ui:inspect_polaroid','拍立得')+'说明以前显示英文，现在改为中文。',
         '- '+link('tmp:328','走出邪教')+'恢复为两行，单行时会压到左侧配图。'+link('tmp:123','测验结束后')+'的“重新开始”和电脑设置的“重启”照旧分开。',
         '',
@@ -232,7 +219,7 @@ def write_markdown(rows):
                 lines.append(f'| {key} | {cell(en)} | {cell(zh)} |  |')
         lines.append('')
     assert emitted == index.keys()
-    lines.extend(['[回到截图对应条目](#focus)　·　[回到目录](#contents)', ''])
+    lines.extend(['[回到解谜线索](#focus)　·　[回到目录](#contents)', ''])
     body = '\n'.join(lines)
     ids = re.findall(r'<a id="([^"]+)"></a>', body)
     assert len(ids) == len(set(ids))
@@ -245,7 +232,7 @@ def export(rows):
     body = write_markdown(rows)
     # Regenerating a catalog must not destroy comments made in the reader's copy.
     source = Path('docs/英中对照.md')
-    target = Path('release/LilyCN-0.3.1-英中对照.md')
+    target = Path('release/LilyCN-0.4.0-英中对照.md')
     target.parent.mkdir(exist_ok=True)
     def signed(text):
         digest = hashlib.sha256(text.encode('utf-8')).hexdigest()

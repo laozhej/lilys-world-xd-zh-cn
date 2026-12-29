@@ -19,13 +19,13 @@ PAGES = [
     ('contacts', '10', '联系人', '三个账号都用原版 Source Code Pro，字号与文字左边缘一致。'),
     ('date', '11', '新消息日期', '日期取自游戏，中文按年、月、日排列。测试时间与剧情中的历史日期不同。'),
     ('inbox', '12', '收件箱', '发件人与日期恢复等宽字体。日期在同一列，保留月/日/年。'),
-    ('music', '＋', '英文歌名', '歌曲 Secret 沿用英文原名，桌面文件夹显示“秘密”。'),
+    ('music', '＋', '歌单线索', '歌名按中文显示，连起来读就是暗号的提示。按 F6 可对照英文原名。'),
     ('diary', '＋', '秘密日记', '日记录音也让播放栏和列表共用译名。'),
 ]
 
 
 def build(checks, dest, report):
-    versions = {'proofShip2':'0.3.1','proofPrevious2':'1.2.0','proofplain2':'0.3.1'}
+    versions = {'proofShip2':'0.4.0','proofPrevious2':'1.2.0','proofplain2':'0.4.0'}
     meta = {}
     dest.mkdir(parents=True,exist_ok=True)
     for mode, version in versions.items():

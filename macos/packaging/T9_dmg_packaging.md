@@ -1,5 +1,7 @@
 # T9 · macOS DMG 安装器封装报告
 
+> 本文记录 0.3.0 在 2026-12-20 封装时的状态，该 DMG 已于当天发布。文中“以 x64（Rosetta）进程运行”来自 BepInEx 的位数日志；0.2.1 和 0.4.0 的测试探针读取进程头，确认为 arm64。0.4.0 沿用同一套安装器，结果见 [macos/README.md](../README.md#040-实测记录)。
+
 2026-12-20　｜　执行：Claude Code（Windows 端，经 Mira 远程终端操作 Mac）　｜　Mac：macOS 27.3，Apple Silicon arm64，Xcode / Swift 6.4.4
 
 **状态：可发布候选（未签名），尚未发布。** DMG、安装器、38 项自动化测试、真实游戏目录的安装与卸载、**经 Steam 启动选项启动**（T0 最后一跳）均已实测通过。在 Steam 启动的游戏里，Lily CN 0.3.0 已加载，开始页为简体中文。实测发现任务卡写的 `./run_bepinex.sh %command%` 在 macOS 上无效，Steam 报 OS Error 260。安装器改为显示并写入带完整路径、加引号的启动选项，见 4.4 节。安装器只做了 ad-hoc 签名，没有 Developer ID，也没有公证。

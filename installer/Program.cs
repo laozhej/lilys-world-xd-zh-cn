@@ -17,9 +17,9 @@ using static LilySetup.Locations;
 [assembly: AssemblyTitle("lily's world XD 简体中文补丁安装器")]
 [assembly: AssemblyProduct("Lily CN")]
 [assembly: AssemblyDescription("Steam Windows 2.0 简体中文补丁")]
-[assembly: AssemblyVersion("0.3.1.0")]
-[assembly: AssemblyFileVersion("0.3.1.0")]
-[assembly: AssemblyInformationalVersion("0.3.1")]
+[assembly: AssemblyVersion("0.4.0.0")]
+[assembly: AssemblyFileVersion("0.4.0.0")]
+[assembly: AssemblyInformationalVersion("0.4.0")]
 [assembly: System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.7.2")]
 namespace LilySetup
 {

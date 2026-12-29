@@ -6,7 +6,7 @@ import hashlib,os,shutil,json,csv,re
 base=Path(__file__).resolve().parents[1]
 os.chdir(base)
 ck=base/'.private/test/game/checks'
-version='0.3.1'
+version='0.4.0'
 out=base/'evidence'/version
 shots=base/'release'/f'LilyCN-{version}-实机截图'
 out.mkdir(exist_ok=True,parents=True)
@@ -16,6 +16,8 @@ modes+=['layoutShipplain2','layoutShipplain4','layoutpagesShip2','layoutpagesShi
 modes+=['proofShip2','proofplain2','feedback2','feedback4','feedbackplain2','feedbackplain4']
 # 0.3.0 in-game language keys: simulated key steps in two scenes, then real key messages.
 modes+=['keys2','keys4','keysreal2']
+# 0.4.0 Chinese-only clues, assist mode and typed Chinese answers; ime2 types with a real input method.
+modes+=['assist2','assist4','assistpagesA2','assistpagesB2','assistpagesA4','assistlogin2','assistlogin4','ime2']
 def lines(p):return p.read_text(encoding='utf-8-sig',errors='replace').splitlines()
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 tested={n:digest(Path('out')/n) for n in ('LilyCN.dll','zh-CN.json')}
@@ -50,8 +52,16 @@ for mode in modes:
                                     'chat-arrived-during-peek','seclink-peek','seclink-release'}
         assert required.issubset({x.split()[1] for x in assertions}), mode
     if mode=='keysreal2':
-        required={'real-listener','real-peek-down','real-peek-up','real-switch-en','real-switch-cn'}
+        required={'real-listener','real-peek-down','real-peek-up','real-switch-en','real-switch-cn','real-assist-on','real-assist-off'}
         assert required.issubset({x.split()[1] for x in assertions}), mode
+    needed={'assist2':{'assist-labels','assist-round-trip','assist-press','assist-notice','assist-notice-gone','assist-during-peek','assist-in-english','assist-saved','assist-restore',
+                       'clue-calculator','clue-playlist','playlist-one-line','clue-maze','clue-chat','clue-chat-back','answers-shown'},
+            'assist4':{'assist-labels','screenshot0-plain','screenshot0-assist','screenshot0-english','screenshot1-plain','screenshot1-other-picture'},
+            'assistlogin2':{'login-studyguide','login-secretfolder','recovery-opened','clue-recovery','login-whitmore'},
+            'assistlogin4':{'login-bfftest','clue-bfftest-password','login-lily'},
+            'ime2':{'ime-password','ime-password-enter','ime-chat','ime-chat-enter','ime-laptop','ime-laptop-enter'}}
+    assert needed.get(mode,set()).issubset({x.split()[1] for x in assertions}),mode
+    if mode.startswith('assistpages'):assert 'pages-clues' in {x.split()[1] for x in assertions},mode
     assert any('PROBE END' in line for line in bep)
     fail=[x for x in bep+plain if re.search(r'^\[Error\s+:|^\[Fatal\s+:|^\w+Exception:|Failed to register command|was not found in the .*font asset|unable to add the character|Can not play a disabled audio|unhandled exception',x,re.I)]
     assert not fail,(mode,fail[:3])
@@ -84,10 +94,11 @@ report=lines(Path('out/installer-report.log'))
 assert version in report[0] and all(s.startswith('PASS ') for s in report[1:])
 assert any('Clean uninstall restored isolated baseline (246 file hashes)' in s for s in report)
 shutil.copyfile('out/installer-report.log',out/'installer-report.log')
-control=Path('out/qa031/baseline-check.json')
+control=Path('out/qa040/baseline-check.json')
 saved=json.loads(control.read_text(encoding='utf-8-sig'))
-assert saved['installedPatchUnchanged'] and saved['languageUnchanged'] and not saved['changedSaveFiles']
-assert saved['originalFiles']==246 and not saved['changedFiles']
+assert saved['languageUnchanged'] and not saved['changedSaveFiles'] and not saved['changedFiles']
+# When the game is not installed on the test machine there is no live patch to compare.
+assert not saved['gameInstalled'] or saved['installedPatchUnchanged'] and saved['originalFiles']==246
 shutil.copyfile(control,out/control.name)
 release=lines(Path('.private/installQA/release-test.log'))
 assert any('1 plugin to load' in s for s in release)
@@ -165,6 +176,10 @@ for shot in ['cn','peek','switch-en','page-cn','page-peek','page-back','chat-cn'
     snapshots.append('keys2-'+shot)
 for shot in ['page-cn','page-peek']:snapshots.append('keys4-'+shot)
 snapshots.append('keysreal2-real-peek')
+for shot in ['assist2-calculator','assist2-playlist-song','assist2-maze','assist2-chat','assist4-screenshot0','assistlogin2-recovery','assistpagesA2-bloghome','assistpagesA2-blogabout','assistpagesA2-blogposts@-0','assistpagesA2-bloghint','assistpagesB2-irisposts@-0','assistpagesB2-job@-0']:
+    base_name,_,part=shot.partition('@')
+    for wording in ('plain','assist'):snapshots.append(base_name+'-'+wording+part)
+snapshots.append('keysreal2-real-assist-on')
 (out/'layout-audit.json').write_text(json.dumps(layout,ensure_ascii=False,indent=1),encoding='utf-8')
 preview=Path('tools/preview.html').read_text(encoding='utf-8').replace('1.2.0',version)
 (shots/'preview.html').write_text(preview,encoding='utf-8')

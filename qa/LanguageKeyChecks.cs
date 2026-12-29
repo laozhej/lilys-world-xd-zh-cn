@@ -18,7 +18,7 @@ using Yarn.Unity.Example;
 // 0.2.3 in-game language keys. keys2/keys4 drive LanguageKeys.Step, the same
 // per-frame logic real key presses reach through LanguageKeys.Update, with the
 // listener paused so batch mode's empty keyboard cannot interfere. keysreal2
-// runs windowed and waits for qa/keys.ps1 to post real F7/F8 key messages.
+// runs windowed and waits for qa/keys.ps1 to post real F6/F7/F8 key messages.
 public sealed partial class Probe
 {
     static string Saved => PlayerPrefs.GetString("I2 Language","");
@@ -346,6 +346,8 @@ public sealed partial class Probe
             ("peek-up",()=>Now==Plugin.Chinese && Saved==Plugin.Chinese && !LanguageKeys.Peeking),
             ("switch-en",()=>Now==Plugin.English && Saved==Plugin.English),
             ("switch-cn",()=>Now==Plugin.Chinese && Saved==Plugin.Chinese),
+            ("assist-on",()=>Assist.On && PlayerPrefs.GetInt(AssistPref,0)==1),
+            ("assist-off",()=>!Assist.On && PlayerPrefs.GetInt(AssistPref,0)==0),
         };
         foreach(var s in stages)
         {
@@ -355,9 +357,18 @@ public sealed partial class Probe
             yield return Settle();
             Assert("real-"+s.name,s.done(),$"now={Now} saved={Saved} peeking={LanguageKeys.Peeking} focus={Application.isFocused}");
             if(s.name=="peek-down")yield return Shot("real-peek");
+            if(s.name.StartsWith("assist"))yield return WindowShot("real-"+s.name);
             File.WriteAllText(Path.Combine(folder,test+"-done-"+s.name+".txt"),"done");
             if(!s.done())yield break;
         }
         yield return Shot("real-end");
+    }
+    // The assist notice is drawn over the finished frame, so take the whole window.
+    IEnumerator WindowShot(string name)
+    {
+        yield return new WaitForEndOfFrame();
+        var frame=ScreenCapture.CaptureScreenshotAsTexture();
+        File.WriteAllBytes(Path.Combine(folder,test+"-"+name+".png"),frame.EncodeToPNG());
+        Destroy(frame);
     }
 }

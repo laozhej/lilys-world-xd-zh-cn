@@ -114,6 +114,8 @@ public sealed partial class Probe
         Assert("strip-english",Strip("the calculator","0140,calculator")=="calculator" && Strip("0140","0140,calculator")=="0140");
         Assert("strip-date",Strip("1968年4月8日",dates)=="1968" && Strip("生日是4月8日",dates)=="April 8");
         Assert("strip-secret",Strip("里面有瞬间移动",secret)=="teleportation" && Strip("迷宫游戏的说明",secret)=="maze");
+        const string glyphs="number, numbers, #, num, numberal, code, symbol, digit, figure,ohio";
+        Assert("strip-two-words",Strip("数字密码",glyphs)=="number" && Strip("奇怪的符号和数字",glyphs)=="number" && Strip("一串密码",glyphs)=="code" && Strip("饮食记录里有迷宫游戏的说明",secret)=="maze");
         Assert("strip-none",Strip("不知道",secret)=="");
         last.SetValue(savedAnswer);
         storage.SetValue("$stripCorrectAnswer",savedStrip??"");
@@ -145,7 +147,8 @@ public sealed partial class Probe
         Assert("login-original",P("E. Tan",etan) && P("kiterunner",book) && P("teleport",power) && P("4/8/1968",birth) && P("20030325",code));
         Assert("login-punctuation",P("E.Tan",etan) && P(" e.tan ",etan) && P("ＥＴａｎ",etan) && P("E。Tan",etan));
         Assert("login-chinese",P("追风筝的人",book) && P("《追风筝的人》",book) && P("瞬间移动",power));
-        Assert("login-dates",P("1968年4月8日",birth) && P("1968-04-08",birth) && P("2003年3月25日",code));
+        Assert("login-dates",P("1968年4月8日",birth) && P("1968-04-08",birth) && P("2003年3月25日",code) && P("19680408",birth) && P("1968 4 8",birth) && P("1968 04 08",birth) &&
+            P("3月25日","0325") && P("3月25号","0325") && !P("3月26日","0325") && !P("19680804",birth) && !P("19681340",birth));
         Assert("login-wrong",!P("E Tam",etan) && !P("风筝",book) && !P("飞行",power) && !P("1968年8月4日",birth) && !P("",etan));
         var user=Private(typeof(UniversalLogin),"MatchesUsername");
         Assert("login-user",(bool)user.Invoke(null,new object[]{"lilypad088＠hotmail.com",true,"x",new List<string>{"lilypad088@hotmail.com"}}) &&
@@ -157,7 +160,8 @@ public sealed partial class Probe
         Traverse.Create(login).Field("answerIgnoreExtraSpaces").SetValue(true);
         bool F(string typed,params string[] list)=>(bool)field.Invoke(null,new object[]{login,typed,list.ToList()});
         Assert("quiz-answers",F("spoon buddy","spoon buddy","spoon buddies") && F("我们是勺子搭档","spoon buddy","spoon buddies") &&
-            F("猫","cat","kitty","feline") && F("Spoon-Buddy","spoon buddy") && F("舞后","dancing queen","dancingqueen") && !F("狗","cat","kitty","feline"));
+            F("猫","cat","kitty","feline") && F("Spoon-Buddy","spoon buddy") && F("舞后","dancing queen","dancingqueen") && !F("狗","cat","kitty","feline") &&
+            !F("熊猫","cat","kitty","feline") && !F("猫头鹰","cat","kitty","feline") && F("当然是猫啦","cat","kitty","feline"));
         var recovery=Private(typeof(ForgotPasswordRadiant),"HasMatch");
         Assert("recovery",(bool)recovery.Invoke(null,new object[]{new[]{"Evelyn Tan","evelyntan"},"evelyn.tan"}) &&
             !(bool)recovery.Invoke(null,new object[]{new[]{"Evelyn Tan","evelyntan"},"emma tan"}));

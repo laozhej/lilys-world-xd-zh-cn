@@ -2,7 +2,9 @@
 # Swift, lipo and codesign still run on macOS. Never distribute the reference DLLs.
 param(
     [Parameter(Mandatory)][string]$Managed,
-    [Parameter(Mandatory)][string]$LoaderZip
+    [Parameter(Mandatory)][string]$LoaderZip,
+    # Also build the private QA probe. It never ships.
+    [switch]$TestProbe
 )
 $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $PSScriptRoot
@@ -26,4 +28,9 @@ foreach($file in $refs){$flags+="/reference:$file"}
 $source=(Get-ChildItem -LiteralPath "$root/src","$root/macos/src" -Filter '*.cs').FullName
 & dotnet $compiler @flags "/out:$out/LilyCN.dll" $source
 if($LASTEXITCODE){throw 'Mac Mono plugin build failed'}
+if($TestProbe){
+    $probe=(Get-ChildItem -LiteralPath "$root/qa" -Filter '*.cs').FullName+"$root/macos/tests/MacProbe.cs"
+    & dotnet $compiler @flags "/reference:$out/LilyCN.dll" "/out:$out/LilyProbe.dll" $probe
+    if($LASTEXITCODE){throw 'Mac QA probe build failed'}
+}
 Get-FileHash -LiteralPath "$out/LilyCN.dll" | Select-Object Hash

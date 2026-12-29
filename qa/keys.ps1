@@ -1,6 +1,6 @@
 # Real keyboard check for the in-game language keys (probe mode keysreal2).
 # Starts the isolated copy windowed through run.ps1, then answers each probe
-# stage by posting WM_KEYDOWN/WM_KEYUP for F7 or F8 to the game window. Posted
+# stage by posting WM_KEYDOWN/WM_KEYUP for F6, F7 or F8 to the game window. Posted
 # messages reach the window without taking the desktop keyboard or focus.
 param([string]$Mode='keysreal2',[int]$Timeout=240)
 $ErrorActionPreference='Stop'
@@ -14,7 +14,7 @@ public static extern bool PostMessage(System.IntPtr hWnd, uint msg, System.IntPt
 '@
 $job=Start-Job -ScriptBlock { param($run,$mode,$timeout) & $run -Mode $mode -Timeout $timeout -Windowed } -ArgumentList (Join-Path $PSScriptRoot 'run.ps1'),$Mode,$Timeout
 function Send-Key([string]$key,[bool]$down){
-    $vk=@{F7=0x76;F8=0x77}[$key]; $scan=@{F7=0x41;F8=0x42}[$key]
+    $vk=@{F6=0x75;F7=0x76;F8=0x77}[$key]; $scan=@{F6=0x40;F7=0x41;F8=0x42}[$key]
     $lp=1 -bor ($scan -shl 16)
     if(!$down){$lp=$lp -bor 0xC0000000}
     $hwnd=(Get-Process -Name "lily's world XD").MainWindowHandle
@@ -27,6 +27,8 @@ $actions=[ordered]@{
     'peek-up'={Send-Key F8 $false}
     'switch-en'={Send-Key F7 $true; Start-Sleep -Milliseconds 120; Send-Key F7 $false}
     'switch-cn'={Send-Key F7 $true; Start-Sleep -Milliseconds 120; Send-Key F7 $false}
+    'assist-on'={Send-Key F6 $true; Start-Sleep -Milliseconds 120; Send-Key F6 $false}
+    'assist-off'={Send-Key F6 $true; Start-Sleep -Milliseconds 120; Send-Key F6 $false}
 }
 try{
     foreach($stage in $actions.Keys){

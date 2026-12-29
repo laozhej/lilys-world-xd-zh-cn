@@ -25,7 +25,7 @@ def require(value, reason):
         raise ValueError(reason)
 
 
-def remap(win, rows, links):
+def remap(win, rows, links, clues):
     # A few identical answers have different translations in different branches.
     # Index by project and the compiled ID. Never fall back to row order.
     lookup = {(r["project"], r["line_id"]): r for r in rows}
@@ -41,8 +41,10 @@ def remap(win, rows, links):
         used.add(new)
         row = lookup.pop((project, old))
         require(link["source_sha256"] == digest(row["en"]), "Yarn source drift " + old)
-        require(win[project][old] == row["zh"] and row["zh"].strip(), "stale translation " + old)
-        result[project][new] = row["zh"]
+        # The workbook holds the bilingual wording; clue lines are Chinese only by default.
+        shown = win[project][old]
+        require(row["zh"].strip() and clues.get(shown, shown) == row["zh"], "stale translation " + old)
+        result[project][new] = shown
     require(not lookup and {k: len(v) for k, v in result.items()} == COUNTS, "unmapped Yarn lines")
     return result
 
@@ -54,7 +56,7 @@ def build(source, destination):
     data = json.loads(raw)
     require(data["schema"] == 1 and len(data["i2"]) == 352, "invalid I2 table")
     require(sum(map(len, data["subs"].values())) == 402, "subtitle table mismatch")
-    data["yarn"] = remap(data["yarn"], read_csv(ROOT / "data/yarn.csv"), read_csv(MAC / "data/yarn-map.csv"))
+    data["yarn"] = remap(data["yarn"], read_csv(ROOT / "data/yarn.csv"), read_csv(MAC / "data/yarn-map.csv"), data["clues"])
     data["macBuild"] = "27263652"
     data["macNotepad"] = json.loads((MAC / "data/notepad.json").read_bytes())
     require(len(data["macNotepad"]) == 5 and all(re.fullmatch("[a-f0-9]{64}", k) and v.strip()

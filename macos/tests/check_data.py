@@ -41,12 +41,16 @@ def verify(handoff, extra):
     check(len(runtime["glyphs"]) == len(set(runtime["glyphs"])), "duplicate warm glyphs")
     check(set(map(ord, runtime["glyphs"])) <= set(load("font_coverage")["codepoints"]), "font source coverage")
     sources = {r["term"]: r["source"] for r in load("i2.terms") if r["term_type"] == 0}
+
+    # The workbooks hold the assist-mode wording; the catalog tables hold the default text.
+    def bilingual(shown):
+        return runtime["clues"].get(shown, shown)
     ws = read_csv("data/i2.csv")
     check(sources.keys() == runtime["i2"].keys(), "wrong I2 keys")
     for row in ws:
         if row["term_type"] == "0":
             check(sources[row["term"]] == (row["en"] or row["term"]), row["idx"])
-            check(runtime["i2"][row["term"]] == row["zh"], row["idx"])
+            check(bilingual(runtime["i2"][row["term"]]) == row["zh"], row["idx"])
     check([r["term"] for r in load("i2.missing_terms")] == ["A new way to chat privately"] and
           runtime["i2"]["Seclink/A new way to chat privately"], "missing alias")
 
@@ -59,7 +63,7 @@ def verify(handoff, extra):
         line = mac[pair["mac_line_id"]]
         check(line["project"].replace(" ", "") == pair["windows_project"] == row["project"], "Yarn project")
         check(line["source"] == row["en"] and line["kind"] == pair["kind"], "Yarn source/type")
-        check(runtime["yarn"][row["project"]][line["line_id"]] == row["zh"], "wrong Yarn translation")
+        check(bilingual(runtime["yarn"][row["project"]][line["line_id"]]) == row["zh"], "wrong Yarn translation")
 
     for group in ("i2", "yarn", "video", "phone", "code", "ui", "hints", "dynamic",
                   "tmp_0", "tmp_450", "tmp_820", "extra"):

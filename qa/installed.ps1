@@ -8,11 +8,15 @@ $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $PSScriptRoot
 $manifest=Import-Csv -LiteralPath "$root\.private\baseline\files.csv"
 if($manifest.Count -ne 246){throw 'Unexpected baseline'}
-$record="$root\.private\installed-control-031.json"
-$result="$root\out\qa031\baseline-check.json"
+$record="$root\.private\installed-control-040.json"
+$result="$root\out\qa040\baseline-check.json"
 $saves=Join-Path ([Environment]::GetFolderPath('UserProfile')) "AppData\LocalLow\SonderingEmily\lily's world XD"
 $originals=[ordered]@{}
+# The game may be uninstalled on the test machine. Its saves, language preference and
+# whatever Steam left in the folder are still compared.
+$present=Test-Path -LiteralPath (Join-Path $Game "lily's world XD.exe")
 foreach($file in $manifest){
+    if(!$present){break}
     $path=Join-Path $Game $file.Name
     if((Get-FileHash -LiteralPath $path).Hash -ne $file.SHA256){throw 'Original game file changed'}
     $name=[IO.Path]::GetFileName($file.Name)
@@ -36,16 +40,16 @@ try{
     $sha=[Security.Cryptography.SHA256]::Create()
     try{$languageHash=[Convert]::ToBase64String($sha.ComputeHash([byte[]]@($language)))}finally{$sha.Dispose()}
 }finally{if($key){$key.Dispose()}}
-$control=[ordered]@{plugin=Get-LilyDirectoryDigest "$Game\BepInEx\plugins\LilyCN";saves=Get-LilyDirectoryDigest $saves;language=$languageHash}
+$control=[ordered]@{installed="$present";plugin=Get-LilyDirectoryDigest $(if($present){"$Game\BepInEx\plugins\LilyCN"}else{$Game});saves=Get-LilyDirectoryDigest $saves;language=$languageHash}
 if($Phase -eq 'Before'){
     if(Test-Path -LiteralPath $record){throw 'Existing pre-test control, compare with After'}
     $control|ConvertTo-Json|Set-Content -Encoding utf8 -LiteralPath $record
-    'Recorded private control for 246 original files, live plugin, saves and language preference.'
+    "Recorded private control: game installed=$present, saves and language preference."
 }elseif($Phase -eq 'After'){
     $before=Get-Content -LiteralPath $record -Raw |ConvertFrom-Json
     foreach($k in $control.Keys){if($control[$k] -cne $before.$k){throw "The control changed during testing: $k"}}
-    $report=[ordered]@{date=(Get-Date).ToUniversalTime().ToString('o');originalFiles=$manifest.Count;bytes=($manifest|Measure-Object -Property Bytes -Sum).Sum;changedFiles=0;installedPatchUnchanged=$true;changedSaveFiles=0;languageUnchanged=$true;sha256=$originals}
+    $report=[ordered]@{date=(Get-Date).ToUniversalTime().ToString('o');gameInstalled=$present;originalFiles=$(if($present){$manifest.Count}else{0});bytes=$(if($present){($manifest|Measure-Object -Property Bytes -Sum).Sum}else{0});changedFiles=0;installedPatchUnchanged=$(if($present){$true}else{$null});changedSaveFiles=0;languageUnchanged=$true;sha256=$originals}
     [void][IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($result))
     $report | ConvertTo-Json -Depth 4 | Set-Content -Encoding utf8 -LiteralPath $result
-    'Verified 246 original files, unchanged installed patch, saves and language preference.'
+    "Verified unchanged: game installed=$present, game folder, saves and language preference."
 }else{throw 'Specify Before or After'}

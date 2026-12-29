@@ -1,12 +1,26 @@
-id,scope,suffix,en,zh,ref
+﻿id,scope,suffix,en,zh,ref
 member_email,光明之路 · 会员登录与找回密码,/CultMembersPage/Login/Username,Email,邮箱,
 signup_email,Life After Cults · 注册,/LilySignUp/White/pink/emailtext,Email,邮箱,
 voice_iris,音频播放器 · 正在播放,/VoicePlayerParent/Content/SelectedSongText,IRIS I'M DELETING THIS,,i2:275
 voice_newyear,音频播放器 · 正在播放,/VoicePlayerParent/Content/SelectedSongText,new year's resolutions!!,,i2:273
 diary_one,秘密日记 · 正在播放,/ActualSecretDiaryParent/Content/SelectedSongText,recording 1,,i2:247
 diary_two,秘密日记 · 正在播放,/ActualSecretDiaryParent/Content/SelectedSongText,recording 2,,i2:248
-music_secret,音乐播放器 · 第七首歌名,/MusicPlayerParent/Content/SongsList/Song7Button/TitleArtistText,Secret,Secret,
-music_selected,音乐播放器 · 正在播放,/MusicPlayerParent/Content/SelectedSongText,Secret,Secret,
+music_reading,音乐播放器 · 第一首歌名,/MusicPlayerParent/Content/SongsList/Song1Button/Text/TitleArtistText,Reading This,看到这里了（Reading This）,
+music_excellent,音乐播放器 · 第二首歌名,/MusicPlayerParent/Content/SongsList/Song2Button/TitleArtistText,Excellent,太棒了（Excellent）,
+music_date,音乐播放器 · 第三首歌名,/MusicPlayerParent/Content/SongsList/Song3Button/TitleArtistText,Date Of,拍摄日期（Date Of）,
+music_dress,音乐播放器 · 第四首歌名,/MusicPlayerParent/Content/SongsList/Song4Button/TitleArtistText,Dress,连衣裙（Dress）,
+music_red,音乐播放器 · 第五首歌名,/MusicPlayerParent/Content/SongsList/Song5Button/TitleArtistText,Red,红色（Red）,
+music_exposure,音乐播放器 · 第六首歌名,/MusicPlayerParent/Content/SongsList/Song6Button/TitleArtistText,Exposure (Photograph),照片曝光（Exposure (Photograph)）,
+music_secret,音乐播放器 · 第七首歌名,/MusicPlayerParent/Content/SongsList/Song7Button/TitleArtistText,Secret,秘密（Secret）,
+music_solved,音乐播放器 · 第八首歌名,/MusicPlayerParent/Content/SongsList/Song8Button/TitleArtistText,Solved,解开了（Solved）,
+selected_reading,音乐播放器 · 正在播放,/MusicPlayerParent/Content/SelectedSongText,Reading This,看到这里了（Reading This）,
+selected_excellent,音乐播放器 · 正在播放,/MusicPlayerParent/Content/SelectedSongText,Excellent,太棒了（Excellent）,
+selected_date,音乐播放器 · 正在播放,/MusicPlayerParent/Content/SelectedSongText,Date Of,拍摄日期（Date Of）,
+selected_dress,音乐播放器 · 正在播放,/MusicPlayerParent/Content/SelectedSongText,Dress,连衣裙（Dress）,
+selected_red,音乐播放器 · 正在播放,/MusicPlayerParent/Content/SelectedSongText,Red,红色（Red）,
+selected_exposure,音乐播放器 · 正在播放,/MusicPlayerParent/Content/SelectedSongText,Exposure (Photograph),照片曝光（Exposure (Photograph)）,
+music_selected,音乐播放器 · 正在播放,/MusicPlayerParent/Content/SelectedSongText,Secret,秘密（Secret）,
+selected_solved,音乐播放器 · 正在播放,/MusicPlayerParent/Content/SelectedSongText,Solved,解开了（Solved）,
 restart_title,电脑设置 · 重启标题,/FakeSettingsParent/White/Restart/Restarttitle,Restart,重启,
 restart_button,电脑设置 · 重启按钮,/FakeSettingsParent/White/Restart/restartbutton/Text (TMP),Restart,重启,
 faq_button,重新生活博客 · 左侧导航按钮,/LeftPanel/FAQButton/Text (TMP),FAQ,问答,

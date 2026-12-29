@@ -1,9 +1,9 @@
 ﻿id,scope,en,zh,note
-chat.mom,chat,mom,妈妈|母亲|老妈|她妈|家长,Lily 为什么搬家；Mei Han 是谁
+chat.mom,chat,mom,妈妈|母亲|老妈|她妈|家长|妈咪|Lily妈|Lily 妈|Lily的妈|Lily 的妈,Lily 为什么搬家；Mei Han 是谁
 chat.radiant,chat,radiant,光明之路|光明之道,Lily 为什么搬家
 chat.cult,chat,cult,邪教|教派|膜拜团体,Lily 为什么搬家
 chat.therapist,chat,therapist,心理治疗师|治疗师|心理医生|心理咨询,Lily 为什么搬家
-chat.commune,chat,commune,公社,Lily 为什么搬家
+chat.commune,chat,commune,公社|社区,Lily 为什么搬家
 chat.religion,chat,religion,宗教|信教,Lily 为什么搬家
 chat.retreat,chat,retreat,静修,Lily 为什么搬家
 chat.email,chat,email,邮箱|邮件|电邮|电子邮件|邮址,联系 Melanie 的方式
@@ -26,10 +26,13 @@ strip.teleportation,strip,teleportation,瞬间移动|瞬移|瞬间转移|心灵�
 strip.diet,strip,diet,饮食|节食|食谱,秘密文件夹里的线索
 strip.exercise,strip,exercise,运动|锻炼|健身,秘密文件夹里的线索
 login.kiterunner,login,the kite runner,追风筝的人,复习指南密码：Lily 最喜欢的书
-login.teleportation,login,teleportation,瞬间移动|瞬移|瞬间转移|心灵传送|传送,秘密文件夹密码：Lily 想要的超能力
+login.teleportation,login,teleportation,瞬间移动|瞬移|瞬间转移|心灵传送|传送|瞬移术|空间移动,秘密文件夹密码：Lily 想要的超能力
 login.spoonbuddy,login,spoon buddy,勺子搭档|勺子伙伴,Lily 的挚友测试第 1 题
-login.dancingqueen,login,dancing queen,舞会皇后|舞后|跳舞皇后,Lily 的挚友测试第 2 题
+login.dancingqueen,login,dancing queen,舞会皇后|舞后|跳舞皇后|舞蹈皇后|舞池皇后|跳舞女王|舞会女王,Lily 的挚友测试第 2 题
 login.cat,login,cat,猫|猫咪|小猫|喵,Lily 的挚友测试第 3 题；开始界面的密码
+login.beautyispain,login,beautyispain,美即是痛|美就是痛|美即是痛苦|美就是痛苦|美丽即痛苦|美丽就是痛苦,Whitmore 的会员密码
+login.comefindme,login,comefindme123,来找我123|来找我一二三|快来找我123,Lily 的会员密码
+login.evelyntan,login,evelyn tan,伊芙琳|伊夫林|伊芙林|艾芙琳|伊夫琳|伊芙琳·谭|伊芙琳·陈|伊夫林·谭|伊夫林·陈|伊芙林·谭|伊芙林·陈|艾芙琳·谭|艾芙琳·陈|伊夫琳·谭|伊夫琳·陈|谭伊芙琳|陈伊芙琳|谭伊夫林|陈伊夫林|谭伊芙林|陈伊芙林|谭艾芙琳|陈艾芙琳|谭伊夫琳|陈伊夫琳,密保问题：伟大领袖的真名
 login.trash,login,trash,垃圾|废品,你是怎么找到这台笔记本电脑的
 login.commune,login,four three five two one,四三五二一,公社知识测验
 help,help,help,帮助|提示|求助|帮忙|帮帮我|救命,向 Iris 要提示
